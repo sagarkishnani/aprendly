@@ -19,7 +19,7 @@ mismo stack. Están fijados en los scripts de `package.json`.
 
 ## Entorno
 
-Copia `.env.example` a `.env`. Deja `TINA_CLIENT_ID`/`TINA_TOKEN` vacíos para
+Requiere **Node 22 o 24** (lo exige `@tinacms/cli` 4; ver `.nvmrc`). Copia `.env.example` a `.env`. Deja `TINA_CLIENT_ID`/`TINA_TOKEN` vacíos para
 trabajar en **modo local** (Tina lee y escribe los archivos de `src/content/`
 sin cuenta en la nube).
 
