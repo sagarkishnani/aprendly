@@ -13,9 +13,12 @@ interface Props {
   title?: string;
   description?: string;
   noindex?: boolean;
+  variant?: "default" | "landing";
+  whatsappMessage?: string;
 }
 
-const { title, description, noindex = false } = Astro.props;
+const { title, description, noindex = false, variant = "default", whatsappMessage } = Astro.props;
+const isLanding = variant === "landing";
 
 const locale = isLocale(Astro.currentLocale) ? Astro.currentLocale : getLocale(Astro.url);
 
@@ -99,13 +102,13 @@ try {
       </main>
     ) : (
       <>
-        <Header locale={locale} />
+        {isLanding ? <slot name="header" /> : <Header locale={locale} />}
         <main>
           <slot />
         </main>
-        <Footer locale={locale} />
-        <WhatsAppButton />
-        <CookieConsent />
+        {!isLanding && <Footer locale={locale} />}
+        <WhatsAppButton message={whatsappMessage} />
+        {!isLanding && <CookieConsent />}
       </>
     )}
     <Fragment set:html={injectBodyEnd} />

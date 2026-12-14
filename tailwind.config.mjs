@@ -45,6 +45,7 @@ export default {
           night:   '#1C0A4A',
           dusk:    '#3A2C66',
           lilac:   '#C9C2E0',
+          yellow:  '#FFD23F',
         },
         semantics: {
           success: { dark: '#267C35', DEFAULT: '#37B24D', lightest: '#EBF7ED' },

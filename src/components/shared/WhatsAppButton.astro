@@ -1,10 +1,14 @@
 ---
 import client from "../../../tina/__generated__/client";
 
+interface Props {
+  message?: string;
+}
+
 const result = await client.queries.global({ relativePath: "index.json" });
 const whatsapp = result.data?.global?.whatsapp;
 
-const message = encodeURIComponent(whatsapp?.message || "Hola Aprendly");
+const message = encodeURIComponent(Astro.props.message || whatsapp?.message || "Hola Aprendly");
 const phone = (whatsapp?.phone || "").replace(/\D/g, "");
 const href = `https://wa.me/${phone}?text=${message}`;
 ---
