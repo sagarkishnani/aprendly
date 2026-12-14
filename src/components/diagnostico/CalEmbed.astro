@@ -1,0 +1,53 @@
+---
+import { CAL_NAMESPACE, CAL_ORIGIN } from "./cal";
+---
+
+<script is:inline define:vars={{ namespace: CAL_NAMESPACE, origin: CAL_ORIGIN }}>
+  (function (C, A, L) {
+    let p = function (a, ar) { a.q.push(ar); };
+    let d = C.document;
+    C.Cal = C.Cal || function () {
+      let cal = C.Cal;
+      let ar = arguments;
+      if (!cal.loaded) {
+        cal.ns = {};
+        cal.q = cal.q || [];
+        d.head.appendChild(d.createElement("script")).src = A;
+        cal.loaded = true;
+      }
+      if (ar[0] === L) {
+        const api = function () { p(api, arguments); };
+        const ns = ar[1];
+        api.q = api.q || [];
+        if (typeof ns === "string") {
+          cal.ns[ns] = cal.ns[ns] || api;
+          p(cal.ns[ns], ar);
+          p(cal, ["initNamespace", ns]);
+        } else p(cal, ar);
+        return;
+      }
+      p(cal, ar);
+    };
+  })(window, `${origin}/embed/embed.js`, "init");
+
+  if (!window.Cal.ns[namespace]) {
+    window.Cal("init", namespace, { origin });
+    window.Cal.ns[namespace]("ui", { hideEventTypeDetails: false, layout: "month_view" });
+  }
+
+  if (!window.__calPopupListener) {
+    window.__calPopupListener = true;
+    document.addEventListener("click", (event) => {
+      const trigger = event.target instanceof Element ? event.target.closest("[data-cal-popup]") : null;
+      if (!trigger) return;
+      const api = window.Cal.ns[trigger.dataset.calNamespace];
+      if (!api) return;
+      event.preventDefault();
+      let config = {};
+      try {
+        config = JSON.parse(trigger.dataset.calConfig || "{}");
+      } catch {}
+      api("modal", { calLink: trigger.dataset.calPopup, config });
+    });
+  }
+</script>

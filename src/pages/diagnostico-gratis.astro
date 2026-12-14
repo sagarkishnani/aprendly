@@ -2,17 +2,15 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import LandingHeader from "../components/diagnostico/LandingHeader.astro";
 import Hero from "../components/diagnostico/Hero.astro";
+import CalEmbed from "../components/diagnostico/CalEmbed.astro";
+import { DEFAULT_CAL_LINK, buildCalTrigger } from "../components/diagnostico/cal";
 import client from "../../tina/__generated__/client";
-import type { CalTrigger } from "../components/diagnostico/types";
 
 const page = await client.queries.diagnosticoPage({ relativePath: "index.json" });
 const sectionProps = { query: page.query, variables: page.variables, data: page.data };
 const content = page.data.diagnosticoPage;
 
-const cal: CalTrigger = {
-  href: `https://cal.com/${content.calLink}?overlayCalendar=true`,
-  attributes: {},
-};
+const cal = buildCalTrigger(content.calLink || DEFAULT_CAL_LINK);
 ---
 
 <BaseLayout
@@ -25,4 +23,5 @@ const cal: CalTrigger = {
   <div class="overflow-x-clip">
     <Hero {...sectionProps} cal={cal} />
   </div>
+  <CalEmbed />
 </BaseLayout>
