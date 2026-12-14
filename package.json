@@ -2,7 +2,7 @@
   "name": "aprendly",
   "type": "module",
   "engines": {
-    "node": "22.x || 24.x"
+    "node": "24.x"
   },
   "version": "0.1.0",
   "private": true,
