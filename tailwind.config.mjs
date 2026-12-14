@@ -90,6 +90,18 @@ export default {
           '0%':   { opacity: '0', transform: 'translateY(16px)' },
           '100%': { opacity: '1', transform: 'translateY(0)' },
         },
+        'play-ping': {
+          '0%':   { boxShadow: '0 0 0 0 rgba(255, 255, 255, 0.45)' },
+          '100%': { boxShadow: '0 0 0 22px rgba(255, 255, 255, 0)' },
+        },
+        'zoom-in': {
+          '0%':   { opacity: '0', transform: 'scale(.88) translateY(20px)' },
+          '100%': { opacity: '1', transform: 'none' },
+        },
+        'fade-in': {
+          '0%':   { opacity: '0' },
+          '100%': { opacity: '1' },
+        },
         pulse: {
           '0%':   { boxShadow: '0 0 0 0 rgba(244, 56, 112, 0.5)' },
           '100%': { boxShadow: '0 0 0 12px rgba(244, 56, 112, 0)' },
@@ -98,6 +110,9 @@ export default {
       animation: {
         'fade-up': 'fade-up 600ms cubic-bezier(0.22, 1, 0.36, 1) both',
         'live-pulse': 'pulse 1.6s ease-out infinite',
+        'play-ping': 'play-ping 1.8s ease-out infinite',
+        'zoom-in': 'zoom-in 700ms cubic-bezier(0.22, 1, 0.36, 1) both',
+        'fade-in': 'fade-in 500ms ease both',
       },
     },
   },

@@ -1,0 +1,10 @@
+---
+import HeroReact from "./HeroReact";
+import type { CalTrigger, DiagnosticoQueryProps } from "./types";
+
+type Props = DiagnosticoQueryProps & { cal: CalTrigger };
+
+const { query, variables, data, cal } = Astro.props as Props;
+---
+
+<HeroReact query={query} variables={variables} data={data} cal={cal} client:load />
