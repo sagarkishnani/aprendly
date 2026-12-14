@@ -1,0 +1,8 @@
+---
+import SessionReact from "./SessionReact";
+import type { DiagnosticoQueryProps } from "./types";
+
+const { query, variables, data } = Astro.props as DiagnosticoQueryProps;
+---
+
+<SessionReact query={query} variables={variables} data={data} client:visible />
