@@ -31,8 +31,8 @@ const VARIANT_CLASSES: Record<ArrowVariant, { body: string; circle: string }> = 
 };
 
 const SIZE_CLASSES: Record<ArrowSize, { body: string; circle: string }> = {
-  md: { body: "h-[46px] pl-5 pr-1.5 text-body-sm", circle: "h-[34px] w-[34px]" },
-  lg: { body: "h-[56px] pl-6 pr-2 text-[15px]", circle: "h-10 w-10" },
+  md: { body: "min-h-[46px] py-1.5 pl-5 pr-1.5 text-body-sm", circle: "h-[34px] w-[34px]" },
+  lg: { body: "min-h-[56px] py-2 pl-6 pr-2 text-[15px]", circle: "h-10 w-10" },
 };
 
 export function ArrowIcon({ className = "h-4 w-4" }: { className?: string }) {
@@ -45,10 +45,10 @@ export function ArrowIcon({ className = "h-4 w-4" }: { className?: string }) {
 
 function RollingLabel({ children }: { children: ReactNode }) {
   return (
-    <span className="block h-5 overflow-hidden leading-5">
-      <span className="flex flex-col transition-transform duration-500 ease-in-out-sharp group-hover:-translate-y-1/2">
-        <span>{children}</span>
-        <span aria-hidden>{children}</span>
+    <span className="relative block overflow-hidden leading-5">
+      <span className="block transition-transform duration-500 ease-in-out-sharp group-hover:-translate-y-full">{children}</span>
+      <span aria-hidden className="absolute inset-x-0 top-full block transition-transform duration-500 ease-in-out-sharp group-hover:-translate-y-full">
+        {children}
       </span>
     </span>
   );
