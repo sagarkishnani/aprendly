@@ -17,6 +17,7 @@ import { nosotrosPageCollection } from "./collections/nosotrosPage";
 import { empresasPageCollection } from "./collections/empresasPage";
 import { eventosPageCollection } from "./collections/eventosPage";
 import { contactoPageCollection } from "./collections/contactoPage";
+import { diagnosticoPageCollection } from "./collections/diagnosticoPage";
 
 export default defineConfig({
   branch: process.env.TINA_BRANCH || "staging",
@@ -49,6 +50,7 @@ export default defineConfig({
       empresasPageCollection,
       eventosPageCollection,
       contactoPageCollection,
+      diagnosticoPageCollection,
       postCollection,
       formConfigCollection,
       dynamicFormsCollection,

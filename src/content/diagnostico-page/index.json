@@ -1,0 +1,82 @@
+{
+  "seo": {
+    "title": "Diagnóstico gratis de inglés · Aprendly",
+    "description": "Agenda una videollamada gratuita de 15 minutos: conversamos sobre tu meta, te explicamos el programa y te recomendamos el camino más corto para hablar inglés con seguridad."
+  },
+  "calLink": "miura-aprendly-5mr7wg/15min",
+  "whatsappMessage": "Hola Aprendly, quiero agendar mi diagnóstico gratuito",
+  "header": {
+    "ctaLabel": "Empieza ya"
+  },
+  "hero": {
+    "titleBefore": "Descubre el programa ideal para ti y el camino",
+    "titleHighlight": "más corto",
+    "titleAfter": "para hablar inglés con seguridad",
+    "text": "Sin costo. En una videollamada de 15 minutos te contamos cómo funcionan nuestros programas y te ayudamos a elegir el que va con tu meta.",
+    "video": "/videos/diagnostico.mp4",
+    "poster": "/images/diagnostico-poster.webp",
+    "videoBadge": "2 min · Activa el sonido",
+    "ctaLabel": "¡Quiero agendar mi diagnóstico gratuito!"
+  },
+  "session": {
+    "title": "Diseñamos juntos tu ruta en una sola sesión",
+    "text": "En 15 minutos conversamos sobre tu meta, te explicamos el programa y te decimos cómo llegar.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Conversamos sobre tu meta",
+        "text": "Trabajo, viajes, estudios o un examen. Entendemos para qué necesitas el inglés y en cuánto tiempo."
+      },
+      {
+        "number": "02",
+        "title": "Te explicamos el programa",
+        "text": "Cómo son las clases, la duración, los horarios, los precios y la promoción vigente."
+      },
+      {
+        "number": "03",
+        "title": "Resolvemos tus dudas",
+        "text": "Te recomendamos el formato y el programa ideal para ti, y te decimos cómo empezar."
+      }
+    ]
+  },
+  "takeaways": {
+    "title": "Al terminar te llevas",
+    "image": "/images/diagnostico-plan.webp",
+    "imageAlt": "Persona escribiendo su plan de estudio",
+    "items": [
+      "Toda la información del programa que te interesa",
+      "Los horarios, los precios y la promoción vigente",
+      "La recomendación del programa ideal para tu meta",
+      "Los pasos para empezar en menos de una semana"
+    ],
+    "ctaLabel": "Agendar mi diagnóstico"
+  },
+  "stats": {
+    "title": "Profesionales y estudiantes ya mejoraron su inglés con nosotros",
+    "items": [
+      { "value": "+640", "label": "participantes en programas y eventos", "star": false },
+      { "value": "4.9", "label": "satisfacción de nuestros alumnos", "star": true },
+      { "value": "+69", "label": "NPS promedio", "star": false },
+      { "value": "8", "label": "programas con universidades, empresas e instituciones", "star": false }
+    ]
+  },
+  "testimonials": {
+    "title": "Resultados reales, personas reales"
+  },
+  "logos": {
+    "title": "Instituciones que confían en nosotros",
+    "items": [
+      { "image": "/images/logos/innova-ulima.webp", "alt": "Innova ULima", "height": 36 },
+      { "image": "/images/logos/ucsur.webp", "alt": "Universidad Científica del Sur", "height": 40 },
+      { "image": "/images/logos/afp-integra.webp", "alt": "AFP Integra", "height": 40 },
+      { "image": "/images/logos/cofide.webp", "alt": "COFIDE", "height": 44 },
+      { "image": "/images/logos/hubudep.webp", "alt": "HUB UDEP", "height": 30 },
+      { "image": "/images/logos/ventures-unheval.webp", "alt": "Incuval Ventures Unheval", "height": 56 }
+    ]
+  },
+  "finalCta": {
+    "title": "Tu inglés puede avanzar más rápido de lo que crees",
+    "text": "Agenda tu diagnóstico gratuito y empieza tus clases en una semana.",
+    "ctaLabel": "¡Quiero agendar mi diagnóstico gratuito!"
+  }
+}
