@@ -7,6 +7,7 @@ import Takeaways from "../components/diagnostico/Takeaways.astro";
 import Stats from "../components/diagnostico/Stats.astro";
 import Testimonials from "../components/diagnostico/Testimonials.astro";
 import Logos from "../components/diagnostico/Logos.astro";
+import FinalCta from "../components/diagnostico/FinalCta.astro";
 import CalEmbed from "../components/diagnostico/CalEmbed.astro";
 import { DEFAULT_CAL_LINK, buildCalTrigger } from "../components/diagnostico/cal";
 import client from "../../tina/__generated__/client";
@@ -45,6 +46,7 @@ const cal = buildCalTrigger(content.calLink || DEFAULT_CAL_LINK);
     <Stats {...sectionProps} />
     <Testimonials {...sectionProps} testimonials={testimonials} />
     <Logos {...sectionProps} />
+    <FinalCta {...sectionProps} cal={cal} />
   </div>
   <CalEmbed />
 </BaseLayout>
