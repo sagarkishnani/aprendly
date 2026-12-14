@@ -30,7 +30,7 @@ import { CAL_NAMESPACE, CAL_ORIGIN } from "./cal";
     };
   })(window, `${origin}/embed/embed.js`, "init");
 
-  if (!window.Cal.ns[namespace]) {
+  if (!window.Cal.ns?.[namespace]) {
     window.Cal("init", namespace, { origin });
     window.Cal.ns[namespace]("ui", { hideEventTypeDetails: false, layout: "month_view" });
   }
