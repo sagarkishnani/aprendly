@@ -23,7 +23,7 @@ export default function StatsReact(props: DiagnosticoQueryProps) {
           </h2>
           <dl className="grid grid-cols-2 gap-3 md:gap-4 lg:grid-cols-4">
             {items.map((stat: any, index: number) => (
-              <div key={index} data-reveal="up" data-delay={index * 90} suppressHydrationWarning className="flex flex-col-reverse rounded-3xl bg-white/[.12] px-3 py-6 md:px-5 md:py-7">
+              <div key={index} data-reveal="up" data-delay={index * 90} suppressHydrationWarning className="flex flex-col-reverse justify-center rounded-3xl bg-white/[.12] px-3 py-6 md:px-5 md:py-7">
                 <dt className="text-caption-md md:text-body-sm" data-tina-field={tinaField(stat, "label")}>
                   {stat.label}
                 </dt>
