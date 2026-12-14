@@ -72,6 +72,44 @@ PHPMailer en el servidor y un `site-config.php` con los secretos SMTP
 (plantilla en `public/config.example.php`). En local, sin ese archivo, el envío
 responde error: el resto del sitio funciona igual.
 
+## Despliegue manual de la landing
+
+Mientras el resto del rediseño no sale, solo se publica la landing
+`/diagnostico-gratis` (contenido en la colección *Landing · Diagnóstico gratis*).
+Se sube a mano al hosting (cPanel/Apache, por FTP o el administrador de
+archivos) sin tocar el sitio que ya vive en la raíz.
+
+1. Compila desde la rama que tiene la colección `diagnosticoPage`:
+
+   ```bash
+   npm run build:local
+   ```
+
+   Si usas `npm run build` con TinaCloud, `TINA_BRANCH` tiene que apuntar a esa
+   misma rama.
+
+2. Sube a la raíz pública del dominio, respetando las rutas:
+
+   | Desde `dist/` | Qué es |
+   |---|---|
+   | `diagnostico-gratis/` | La página |
+   | `_astro/` | CSS y JS compilados |
+   | `images/` | Logo, logos, testimonios, póster e imagen de la landing |
+   | `videos/` | Video del hero |
+   | `favicon.svg` | Favicon |
+
+3. **No** subas nada más: ni el resto de páginas (`index.html`, `cursos/`,
+   `blog/`, `404.html`…), ni `admin/`, `sitemap-*.xml`, `robots.txt`,
+   `send-email.php`, `woo-api.php`, `config.example.php`, `form-config.json`,
+   `search-index.json`, `phpmailer/`, `data/` o `uploads/`. El sitemap listaría páginas que todavía no existen en el servidor.
+
+4. Abre `https://aprendlynow.com/diagnostico-gratis` y prueba un CTA: tiene que
+   abrir el popup de Cal.com.
+
+Para cambiar el video preliminar, sube el nuevo `.mp4` a `public/videos/` y
+actualiza la ruta desde el panel; luego repite los pasos 1 y 2 (basta con
+`diagnostico-gratis/` y `videos/`).
+
 ## Flujo de trabajo
 
 Ramas desde `staging`: `feat/`, `fix/`, `chore/` + descripción corta en
