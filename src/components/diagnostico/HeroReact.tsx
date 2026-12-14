@@ -75,7 +75,7 @@ export default function HeroReact({ cal, ...props }: Props) {
   return (
     <>
       <section className="relative overflow-hidden bg-brand-primary pt-10 text-white md:pt-12">
-        <img src="/images/bg-shapes.svg" alt="" aria-hidden className="pointer-events-none absolute right-0 top-0 hidden h-full w-auto max-w-none opacity-35 sm:block" />
+        <img src="/images/bg-shapes.svg" alt="" aria-hidden className="pointer-events-none absolute right-0 top-0 hidden h-full w-auto max-w-none opacity-[.35] sm:block" />
         <div className="container-xl relative flex flex-col items-center text-center">
           <h1 data-reveal="up" data-delay="80" suppressHydrationWarning className="mb-[18px] max-w-[1100px] text-[32px] font-bold leading-[1.1] tracking-[-0.03em] [text-wrap:balance] md:text-[44px]">
             <span data-tina-field={tinaField(hero, "titleBefore")}>{hero.titleBefore}</span>{" "}

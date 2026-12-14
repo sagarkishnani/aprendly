@@ -4,13 +4,29 @@ import LandingHeader from "../components/diagnostico/LandingHeader.astro";
 import Hero from "../components/diagnostico/Hero.astro";
 import Session from "../components/diagnostico/Session.astro";
 import Takeaways from "../components/diagnostico/Takeaways.astro";
+import Stats from "../components/diagnostico/Stats.astro";
+import Testimonials from "../components/diagnostico/Testimonials.astro";
+import Logos from "../components/diagnostico/Logos.astro";
 import CalEmbed from "../components/diagnostico/CalEmbed.astro";
 import { DEFAULT_CAL_LINK, buildCalTrigger } from "../components/diagnostico/cal";
 import client from "../../tina/__generated__/client";
+import type { DiagnosticoTestimonial } from "../components/diagnostico/types";
 
 const page = await client.queries.diagnosticoPage({ relativePath: "index.json" });
 const sectionProps = { query: page.query, variables: page.variables, data: page.data };
 const content = page.data.diagnosticoPage;
+
+const testimonialResult = await client.queries.testimonialConnection({ first: 100 });
+const testimonials: DiagnosticoTestimonial[] = (testimonialResult.data.testimonialConnection?.edges || [])
+  .map((edge) => edge?.node)
+  .filter((node): node is NonNullable<typeof node> => Boolean(node))
+  .sort((a, b) => (a.order ?? 0) - (b.order ?? 0))
+  .map((testimonial) => ({
+    name: testimonial.name,
+    role: testimonial.role || "",
+    quote: testimonial.quote || "",
+    image: testimonial.image || "",
+  }));
 
 const cal = buildCalTrigger(content.calLink || DEFAULT_CAL_LINK);
 ---
@@ -26,6 +42,9 @@ const cal = buildCalTrigger(content.calLink || DEFAULT_CAL_LINK);
     <Hero {...sectionProps} cal={cal} />
     <Session {...sectionProps} />
     <Takeaways {...sectionProps} cal={cal} />
+    <Stats {...sectionProps} />
+    <Testimonials {...sectionProps} testimonials={testimonials} />
+    <Logos {...sectionProps} />
   </div>
   <CalEmbed />
 </BaseLayout>

@@ -1,0 +1,8 @@
+---
+import StatsReact from "./StatsReact";
+import type { DiagnosticoQueryProps } from "./types";
+
+const { query, variables, data } = Astro.props as DiagnosticoQueryProps;
+---
+
+<StatsReact query={query} variables={variables} data={data} client:visible />
