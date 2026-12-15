@@ -16,7 +16,7 @@
     "video": "/videos/diagnostico.mp4",
     "poster": "/images/diagnostico-poster.webp",
     "videoBadge": "2 min · Activa el sonido",
-    "ctaLabel": "¡Quiero agendar mi diagnóstico gratuito!"
+    "ctaLabel": "¡Quiero agendar mi diagnóstico!"
   },
   "session": {
     "title": "Diseñamos juntos tu ruta en una sola sesión",
@@ -77,6 +77,6 @@
   "finalCta": {
     "title": "Tu inglés puede avanzar más rápido de lo que crees",
     "text": "Agenda tu diagnóstico gratuito y empieza tus clases en una semana.",
-    "ctaLabel": "¡Quiero agendar mi diagnóstico gratuito!"
+    "ctaLabel": "¡Quiero agendar mi diagnóstico!"
   }
 }
