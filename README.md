@@ -94,9 +94,10 @@ archivos) sin tocar el sitio que ya vive en la raíz.
    |---|---|
    | `diagnostico-gratis/` | La página |
    | `_astro/` | CSS y JS compilados |
-   | `images/` | Logo, logos, testimonios, póster e imagen de la landing |
-   | `videos/` | Video del hero |
+   | `images/` | Logo, logos, testimonios, foto, mascotas, póster e imagen de la landing |
+   | `videos/` | Video del hero (solo si `hero.video` tiene valor) |
    | `favicon.svg` | Favicon |
+   | `favicon.png` | Favicon de respaldo |
 
 3. **No** subas nada más: ni el resto de páginas (`index.html`, `cursos/`,
    `blog/`, `404.html`…), ni `admin/`, `sitemap-*.xml`, `robots.txt`,
