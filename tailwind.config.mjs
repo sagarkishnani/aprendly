@@ -9,8 +9,8 @@ export default {
     },
     fontSize: {
       'display':     ['clamp(2.5rem, 4.6vw + 0.6rem, 4.5rem)',      { lineHeight: '1.04', letterSpacing: '-0.035em', fontWeight: '700' }],
-      'heading-xl':  ['clamp(2.25rem, 3.6vw + 0.6rem, 3.5rem)',     { lineHeight: '1.06', letterSpacing: '-0.035em', fontWeight: '700' }],
-      'heading-lg':  ['clamp(2rem, 2.8vw + 0.6rem, 3rem)',          { lineHeight: '1.08', letterSpacing: '-0.03em',  fontWeight: '700' }],
+      'heading-xl':  ['clamp(2.25rem, 3.6vw + 0.6rem, 3.25rem)',    { lineHeight: '1.06', letterSpacing: '-0.035em', fontWeight: '700' }],
+      'heading-lg':  ['clamp(2rem, 2.8vw + 0.6rem, 2.75rem)',       { lineHeight: '1.08', letterSpacing: '-0.03em',  fontWeight: '700' }],
       'heading-md':  ['clamp(1.75rem, 2vw + 0.6rem, 2.5rem)',       { lineHeight: '1.1',  letterSpacing: '-0.03em',  fontWeight: '700' }],
       'heading-sm':  ['clamp(1.5rem, 1.2vw + 0.7rem, 2rem)',        { lineHeight: '1.15', letterSpacing: '-0.025em', fontWeight: '700' }],
       'heading-xs':  ['clamp(1.25rem, 0.6vw + 0.9rem, 1.5rem)',     { lineHeight: '1.25', letterSpacing: '-0.02em',  fontWeight: '600' }],
@@ -102,6 +102,19 @@ export default {
           '0%':   { opacity: '0' },
           '100%': { opacity: '1' },
         },
+        'step-in': {
+          '0%':   { opacity: '0', transform: 'translateX(32px)' },
+          '100%': { opacity: '1', transform: 'none' },
+        },
+        'step-back': {
+          '0%':   { opacity: '0', transform: 'translateX(-32px)' },
+          '100%': { opacity: '1', transform: 'none' },
+        },
+        pop: {
+          '0%':   { opacity: '0', transform: 'scale(.6)' },
+          '60%':  { transform: 'scale(1.08)' },
+          '100%': { opacity: '1', transform: 'none' },
+        },
         pulse: {
           '0%':   { boxShadow: '0 0 0 0 rgba(244, 56, 112, 0.5)' },
           '100%': { boxShadow: '0 0 0 12px rgba(244, 56, 112, 0)' },
@@ -113,6 +126,9 @@ export default {
         'play-ping': 'play-ping 1.8s ease-out infinite',
         'zoom-in': 'zoom-in 700ms cubic-bezier(0.22, 1, 0.36, 1) both',
         'fade-in': 'fade-in 500ms ease both',
+        'step-in': 'step-in 700ms cubic-bezier(0.22, 1, 0.36, 1) both',
+        'step-back': 'step-back 700ms cubic-bezier(0.22, 1, 0.36, 1) both',
+        pop: 'pop 800ms cubic-bezier(0.22, 1, 0.36, 1) both',
       },
     },
   },

@@ -3,22 +3,13 @@
     "logo": "/images/logo.svg",
     "logoAlt": "Aprendly",
     "links": [
-      {
-        "label": "Cursos",
-        "url": "/cursos",
-        "children": [
-          { "label": "Todos los cursos", "description": "Explora el catálogo completo", "url": "/cursos" },
-          { "label": "Cursos grupales en vivo", "description": "Máx. 8 alumnos por clase", "url": "/cursos?tipo=grupal" },
-          { "label": "Clases 1 a 1", "description": "Paquetes de horas a tu ritmo", "url": "/cursos?tipo=1a1" },
-          { "label": "Preparación de exámenes", "description": "TOEFL, IELTS y Cambridge", "url": "/cursos?objetivo=examenes" },
-          { "label": "Talleres y recursos", "description": "Eventos, clubs y ebooks", "url": "/cursos?tipo=taller" }
-        ]
-      },
+      { "label": "Programas", "url": "/programas" },
       { "label": "Ruta de aprendizaje", "url": "/ruta-de-aprendizaje" },
-      { "label": "Nosotros", "url": "/nosotros" },
-      { "label": "Para empresas", "url": "/empresas" }
+      { "label": "Para empresas", "url": "/empresas" },
+      { "label": "Eventos", "url": "/eventos" },
+      { "label": "Nosotros", "url": "/nosotros" }
     ],
-    "cta": { "label": "Contacto", "url": "/contacto" }
+    "cta": { "label": "Diagnóstico gratis", "url": "/diagnostico-gratis" }
   },
   "footer": {
     "tagline": "Rutas de aprendizaje, clases personalizadas y programas para organizaciones. Aprende inglés con propósito.",
@@ -26,10 +17,10 @@
       {
         "title": "Aprende",
         "links": [
-          { "label": "Cursos grupales", "url": "/cursos?tipo=grupal" },
-          { "label": "Clases 1 a 1", "url": "/cursos?tipo=1a1" },
+          { "label": "Cursos grupales", "url": "/programas?tipo=programa" },
+          { "label": "Clases 1 a 1", "url": "/programas?tipo=1a1" },
           { "label": "Ruta de aprendizaje", "url": "/ruta-de-aprendizaje" },
-          { "label": "Talleres y recursos", "url": "/cursos?tipo=taller" }
+          { "label": "Talleres y recursos", "url": "/programas?tipo=taller" }
         ]
       },
       {
