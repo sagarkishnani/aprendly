@@ -54,7 +54,12 @@ function playReveal(el: MotionElement) {
   }, 1400 + delayOf(el));
 }
 
+function isScrolledToBottom(viewportHeight: number) {
+  return window.scrollY + viewportHeight >= document.documentElement.scrollHeight - 2;
+}
+
 function updateReveals(viewportHeight: number) {
+  const atBottom = isScrolledToBottom(viewportHeight);
   for (const el of all("[data-reveal]")) {
     if (el.__revealState === 2) continue;
     if (!el.__revealState) {
@@ -62,7 +67,8 @@ function updateReveals(viewportHeight: number) {
       continue;
     }
     const rect = el.getBoundingClientRect();
-    if (rect.top < viewportHeight * 0.9 && rect.bottom > 0) playReveal(el);
+    const crossedTriggerLine = rect.top < viewportHeight * 0.9;
+    if ((crossedTriggerLine || atBottom) && rect.top < viewportHeight && rect.bottom > 0) playReveal(el);
   }
 }
 
