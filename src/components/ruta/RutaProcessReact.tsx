@@ -35,7 +35,7 @@ export default function RutaProcessReact(props: TinaPageProps) {
   if (!process) return <div hidden />;
 
   return (
-    <section className="rounded-[32px] bg-brand-night py-20 text-white md:rounded-[56px] md:py-[120px]">
+    <section className="rounded-[32px] bg-brand-night py-20 text-white md:rounded-[56px] md:py-[88px]">
       <div className="container-xl">
         <div className="mb-12 text-center md:mb-[72px]">
           <h2 className="mb-3.5 text-heading-lg" suppressHydrationWarning data-reveal="up" data-tina-field={tinaField(process, "title")}>
@@ -44,11 +44,6 @@ export default function RutaProcessReact(props: TinaPageProps) {
           <p className="mx-auto max-w-[480px] text-[17px] leading-[1.65] text-brand-primary-light" suppressHydrationWarning data-reveal="up" data-delay="100" data-tina-field={tinaField(process, "text")}>
             {process.text}
           </p>
-          {process.scrollHint && (
-            <p className="mt-9 text-caption-sm font-semibold tracking-[3px] text-[#9C8FC8]" aria-hidden data-tina-field={tinaField(process, "scrollHint")}>
-              {process.scrollHint}
-            </p>
-          )}
         </div>
         <div data-timeline className="relative mx-auto max-w-[1080px]">
           <div className="absolute bottom-0 left-4 top-0 -ml-px w-0.5 rounded-sm bg-brand-dusk md:left-1/2" />

@@ -41,7 +41,7 @@ export default function RutaHeroReact(props: TinaPageProps) {
   if (!hero) return <div hidden />;
 
   return (
-    <section className="pb-20 pt-10 md:pt-[72px] lg:pb-[120px]">
+    <section className="pb-20 pt-10 md:pt-14 lg:pb-[88px]">
       <div className="container-xl grid items-center gap-12 lg:grid-cols-2 lg:gap-[72px]">
         <div>
           <Eyebrow variant="pink" tilted className="mb-6" suppressHydrationWarning data-reveal="up" data-tina-field={tinaField(hero, "eyebrow")}>
@@ -56,7 +56,7 @@ export default function RutaHeroReact(props: TinaPageProps) {
           </p>
           <div className="flex flex-wrap gap-3" suppressHydrationWarning data-reveal="up" data-delay="240">
             {hero.primary?.label && (
-              <ArrowLink href={hero.primary.url || "#simulador"} size="lg" data-tina-field={tinaField(hero, "primary")}>
+              <ArrowLink href={hero.primary.url || "/diagnostico-gratis"} size="lg" data-tina-field={tinaField(hero, "primary")}>
                 {hero.primary.label}
               </ArrowLink>
             )}

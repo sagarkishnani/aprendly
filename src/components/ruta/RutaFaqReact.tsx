@@ -28,8 +28,19 @@ function FaqItem({ item, index, open, onToggle }: { item: any; index: number; op
           </span>
         </button>
       </h3>
-      <div id={answerId} hidden={!open} className="max-w-[760px] px-5 pb-[26px] text-[15px] leading-[1.7] text-content-muted md:px-7" data-tina-field={tinaField(item, "answer")}>
-        {item.answer}
+      <div
+        id={answerId}
+        aria-hidden={!open}
+        className={`grid transition-[grid-template-rows] duration-700 ease-[cubic-bezier(.22,1,.36,1)] ${open ? "grid-rows-[1fr]" : "grid-rows-[0fr]"}`}
+      >
+        <div className="min-h-0 overflow-hidden">
+          <p
+            className={`max-w-[760px] px-5 pb-[26px] text-[15px] leading-[1.7] text-content-muted transition-opacity duration-[600ms] md:px-7 ${open ? "opacity-100" : "opacity-0"}`}
+            data-tina-field={tinaField(item, "answer")}
+          >
+            {item.answer}
+          </p>
+        </div>
       </div>
     </div>
   );
@@ -42,7 +53,7 @@ export default function RutaFaqReact(props: TinaPageProps) {
   if (!faq?.items?.length) return <div hidden />;
 
   return (
-    <section className="pb-20 md:pb-[120px]">
+    <section className="py-20 md:py-[88px]">
       <div className="mx-auto w-full max-w-[960px] px-4 sm:px-6 lg:px-8">
         <h2 className="mb-10 text-center text-heading-lg" suppressHydrationWarning data-reveal="up" data-tina-field={tinaField(faq, "title")}>
           {faq.title}
