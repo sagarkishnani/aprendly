@@ -36,7 +36,7 @@ export default function FinalCtaReact({ cal, ...props }: DiagnosticoQueryProps &
   return (
     <section className="relative overflow-hidden bg-brand-primary pb-32 pt-16 text-center text-white md:pt-20 lg:pb-20">
       <Mascots />
-      <div className="container-lg relative flex max-w-[860px] flex-col items-center md:px-32 xl:px-8">
+      <div className="container-lg relative flex max-w-[860px] flex-col items-center md:px-36 xl:px-8">
         <h2 data-reveal="up" suppressHydrationWarning className="mb-3.5 text-[32px] font-bold leading-[1.1] tracking-[-0.03em] [text-wrap:balance] md:text-[44px]" data-tina-field={tinaField(finalCta, "title")}>
           {finalCta.title}
         </h2>
