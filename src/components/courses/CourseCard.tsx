@@ -1,12 +1,10 @@
 import { FaStar } from "react-icons/fa6";
-import ArrowLink from "../ui/ArrowLink";
-import { courseHref, formatCount, formatPrice, type CourseSummary } from "./courseUtils";
+import { courseCardHref, formatPrice, type CourseSummary } from "./courseUtils";
 
 export interface CourseCardLabels {
   typeLabel: string;
   bestSellerLabel: string;
   newLabel: string;
-  studentsSuffix: string;
   ctaLabel: string;
 }
 
@@ -36,7 +34,7 @@ function CourseBadges({ course, labels }: { course: CourseSummary; labels: Cours
 }
 
 export default function CourseCard({ course, labels, tinaFieldFor, delay }: Props) {
-  const href = courseHref(course.slug);
+  const href = courseCardHref(course);
   return (
     <article suppressHydrationWarning data-reveal="up" data-delay={delay} className="flex flex-col gap-2.5">
       <a
@@ -73,11 +71,6 @@ export default function CourseCard({ course, labels, tinaFieldFor, delay }: Prop
         </h3>
         <div className="mb-4 flex flex-wrap items-center gap-x-3.5 gap-y-1 text-caption-md text-content-muted">
           {course.lessons && <span>{course.lessons}</span>}
-          {course.students != null && (
-            <span>
-              {formatCount(course.students)} {labels.studentsSuffix}
-            </span>
-          )}
           {course.rating != null && (
             <span className="ml-auto flex items-center gap-1 font-semibold text-content">
               <FaStar className="h-3.5 w-3.5 text-brand-pink" aria-hidden />
@@ -92,9 +85,13 @@ export default function CourseCard({ course, labels, tinaFieldFor, delay }: Prop
               {course.priceUnit && <span className="whitespace-nowrap text-caption-md font-medium text-content-subtle">{course.priceUnit}</span>}
             </p>
           )}
-          <ArrowLink href={href} className="shrink-0" aria-label={`${labels.ctaLabel}: ${course.title}`}>
+          <a
+            href={href}
+            aria-label={`${labels.ctaLabel}: ${course.title}`}
+            className="flex h-10 shrink-0 items-center rounded-full bg-brand-ink px-4 text-[13px] font-semibold text-white transition-colors duration-500 ease-out-expo hover:bg-brand-primary"
+          >
             {labels.ctaLabel}
-          </ArrowLink>
+          </a>
         </div>
       </div>
     </article>

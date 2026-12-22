@@ -113,6 +113,12 @@ const detailField: TinaField = {
         { name: "benefits", label: "Beneficios", type: "string", list: true },
         { name: "routeLabel", label: "Ruta completa: título", type: "string", description: "Ej.: Ruta completa · 4 niveles" },
         { name: "routePrice", label: "Ruta completa: precio (S/)", type: "number" },
+        {
+          name: "routeSavings",
+          label: "Ruta completa: ahorro (S/)",
+          type: "number",
+          description: "Vacío = precio por nivel × niveles − precio de la ruta.",
+        },
       ],
     },
   ],
@@ -120,14 +126,14 @@ const detailField: TinaField = {
 
 export const courseCollection: Collection = {
   name: "course",
-  label: "Cursos",
+  label: "Programas",
   path: "src/content/courses",
   format: "json",
   ui: {
-    router: ({ document }) => `/cursos/${document._sys.filename}`,
+    router: ({ document }) => ((document as { linkUrl?: string }).linkUrl ? undefined : `/programas/${document._sys.filename}`),
   },
   fields: [
-    { name: "title", label: "Nombre del curso", type: "string", isTitle: true, required: true },
+    { name: "title", label: "Nombre del programa", type: "string", isTitle: true, required: true },
     { name: "type", label: "Tipo", type: "string", options: COURSE_TYPES, required: true },
     { name: "goal", label: "Objetivo", type: "string", options: COURSE_GOALS, required: true },
     { name: "levelFrom", label: "Nivel inicial (MCER)", type: "string", options: CEFR_LEVELS },
@@ -148,6 +154,12 @@ export const courseCollection: Collection = {
     { name: "bestSeller", label: "Top ventas", type: "boolean" },
     { name: "isNew", label: "Nuevo", type: "boolean" },
     { name: "live", label: "Clases en vivo", type: "boolean" },
+    {
+      name: "linkUrl",
+      label: "Enlace de la tarjeta (opcional)",
+      type: "string",
+      description: "Si lo llenas, la tarjeta lleva a esta URL (p. ej. /eventos/movie-club) y no se genera página de detalle.",
+    },
     { name: "showOnHome", label: "Mostrar en la portada", type: "boolean" },
     { name: "homeOrder", label: "Orden en la portada", type: "number" },
     {

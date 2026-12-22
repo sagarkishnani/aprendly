@@ -1,37 +1,37 @@
 {
-  "title": "Inglés para el trabajo",
-  "type": "grupal",
+  "title": "Inglés para los negocios",
+  "type": "programa",
   "goal": "trabajo",
   "levelFrom": "A2",
-  "levelTo": "C1",
-  "tag": "PROFESIONAL",
-  "excerpt": "Reuniones, correos, presentaciones y negociación para comunicarte con claridad en tu día laboral.",
+  "levelTo": "C2",
+  "tag": "NEGOCIOS",
+  "excerpt": "Reuniones, correos, presentaciones y negociación para comunicarte con seguridad en tu trabajo.",
   "image": "/images/stock/1517245386807-bb43f82c33c4.webp",
-  "imageAlt": "Inglés para el trabajo",
-  "price": 320,
-  "priceUnit": "/ nivel",
-  "lessons": "36 clases/nivel",
-  "duration": "12 semanas",
-  "levelsLabel": "4 niveles (A2 → C1)",
-  "format": "Online en vivo · máx. 8 alumnos",
+  "imageAlt": "Profesionales en una reunión de negocios",
+  "price": 540,
+  "priceUnit": "/ mes",
+  "lessons": "Requisito: A2",
+  "duration": "4 meses",
+  "levelsLabel": "Base de inglés (A2)",
+  "format": "Programa personalizado · online en vivo",
   "students": 980,
   "rating": 4.9,
-  "popularity": 9,
+  "popularity": 70,
   "bestSeller": true,
   "isNew": false,
   "live": true,
   "showOnHome": true,
-  "homeOrder": 2,
+  "homeOrder": 1,
   "detail": {
-    "headline": "Inglés para el trabajo: comunica con claridad y seguridad",
-    "badge": "PROGRAMA GRUPAL",
+    "headline": "Inglés para los negocios: comunica con claridad y seguridad",
+    "badge": "PROGRAMA ESPECIALIZADO",
     "stats": [
       {
-        "text": "4 NIVELES",
+        "text": "4 MESES",
         "emphasis": true
       },
       {
-        "text": "48 CLASES EN VIVO DE 60 MIN",
+        "text": "CLASES EN VIVO DE 60 MIN",
         "emphasis": true
       },
       {
@@ -43,7 +43,7 @@
         "emphasis": false
       }
     ],
-    "statsNote": "Clases en inglés con apoyo en español · Máx. 8 alumnos · Certificado Aprendly con nivel MCER",
+    "statsNote": "Programa personalizado · online en vivo · Certificado Aprendly · Requisito: base de inglés (A2)",
     "teachers": [
       {
         "teacher": "src/content/teachers/valeria.json"
@@ -69,7 +69,7 @@
     "facts": [
       {
         "icon": "modules",
-        "text": "4 niveles y 48 clases"
+        "text": "Programa de 4 meses"
       },
       {
         "icon": "clock",
@@ -82,7 +82,7 @@
     ],
     "modules": [
       {
-        "badge": "NIVEL 1 · A2",
+        "badge": "MES 1",
         "title": "Comunicación profesional esencial",
         "image": "/images/stock/1521737604893-d14cc237f11d.webp",
         "imageAlt": "Colegas conversando en una oficina",
@@ -108,7 +108,7 @@
         ]
       },
       {
-        "badge": "NIVEL 2 · B1",
+        "badge": "MES 2",
         "title": "Reuniones y correos",
         "image": "/images/stock/1552664730-d307ca884978.webp",
         "imageAlt": "Equipo en una reunión de trabajo",
@@ -134,7 +134,7 @@
         ]
       },
       {
-        "badge": "NIVEL 3 · B2",
+        "badge": "MES 3",
         "title": "Presentaciones con impacto",
         "image": "/images/stock/1600880292203-757bb62b4baf.webp",
         "imageAlt": "Colegas celebrando un logro",
@@ -160,7 +160,7 @@
         ]
       },
       {
-        "badge": "NIVEL 4 · C1",
+        "badge": "MES 4",
         "title": "Negociación y liderazgo",
         "image": "/images/stock/1531482615713-2afd69097998.webp",
         "imageAlt": "Profesionales trabajando frente a una laptop",
@@ -192,9 +192,9 @@
       "level": "B2"
     },
     "purchase": {
-      "heading": "Programa grupal · 4 niveles",
-      "originalPrice": 400,
-      "note": "+ clase de prueba gratis",
+      "heading": "Programa personalizado · 4 meses",
+      "originalPrice": 690,
+      "note": "al mes · + asesoría gratuita de 15 min",
       "levels": [
         "A2",
         "B1",
@@ -213,8 +213,9 @@
         "Grabaciones y material descargable",
         "Examen mensual y reporte de progreso por módulo"
       ],
-      "routeLabel": "Ruta completa · 4 niveles",
-      "routePrice": 1090
+      "routeLabel": "Programa completo · 4 meses",
+      "routePrice": 2160,
+      "routeSavings": 690
     }
   }
 }

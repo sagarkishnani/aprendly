@@ -19,6 +19,7 @@ export interface CourseSummary {
   bestSeller?: boolean | null;
   isNew?: boolean | null;
   live?: boolean | null;
+  linkUrl?: string | null;
 }
 
 export function formatPrice(amount: number): string {
@@ -42,7 +43,11 @@ export function courseCoversLevel(course: CourseSummary, level: string): boolean
 }
 
 export function courseHref(slug: string): string {
-  return `/cursos/${slug}`;
+  return `/programas/${slug}`;
+}
+
+export function courseCardHref(course: CourseSummary): string {
+  return course.linkUrl || courseHref(course.slug);
 }
 
 export function withQuery(url: string, params: Record<string, string | undefined>): string {

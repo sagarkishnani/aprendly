@@ -20,6 +20,9 @@ function includeInSitemap(page) {
 export default defineConfig({
   site: 'https://aprendlynow.com',
   base,
+  redirects: {
+    '/cursos': '/programas',
+  },
   prefetch: {
     prefetchAll: true,
     defaultStrategy: 'hover',

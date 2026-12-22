@@ -1,0 +1,209 @@
+{
+  "title": "Preparación para IELTS",
+  "type": "programa",
+  "goal": "examenes",
+  "levelFrom": "B2",
+  "levelTo": "C2",
+  "tag": "EXÁMENES",
+  "excerpt": "Estrategia, simulacros y feedback en cada habilidad para llegar al puntaje que necesitas.",
+  "image": "/images/stock/1434030216411-0b793f4b4173.webp",
+  "imageAlt": "Persona estudiando para un examen",
+  "price": 620,
+  "priceUnit": "/ mes",
+  "lessons": "Requisito: B2",
+  "duration": "4 meses",
+  "levelsLabel": "Nivel B2",
+  "format": "Programa personalizado · online en vivo",
+  "rating": 4.9,
+  "popularity": 30,
+  "bestSeller": false,
+  "isNew": false,
+  "live": true,
+  "showOnHome": true,
+  "homeOrder": 4,
+  "detail": {
+    "headline": "Preparación para IELTS: llega al puntaje que necesitas",
+    "badge": "PROGRAMA ESPECIALIZADO",
+    "stats": [
+      {
+        "text": "4 MESES",
+        "emphasis": true
+      },
+      {
+        "text": "CLASES EN VIVO DE 60 MIN",
+        "emphasis": true
+      }
+    ],
+    "statsNote": "Programa personalizado · online en vivo · Certificado Aprendly · Requisito: nivel B2",
+    "teachers": [
+      {
+        "teacher": "src/content/teachers/valeria.json"
+      },
+      {
+        "teacher": "src/content/teachers/camila.json"
+      },
+      {
+        "teacher": "src/content/teachers/lucia.json"
+      },
+      {
+        "teacher": "src/content/teachers/andrea.json"
+      }
+    ],
+    "video": {
+      "poster": "/images/curso-video.webp",
+      "posterAlt": "Equipo en reunión practicando inglés",
+      "url": "",
+      "caption": "Conoce el programa · 1:24"
+    },
+    "aboutTitle": "¿Qué aprenderás en este programa?",
+    "aboutText": "Trabaja la estrategia de cada sección del IELTS con simulacros cronometrados y corrección detallada de writing y speaking. Cada mes te enfocas en habilidades concretas con clases en vivo y feedback personalizado después de cada sesión.",
+    "facts": [
+      {
+        "icon": "modules",
+        "text": "Programa de 4 meses"
+      },
+      {
+        "icon": "clock",
+        "text": "Clases de 60 min"
+      },
+      {
+        "icon": "teacher",
+        "text": "Profesores certificados"
+      }
+    ],
+    "modules": [
+      {
+        "badge": "MES 1",
+        "title": "Diagnóstico y listening",
+        "image": "/images/stock/1434030216411-0b793f4b4173.webp",
+        "imageAlt": "Persona estudiando para un examen",
+        "description": "Conoce el formato del examen, mide tu punto de partida y domina las estrategias de listening.",
+        "meta": "12 CLASES DE 60 MIN",
+        "lessons": [
+          {
+            "title": "Formato y criterios del IELTS",
+            "duration": "60 min"
+          },
+          {
+            "title": "Simulacro de diagnóstico",
+            "duration": "60 min"
+          },
+          {
+            "title": "Listening: secciones 1 y 2",
+            "duration": "60 min"
+          },
+          {
+            "title": "Listening: secciones 3 y 4",
+            "duration": "60 min"
+          }
+        ]
+      },
+      {
+        "badge": "MES 2",
+        "title": "Reading",
+        "image": "/images/stock/1456513080510-7bf3a84b82f8.webp",
+        "imageAlt": "Libro abierto sobre una mesa",
+        "description": "Lee más rápido y responde cada tipo de pregunta con técnicas probadas.",
+        "meta": "12 CLASES DE 60 MIN",
+        "lessons": [
+          {
+            "title": "Skimming y scanning",
+            "duration": "60 min"
+          },
+          {
+            "title": "True / False / Not Given",
+            "duration": "60 min"
+          },
+          {
+            "title": "Matching headings",
+            "duration": "60 min"
+          },
+          {
+            "title": "Simulacro de reading",
+            "duration": "60 min"
+          }
+        ]
+      },
+      {
+        "badge": "MES 3",
+        "title": "Writing",
+        "image": "/images/stock/1503676260728-1c00da094a0b.webp",
+        "imageAlt": "Persona estudiando con una laptop",
+        "description": "Estructura tus respuestas de Task 1 y Task 2 y recibe corrección detallada de cada ensayo.",
+        "meta": "12 CLASES DE 60 MIN",
+        "lessons": [
+          {
+            "title": "Task 1: gráficos y procesos",
+            "duration": "60 min"
+          },
+          {
+            "title": "Task 2: estructura del ensayo",
+            "duration": "60 min"
+          },
+          {
+            "title": "Cohesión y vocabulario",
+            "duration": "60 min"
+          },
+          {
+            "title": "Corrección de ensayos",
+            "duration": "60 min"
+          }
+        ]
+      },
+      {
+        "badge": "MES 4",
+        "title": "Speaking y simulacro final",
+        "image": "/images/stock/1488190211105-8b0e65b80b4e.webp",
+        "imageAlt": "Estudiante preparando un examen",
+        "description": "Practica las tres partes del speaking y rinde un simulacro completo con retroalimentación.",
+        "meta": "12 CLASES DE 60 MIN",
+        "lessons": [
+          {
+            "title": "Speaking: parte 1",
+            "duration": "60 min"
+          },
+          {
+            "title": "Speaking: parte 2",
+            "duration": "60 min"
+          },
+          {
+            "title": "Speaking: parte 3",
+            "duration": "60 min"
+          },
+          {
+            "title": "Simulacro final",
+            "duration": "60 min"
+          }
+        ]
+      }
+    ],
+    "certificate": {
+      "title": "Certificado Aprendly con nivel MCER",
+      "text": "Al aprobar cada nivel recibes un certificado digital verificable que puedes compartir en LinkedIn.",
+      "level": "C1"
+    },
+    "purchase": {
+      "heading": "Programa personalizado · 4 meses",
+      "originalPrice": 790,
+      "note": "al mes · + asesoría gratuita de 15 min",
+      "levels": [
+        "B2",
+        "C1"
+      ],
+      "defaultLevel": "B2",
+      "schedules": [
+        "Lun · Mié · Vie — 7:00 a.m.",
+        "Lun · Mié · Vie — 7:30 p.m.",
+        "Mar · Jue — 8:00 p.m. + Sáb 9:00 a.m."
+      ],
+      "offerEndsAt": "2026-12-31T23:59:00.000Z",
+      "benefits": [
+        "Clases de 60 min con feedback en cada sesión",
+        "Grabaciones y material descargable",
+        "Examen mensual y reporte de progreso por módulo"
+      ],
+      "routeLabel": "Programa completo · 4 meses",
+      "routePrice": 2480
+    }
+  }
+}

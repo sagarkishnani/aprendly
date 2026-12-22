@@ -1,0 +1,211 @@
+{
+  "title": "Inglés para tecnología",
+  "type": "programa",
+  "goal": "tech",
+  "levelFrom": "A2",
+  "levelTo": "C2",
+  "tag": "TECNOLOGÍA",
+  "excerpt": "Vocabulario técnico, dailies, entrevistas y documentación para crecer en el sector tech.",
+  "image": "/images/stock/1531482615713-2afd69097998.webp",
+  "imageAlt": "Equipo de tecnología trabajando frente a una laptop",
+  "price": 540,
+  "priceUnit": "/ mes",
+  "lessons": "Requisito: A2",
+  "duration": "4 meses",
+  "levelsLabel": "Base de inglés (A2)",
+  "format": "Programa personalizado · online en vivo",
+  "rating": 4.9,
+  "popularity": 60,
+  "bestSeller": true,
+  "isNew": false,
+  "live": true,
+  "showOnHome": true,
+  "homeOrder": 2,
+  "detail": {
+    "headline": "Inglés para tecnología: participa en equipos globales con confianza",
+    "badge": "PROGRAMA ESPECIALIZADO",
+    "stats": [
+      {
+        "text": "4 MESES",
+        "emphasis": true
+      },
+      {
+        "text": "CLASES EN VIVO DE 60 MIN",
+        "emphasis": true
+      }
+    ],
+    "statsNote": "Programa personalizado · online en vivo · Certificado Aprendly · Requisito: base de inglés (A2)",
+    "teachers": [
+      {
+        "teacher": "src/content/teachers/valeria.json"
+      },
+      {
+        "teacher": "src/content/teachers/camila.json"
+      },
+      {
+        "teacher": "src/content/teachers/lucia.json"
+      },
+      {
+        "teacher": "src/content/teachers/andrea.json"
+      }
+    ],
+    "video": {
+      "poster": "/images/curso-video.webp",
+      "posterAlt": "Equipo en reunión practicando inglés",
+      "url": "",
+      "caption": "Conoce el programa · 1:24"
+    },
+    "aboutTitle": "¿Qué aprenderás en este programa?",
+    "aboutText": "Practica dailies, revisiones de código, documentación y entrevistas técnicas con situaciones reales del sector tech. Cada mes trabajas un objetivo concreto con clases en vivo y feedback personalizado después de cada sesión.",
+    "facts": [
+      {
+        "icon": "modules",
+        "text": "Programa de 4 meses"
+      },
+      {
+        "icon": "clock",
+        "text": "Clases de 60 min"
+      },
+      {
+        "icon": "teacher",
+        "text": "Profesores certificados"
+      }
+    ],
+    "modules": [
+      {
+        "badge": "MES 1",
+        "title": "Tu día a día en tech",
+        "image": "/images/stock/1521737604893-d14cc237f11d.webp",
+        "imageAlt": "Colegas conversando en una oficina",
+        "description": "Preséntate, explica tu rol y tu stack, y participa en dailies y stand-ups con tu equipo.",
+        "meta": "12 CLASES DE 60 MIN",
+        "lessons": [
+          {
+            "title": "Presentarte en un equipo global",
+            "duration": "60 min"
+          },
+          {
+            "title": "Explicar tu stack y tu rol",
+            "duration": "60 min"
+          },
+          {
+            "title": "Dailies y stand-ups",
+            "duration": "60 min"
+          },
+          {
+            "title": "Pedir ayuda y aclarar dudas",
+            "duration": "60 min"
+          }
+        ]
+      },
+      {
+        "badge": "MES 2",
+        "title": "Documentación y comunicación escrita",
+        "image": "/images/stock/1552664730-d307ca884978.webp",
+        "imageAlt": "Equipo en una reunión de trabajo",
+        "description": "Escribe tickets, pull requests y mensajes claros en Slack o por correo con el tono adecuado.",
+        "meta": "12 CLASES DE 60 MIN",
+        "lessons": [
+          {
+            "title": "Tickets y reportes de bugs",
+            "duration": "60 min"
+          },
+          {
+            "title": "Pull requests y code reviews",
+            "duration": "60 min"
+          },
+          {
+            "title": "Mensajes asíncronos claros",
+            "duration": "60 min"
+          },
+          {
+            "title": "Documentación técnica",
+            "duration": "60 min"
+          }
+        ]
+      },
+      {
+        "badge": "MES 3",
+        "title": "Reuniones y demos",
+        "image": "/images/stock/1600880292203-757bb62b4baf.webp",
+        "imageAlt": "Colegas celebrando un logro",
+        "description": "Presenta avances, explica decisiones técnicas y responde preguntas en demos y retrospectivas.",
+        "meta": "12 CLASES DE 60 MIN",
+        "lessons": [
+          {
+            "title": "Planning y estimaciones",
+            "duration": "60 min"
+          },
+          {
+            "title": "Explicar decisiones técnicas",
+            "duration": "60 min"
+          },
+          {
+            "title": "Demos de producto",
+            "duration": "60 min"
+          },
+          {
+            "title": "Retrospectivas",
+            "duration": "60 min"
+          }
+        ]
+      },
+      {
+        "badge": "MES 4",
+        "title": "Entrevistas y crecimiento profesional",
+        "image": "/images/stock/1531482615713-2afd69097998.webp",
+        "imageAlt": "Profesionales trabajando frente a una laptop",
+        "description": "Prepárate para entrevistas técnicas y conversaciones de carrera en empresas internacionales.",
+        "meta": "12 CLASES DE 60 MIN",
+        "lessons": [
+          {
+            "title": "Entrevista de comportamiento",
+            "duration": "60 min"
+          },
+          {
+            "title": "Entrevista técnica en vivo",
+            "duration": "60 min"
+          },
+          {
+            "title": "Negociar tu oferta",
+            "duration": "60 min"
+          },
+          {
+            "title": "Simulación final",
+            "duration": "60 min"
+          }
+        ]
+      }
+    ],
+    "certificate": {
+      "title": "Certificado Aprendly con nivel MCER",
+      "text": "Al aprobar cada nivel recibes un certificado digital verificable que puedes compartir en LinkedIn.",
+      "level": "B2"
+    },
+    "purchase": {
+      "heading": "Programa personalizado · 4 meses",
+      "originalPrice": 690,
+      "note": "al mes · + asesoría gratuita de 15 min",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "defaultLevel": "B1",
+      "schedules": [
+        "Lun · Mié · Vie — 7:00 a.m.",
+        "Lun · Mié · Vie — 7:30 p.m.",
+        "Mar · Jue — 8:00 p.m. + Sáb 9:00 a.m."
+      ],
+      "offerEndsAt": "2026-12-31T23:59:00.000Z",
+      "benefits": [
+        "Clases de 60 min con feedback en cada sesión",
+        "Grabaciones y material descargable",
+        "Examen mensual y reporte de progreso por módulo"
+      ],
+      "routeLabel": "Programa completo · 4 meses",
+      "routePrice": 2160
+    }
+  }
+}

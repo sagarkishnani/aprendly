@@ -1,0 +1,211 @@
+{
+  "title": "Inglés para viajes",
+  "type": "programa",
+  "goal": "viajes",
+  "levelFrom": "A2",
+  "levelTo": "C2",
+  "tag": "VIAJES",
+  "excerpt": "Aeropuertos, hoteles, transporte y situaciones cotidianas para moverte con confianza por el mundo.",
+  "image": "/images/stock/1436491865332-7a61a109cc05.webp",
+  "imageAlt": "Avión despegando al atardecer",
+  "price": 540,
+  "priceUnit": "/ mes",
+  "lessons": "Requisito: A2",
+  "duration": "4 meses",
+  "levelsLabel": "Base de inglés (A2)",
+  "format": "Programa personalizado · online en vivo",
+  "rating": 4.9,
+  "popularity": 40,
+  "bestSeller": false,
+  "isNew": false,
+  "live": true,
+  "showOnHome": true,
+  "homeOrder": 3,
+  "detail": {
+    "headline": "Inglés para viajes: muévete por el mundo con confianza",
+    "badge": "PROGRAMA ESPECIALIZADO",
+    "stats": [
+      {
+        "text": "4 MESES",
+        "emphasis": true
+      },
+      {
+        "text": "CLASES EN VIVO DE 60 MIN",
+        "emphasis": true
+      }
+    ],
+    "statsNote": "Programa personalizado · online en vivo · Certificado Aprendly · Requisito: base de inglés (A2)",
+    "teachers": [
+      {
+        "teacher": "src/content/teachers/valeria.json"
+      },
+      {
+        "teacher": "src/content/teachers/camila.json"
+      },
+      {
+        "teacher": "src/content/teachers/lucia.json"
+      },
+      {
+        "teacher": "src/content/teachers/andrea.json"
+      }
+    ],
+    "video": {
+      "poster": "/images/curso-video.webp",
+      "posterAlt": "Equipo en reunión practicando inglés",
+      "url": "",
+      "caption": "Conoce el programa · 1:24"
+    },
+    "aboutTitle": "¿Qué aprenderás en este programa?",
+    "aboutText": "Practica las situaciones que vas a vivir en cada viaje: aeropuertos, hoteles, restaurantes, transporte e imprevistos. Cada mes trabajas un objetivo concreto con clases en vivo y feedback personalizado después de cada sesión.",
+    "facts": [
+      {
+        "icon": "modules",
+        "text": "Programa de 4 meses"
+      },
+      {
+        "icon": "clock",
+        "text": "Clases de 60 min"
+      },
+      {
+        "icon": "teacher",
+        "text": "Profesores certificados"
+      }
+    ],
+    "modules": [
+      {
+        "badge": "MES 1",
+        "title": "Antes de salir y en el aeropuerto",
+        "image": "/images/stock/1436491865332-7a61a109cc05.webp",
+        "imageAlt": "Avión despegando al atardecer",
+        "description": "Reserva, haz check-in, pasa migraciones y resuelve lo que pase en el aeropuerto.",
+        "meta": "12 CLASES DE 60 MIN",
+        "lessons": [
+          {
+            "title": "Reservas y confirmaciones",
+            "duration": "60 min"
+          },
+          {
+            "title": "Check-in y equipaje",
+            "duration": "60 min"
+          },
+          {
+            "title": "Migraciones y aduanas",
+            "duration": "60 min"
+          },
+          {
+            "title": "Vuelos retrasados o cancelados",
+            "duration": "60 min"
+          }
+        ]
+      },
+      {
+        "badge": "MES 2",
+        "title": "Alojamiento y transporte",
+        "image": "/images/stock/1522202176988-66273c2fd55f.webp",
+        "imageAlt": "Amigos conversando en una mesa",
+        "description": "Comunícate en hoteles, pide indicaciones y usa el transporte local sin estrés.",
+        "meta": "12 CLASES DE 60 MIN",
+        "lessons": [
+          {
+            "title": "Check-in en el hotel",
+            "duration": "60 min"
+          },
+          {
+            "title": "Pedir indicaciones",
+            "duration": "60 min"
+          },
+          {
+            "title": "Taxis, trenes y buses",
+            "duration": "60 min"
+          },
+          {
+            "title": "Resolver problemas con tu reserva",
+            "duration": "60 min"
+          }
+        ]
+      },
+      {
+        "badge": "MES 3",
+        "title": "Comida, compras y paseos",
+        "image": "/images/stock/1543269865-cbf427effbad.webp",
+        "imageAlt": "Personas conversando en un café",
+        "description": "Pide en restaurantes, compra con confianza y conversa con las personas que conoces en el camino.",
+        "meta": "12 CLASES DE 60 MIN",
+        "lessons": [
+          {
+            "title": "Pedir en un restaurante",
+            "duration": "60 min"
+          },
+          {
+            "title": "Compras y devoluciones",
+            "duration": "60 min"
+          },
+          {
+            "title": "Tours y actividades",
+            "duration": "60 min"
+          },
+          {
+            "title": "Small talk con locales",
+            "duration": "60 min"
+          }
+        ]
+      },
+      {
+        "badge": "MES 4",
+        "title": "Imprevistos y conversaciones reales",
+        "image": "/images/stock/1503676260728-1c00da094a0b.webp",
+        "imageAlt": "Persona estudiando con una laptop",
+        "description": "Maneja emergencias, salud y cambios de planes, y cuenta tus experiencias de viaje con fluidez.",
+        "meta": "12 CLASES DE 60 MIN",
+        "lessons": [
+          {
+            "title": "Salud y farmacias",
+            "duration": "60 min"
+          },
+          {
+            "title": "Objetos perdidos y emergencias",
+            "duration": "60 min"
+          },
+          {
+            "title": "Contar tus experiencias",
+            "duration": "60 min"
+          },
+          {
+            "title": "Simulación final",
+            "duration": "60 min"
+          }
+        ]
+      }
+    ],
+    "certificate": {
+      "title": "Certificado Aprendly con nivel MCER",
+      "text": "Al aprobar cada nivel recibes un certificado digital verificable que puedes compartir en LinkedIn.",
+      "level": "B2"
+    },
+    "purchase": {
+      "heading": "Programa personalizado · 4 meses",
+      "originalPrice": 690,
+      "note": "al mes · + asesoría gratuita de 15 min",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "defaultLevel": "B1",
+      "schedules": [
+        "Lun · Mié · Vie — 7:00 a.m.",
+        "Lun · Mié · Vie — 7:30 p.m.",
+        "Mar · Jue — 8:00 p.m. + Sáb 9:00 a.m."
+      ],
+      "offerEndsAt": "2026-12-31T23:59:00.000Z",
+      "benefits": [
+        "Clases de 60 min con feedback en cada sesión",
+        "Grabaciones y material descargable",
+        "Examen mensual y reporte de progreso por módulo"
+      ],
+      "routeLabel": "Programa completo · 4 meses",
+      "routePrice": 2160
+    }
+  }
+}

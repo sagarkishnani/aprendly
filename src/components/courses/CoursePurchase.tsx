@@ -1,20 +1,24 @@
 import { useState } from "react";
 import { tinaField } from "tinacms/dist/react";
 import ArrowLink from "../ui/ArrowLink";
-import { useCountdown } from "./useCountdown";
+import type { CountdownState } from "./useCountdown";
 import { formatPrice, withQuery } from "./courseUtils";
 
-interface Props {
+interface RouteCardProps {
   course: any;
   slug: string;
   purchase: any;
   labels: any;
 }
 
-function PriceLine({ course, purchase, showDiscount }: { course: any; purchase: any; showDiscount: boolean }) {
+interface Props extends RouteCardProps {
+  countdown: CountdownState;
+  discounted: boolean;
+}
+
+function PriceLine({ course, purchase, discounted }: { course: any; purchase: any; discounted: boolean }) {
   const price: number | null = course.price ?? null;
-  const original: number | null = purchase?.originalPrice ?? null;
-  const discounted = showDiscount && price != null && original != null && original > price;
+  const original: number = purchase?.originalPrice ?? 0;
   if (price == null) return null;
   return (
     <div className="mb-1 flex flex-wrap items-baseline gap-x-2.5">
@@ -101,11 +105,16 @@ function Benefits({ purchase }: { purchase: any }) {
   );
 }
 
-function RouteCard({ course, slug, purchase, labels }: Props) {
+function routeSavings(course: any, purchase: any, routePrice: number): number {
+  if (purchase?.routeSavings != null) return purchase.routeSavings;
+  const levelCount = (purchase?.levels ?? []).length;
+  return course.price != null && levelCount > 0 ? course.price * levelCount - routePrice : 0;
+}
+
+function RouteCard({ course, slug, purchase, labels }: RouteCardProps) {
   const routePrice: number | null = purchase?.routePrice ?? null;
   if (routePrice == null) return null;
-  const levelCount = (purchase?.levels ?? []).length;
-  const savings = course.price != null && levelCount > 0 ? course.price * levelCount - routePrice : 0;
+  const savings = routeSavings(course, purchase, routePrice);
   const href = withQuery(labels?.enrollUrl || "/contacto", { curso: slug, nivel: "ruta-completa" });
   return (
     <div suppressHydrationWarning data-reveal="up" data-delay="100" className="flex items-center justify-between gap-4 rounded-[28px] border-[1.5px] border-line px-6 py-6 sm:px-7">
@@ -155,12 +164,11 @@ function AdvisorCard({ labels }: { labels: any }) {
   );
 }
 
-export default function CoursePurchase({ course, slug, purchase, labels }: Props) {
+export default function CoursePurchase({ course, slug, purchase, labels, countdown, discounted }: Props) {
   const levels: string[] = (purchase?.levels ?? []).filter(Boolean);
   const schedules: string[] = (purchase?.schedules ?? []).filter(Boolean);
   const [level, setLevel] = useState<string>(purchase?.defaultLevel && levels.includes(purchase.defaultLevel) ? purchase.defaultLevel : levels[0] ?? "");
   const [schedule, setSchedule] = useState<string>(schedules[0] ?? "");
-  const countdown = useCountdown(purchase?.offerEndsAt);
   const enrollHref = withQuery(labels?.enrollUrl || "/contacto", { curso: slug, nivel: level || undefined, horario: schedule || undefined });
   const courseLine = level ? `${course.title} · ${labels?.levelWord ?? ""} ${level}` : course.title;
 
@@ -176,7 +184,7 @@ export default function CoursePurchase({ course, slug, purchase, labels }: Props
           {labels?.yourCourseLabel}
         </p>
         <p className="mb-[18px] text-[17px] font-semibold leading-[1.35]">{courseLine}</p>
-        <PriceLine course={course} purchase={purchase} showDiscount={!countdown.expired} />
+        <PriceLine course={course} purchase={purchase} discounted={discounted} />
         {purchase?.note && (
           <p className="mb-5 text-body-sm text-content-muted" data-tina-field={tinaField(purchase, "note")}>
             {purchase.note}

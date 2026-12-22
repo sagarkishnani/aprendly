@@ -10,7 +10,7 @@ interface Props {
   course: any;
   detail: any;
   badge: string;
-  bestSellerLabel: string;
+  promoLabel: string;
   teachers: any[];
   teachersCountLabel: string;
   stats: HeroStat[];
@@ -64,7 +64,7 @@ function StatsPanel({ stats, note, detail }: { stats: HeroStat[]; note: string; 
   );
 }
 
-export default function CourseHero({ course, detail, badge, bestSellerLabel, teachers, teachersCountLabel, stats, statsNote }: Props) {
+export default function CourseHero({ course, detail, badge, promoLabel, teachers, teachersCountLabel, stats, statsNote }: Props) {
   return (
     <div>
       <div suppressHydrationWarning data-reveal="up" className="mb-5 flex flex-wrap gap-2">
@@ -73,9 +73,9 @@ export default function CourseHero({ course, detail, badge, bestSellerLabel, tea
             {badge}
           </span>
         )}
-        {course.bestSeller && bestSellerLabel && (
+        {promoLabel && (
           <span className="rounded-full bg-brand-primary-lightest px-3 py-1.5 text-caption-sm font-bold tracking-[0.8px] text-accent">
-            {bestSellerLabel}
+            {promoLabel}
           </span>
         )}
       </div>

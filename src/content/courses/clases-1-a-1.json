@@ -1,0 +1,84 @@
+{
+  "title": "Clases 1 a 1 · paquetes de 8, 12, 16 o 20 horas",
+  "type": "1a1",
+  "goal": "conversacion",
+  "levelFrom": "A1",
+  "levelTo": "C2",
+  "tag": "1 A 1",
+  "excerpt": "Clases online en vivo con tu profesor, solo para ti. Paquetes de 8, 12, 16 o 20 horas al mes que se adaptan a tu día a día.",
+  "image": "/images/stock/1573497019940-1c28c88b4f3e.webp",
+  "imageAlt": "Profesora dando una clase online",
+  "price": 312,
+  "priceUnit": "desde / mes",
+  "lessons": "Todos los niveles",
+  "duration": "A tu ritmo",
+  "levelsLabel": "Todos los niveles",
+  "format": "Online en vivo · 1 a 1",
+  "rating": 4.9,
+  "popularity": 50,
+  "bestSeller": true,
+  "isNew": false,
+  "live": true,
+  "showOnHome": false,
+  "homeOrder": 0,
+  "detail": {
+    "headline": "Clases 1 a 1: tu profesor, solo para ti",
+    "badge": "CLASES 1 A 1",
+    "stats": [
+      {
+        "text": "8, 12, 16 O 20 HORAS AL MES",
+        "emphasis": true
+      },
+      {
+        "text": "CLASES EN VIVO DE 60 MIN",
+        "emphasis": true
+      }
+    ],
+    "statsNote": "Todos los niveles · online en vivo · horarios flexibles",
+    "teachers": [
+      {
+        "teacher": "src/content/teachers/valeria.json"
+      },
+      {
+        "teacher": "src/content/teachers/camila.json"
+      },
+      {
+        "teacher": "src/content/teachers/lucia.json"
+      },
+      {
+        "teacher": "src/content/teachers/andrea.json"
+      }
+    ],
+    "video": {
+      "poster": "/images/curso-video.webp",
+      "posterAlt": "Equipo en reunión practicando inglés",
+      "url": "",
+      "caption": "Conoce el programa · 1:24"
+    },
+    "aboutTitle": "¿Cómo funcionan las clases 1 a 1?",
+    "aboutText": "Eliges cuántas horas al mes necesitas y tu profesor arma las clases según tu objetivo: conversación, trabajo, viajes o exámenes. Agendas en los horarios que te acomodan y recibes feedback personalizado después de cada sesión.",
+    "facts": [
+      {
+        "icon": "modules",
+        "text": "Paquetes de 8 a 20 horas"
+      },
+      {
+        "icon": "clock",
+        "text": "Clases de 60 min"
+      },
+      {
+        "icon": "teacher",
+        "text": "Profesores certificados"
+      }
+    ],
+    "purchase": {
+      "heading": "Clases 1 a 1 · a tu ritmo",
+      "note": "+ asesoría gratuita de 15 min",
+      "benefits": [
+        "Horarios flexibles",
+        "Clases según tu objetivo",
+        "Feedback personalizado en cada sesión"
+      ]
+    }
+  }
+}

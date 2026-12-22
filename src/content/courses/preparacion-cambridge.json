@@ -1,0 +1,210 @@
+{
+  "title": "Preparación para Cambridge",
+  "type": "programa",
+  "goal": "examenes",
+  "levelFrom": "B2",
+  "levelTo": "C2",
+  "tag": "EXÁMENES",
+  "excerpt": "Práctica de cada parte del examen, simulacros y feedback para aprobar con confianza.",
+  "image": "/images/stock/1488190211105-8b0e65b80b4e.webp",
+  "imageAlt": "Estudiante preparando un examen",
+  "price": 620,
+  "priceUnit": "/ mes",
+  "lessons": "Requisito: B2",
+  "duration": "4 meses",
+  "levelsLabel": "Nivel B2",
+  "format": "Programa personalizado · online en vivo",
+  "rating": 4.9,
+  "popularity": 20,
+  "bestSeller": false,
+  "isNew": false,
+  "live": true,
+  "showOnHome": true,
+  "homeOrder": 5,
+  "detail": {
+    "headline": "Preparación para Cambridge: aprueba tu examen con confianza",
+    "badge": "PROGRAMA ESPECIALIZADO",
+    "stats": [
+      {
+        "text": "4 MESES",
+        "emphasis": true
+      },
+      {
+        "text": "CLASES EN VIVO DE 60 MIN",
+        "emphasis": true
+      }
+    ],
+    "statsNote": "Programa personalizado · online en vivo · Certificado Aprendly · Requisito: nivel B2",
+    "teachers": [
+      {
+        "teacher": "src/content/teachers/valeria.json"
+      },
+      {
+        "teacher": "src/content/teachers/camila.json"
+      },
+      {
+        "teacher": "src/content/teachers/lucia.json"
+      },
+      {
+        "teacher": "src/content/teachers/andrea.json"
+      }
+    ],
+    "video": {
+      "poster": "/images/curso-video.webp",
+      "posterAlt": "Equipo en reunión practicando inglés",
+      "url": "",
+      "caption": "Conoce el programa · 1:24"
+    },
+    "aboutTitle": "¿Qué aprenderás en este programa?",
+    "aboutText": "Prepárate para los exámenes de Cambridge (FCE, CAE o CPE) practicando cada parte del examen con simulacros y corrección detallada. Cada mes te enfocas en habilidades concretas con clases en vivo y feedback personalizado después de cada sesión.",
+    "facts": [
+      {
+        "icon": "modules",
+        "text": "Programa de 4 meses"
+      },
+      {
+        "icon": "clock",
+        "text": "Clases de 60 min"
+      },
+      {
+        "icon": "teacher",
+        "text": "Profesores certificados"
+      }
+    ],
+    "modules": [
+      {
+        "badge": "MES 1",
+        "title": "Diagnóstico y Use of English",
+        "image": "/images/stock/1488190211105-8b0e65b80b4e.webp",
+        "imageAlt": "Estudiante preparando un examen",
+        "description": "Conoce el formato de tu examen, mide tu punto de partida y domina el Use of English.",
+        "meta": "12 CLASES DE 60 MIN",
+        "lessons": [
+          {
+            "title": "Formato y criterios de Cambridge",
+            "duration": "60 min"
+          },
+          {
+            "title": "Simulacro de diagnóstico",
+            "duration": "60 min"
+          },
+          {
+            "title": "Word formation",
+            "duration": "60 min"
+          },
+          {
+            "title": "Key word transformations",
+            "duration": "60 min"
+          }
+        ]
+      },
+      {
+        "badge": "MES 2",
+        "title": "Reading y listening",
+        "image": "/images/stock/1456513080510-7bf3a84b82f8.webp",
+        "imageAlt": "Libro abierto sobre una mesa",
+        "description": "Aplica estrategias para cada parte de reading y listening con práctica cronometrada.",
+        "meta": "12 CLASES DE 60 MIN",
+        "lessons": [
+          {
+            "title": "Multiple choice y gapped text",
+            "duration": "60 min"
+          },
+          {
+            "title": "Multiple matching",
+            "duration": "60 min"
+          },
+          {
+            "title": "Listening: partes 1 y 2",
+            "duration": "60 min"
+          },
+          {
+            "title": "Listening: partes 3 y 4",
+            "duration": "60 min"
+          }
+        ]
+      },
+      {
+        "badge": "MES 3",
+        "title": "Writing",
+        "image": "/images/stock/1503676260728-1c00da094a0b.webp",
+        "imageAlt": "Persona estudiando con una laptop",
+        "description": "Escribe ensayos, reportes, cartas y reseñas con la estructura y el registro que piden.",
+        "meta": "12 CLASES DE 60 MIN",
+        "lessons": [
+          {
+            "title": "Essay",
+            "duration": "60 min"
+          },
+          {
+            "title": "Report y proposal",
+            "duration": "60 min"
+          },
+          {
+            "title": "Letter y email",
+            "duration": "60 min"
+          },
+          {
+            "title": "Corrección de textos",
+            "duration": "60 min"
+          }
+        ]
+      },
+      {
+        "badge": "MES 4",
+        "title": "Speaking y simulacro final",
+        "image": "/images/stock/1434030216411-0b793f4b4173.webp",
+        "imageAlt": "Persona estudiando para un examen",
+        "description": "Practica las cuatro partes del speaking en pareja y rinde un simulacro completo.",
+        "meta": "12 CLASES DE 60 MIN",
+        "lessons": [
+          {
+            "title": "Speaking: partes 1 y 2",
+            "duration": "60 min"
+          },
+          {
+            "title": "Speaking: partes 3 y 4",
+            "duration": "60 min"
+          },
+          {
+            "title": "Manejo del tiempo",
+            "duration": "60 min"
+          },
+          {
+            "title": "Simulacro final",
+            "duration": "60 min"
+          }
+        ]
+      }
+    ],
+    "certificate": {
+      "title": "Certificado Aprendly con nivel MCER",
+      "text": "Al aprobar cada nivel recibes un certificado digital verificable que puedes compartir en LinkedIn.",
+      "level": "C1"
+    },
+    "purchase": {
+      "heading": "Programa personalizado · 4 meses",
+      "originalPrice": 790,
+      "note": "al mes · + asesoría gratuita de 15 min",
+      "levels": [
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "defaultLevel": "B2",
+      "schedules": [
+        "Lun · Mié · Vie — 7:00 a.m.",
+        "Lun · Mié · Vie — 7:30 p.m.",
+        "Mar · Jue — 8:00 p.m. + Sáb 9:00 a.m."
+      ],
+      "offerEndsAt": "2026-12-31T23:59:00.000Z",
+      "benefits": [
+        "Clases de 60 min con feedback en cada sesión",
+        "Grabaciones y material descargable",
+        "Examen mensual y reporte de progreso por módulo"
+      ],
+      "routeLabel": "Programa completo · 4 meses",
+      "routePrice": 2480
+    }
+  }
+}

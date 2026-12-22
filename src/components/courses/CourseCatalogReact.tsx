@@ -34,7 +34,7 @@ function currentCrumb(filters: Filters, labels: any): string {
   const byValue = (options: any[], value: string) => options.find((option) => option?.value === value)?.label;
   if (filters.type !== "all") return byValue(typeOptions, filters.type) ?? "";
   if (filters.goal !== "all") return byValue(goalOptions, filters.goal) ?? "";
-  return byValue(typeOptions, "all") ?? "";
+  return labels?.allResultsTitle || byValue(typeOptions, "all") || "";
 }
 
 function Breadcrumb({ header, crumb }: { header: any; crumb: string }) {
@@ -148,12 +148,12 @@ export default function CourseCatalogReact({ page, courses }: Props) {
 
           <div className="min-w-0">
             <div className="mb-7 flex flex-col gap-4 md:flex-row md:items-center md:justify-between md:gap-6">
-              <h2 className="text-[24px] font-semibold tracking-[-0.6px] sm:text-[28px]" aria-live="polite">
-                {crumb}{" "}
-                <span className="text-body-md font-medium text-content-subtle">
-                  · {results.length} {countWord}
-                </span>
-              </h2>
+              <div className="flex flex-col gap-1" aria-live="polite">
+                <h2 className="text-[24px] font-semibold leading-[1.2] tracking-[-0.6px] sm:text-[28px]">{crumb}</h2>
+                <p className="text-[15px] font-medium text-content-subtle">
+                  {results.length} {countWord}
+                </p>
+              </div>
               <CatalogToolbar labels={labels} filters={filters} onChange={update} />
             </div>
 
@@ -173,7 +173,6 @@ export default function CourseCatalogReact({ page, courses }: Props) {
                         typeLabel: cardLabelFor(course.type),
                         bestSellerLabel: card?.bestSellerLabel ?? "",
                         newLabel: card?.newLabel ?? "",
-                        studentsSuffix: card?.studentsSuffix ?? "",
                         ctaLabel: card?.ctaLabel ?? "",
                       }}
                     />

@@ -1,5 +1,6 @@
 import type { Collection, TinaField } from "tinacms";
 import { seoField } from "../fields/seo";
+import { finalCtaField } from "../fields/finalCta";
 import { COURSE_GOALS, COURSE_TYPES } from "../fields/options";
 
 const linkFields: TinaField[] = [
@@ -15,7 +16,7 @@ const headerField: TinaField = {
   label: "Encabezado",
   fields: [
     { name: "homeLabel", label: "Miga de pan: inicio", type: "string" },
-    { name: "coursesLabel", label: "Miga de pan: cursos", type: "string" },
+    { name: "coursesLabel", label: "Miga de pan: programas", type: "string" },
     { name: "eyebrow", label: "Etiqueta", type: "string" },
     { name: "title", label: "Título (H1)", type: "string" },
     { name: "intro", label: "Introducción", type: "string", ui: { component: "textarea" } },
@@ -30,6 +31,7 @@ const filtersField: TinaField = {
   label: "Filtros y listado",
   fields: [
     { name: "typeTitle", label: "Título: tipo", type: "string" },
+    { name: "allResultsTitle", label: "Título del listado sin filtros", type: "string", description: "Ej.: Todos los programas" },
     {
       type: "object",
       name: "typeOptions",
@@ -63,8 +65,8 @@ const filtersField: TinaField = {
     { name: "sortRating", label: "Orden: valorados", type: "string" },
     { name: "sortPriceLow", label: "Orden: precio menor a mayor", type: "string" },
     { name: "sortPriceHigh", label: "Orden: precio mayor a menor", type: "string" },
-    { name: "countSingular", label: "Conteo singular", type: "string", description: "Ej.: curso" },
-    { name: "countPlural", label: "Conteo plural", type: "string", description: "Ej.: cursos" },
+    { name: "countSingular", label: "Conteo singular", type: "string", description: "Ej.: programa" },
+    { name: "countPlural", label: "Conteo plural", type: "string", description: "Ej.: programas" },
     { name: "emptyTitle", label: "Sin resultados: título", type: "string" },
     { name: "resetLabel", label: "Botón limpiar filtros", type: "string" },
     { name: "filtersButton", label: "Botón de filtros (móvil)", type: "string" },
@@ -74,7 +76,7 @@ const filtersField: TinaField = {
 const cardField: TinaField = {
   type: "object",
   name: "card",
-  label: "Tarjeta de curso",
+  label: "Tarjeta de programa",
   fields: [
     { name: "bestSellerLabel", label: "Insignia top ventas", type: "string" },
     { name: "newLabel", label: "Insignia nuevo", type: "string" },
@@ -86,12 +88,13 @@ const cardField: TinaField = {
 const detailField: TinaField = {
   type: "object",
   name: "detail",
-  label: "Textos del detalle de curso",
+  label: "Textos del detalle de programa",
   fields: [
     { name: "tabInfo", label: "Pestaña información", type: "string" },
     { name: "tabContent", label: "Pestaña contenido", type: "string" },
     { name: "tabTeachers", label: "Pestaña profesores", type: "string" },
     { name: "tabCertificate", label: "Pestaña certificado", type: "string" },
+    { name: "promoLabel", label: "Insignia de promoción", type: "string", description: "Se muestra mientras la oferta tenga descuento vigente." },
     { name: "teachersCountLabel", label: "Texto tras número de profesores", type: "string" },
     { name: "teachersTitle", label: "Título profesores", type: "string" },
     { name: "reviewsLabel", label: "Texto tras reseñas", type: "string" },
@@ -114,29 +117,14 @@ const detailField: TinaField = {
   ],
 };
 
-const ctaField: TinaField = {
-  type: "object",
-  name: "cta",
-  label: "Llamado final (cursos y detalle)",
-  fields: [
-    { name: "eyebrow", label: "Etiqueta", type: "string" },
-    { name: "title", label: "Título", type: "string" },
-    { name: "text", label: "Texto", type: "string", ui: { component: "textarea" } },
-    { type: "object", name: "primary", label: "Botón principal", fields: linkFields },
-    { type: "object", name: "secondary", label: "Botón secundario", fields: linkFields },
-    { name: "image", label: "Ilustración", type: "image" },
-    { name: "imageAlt", label: "Texto alternativo de la ilustración", type: "string" },
-  ],
-};
-
 export const cursosPageCollection: Collection = {
   name: "cursosPage",
-  label: "Página · Cursos",
+  label: "Página · Programas",
   path: "src/content/cursos-page",
   format: "json",
   ui: {
     allowedActions: { create: false, delete: false },
-    router: () => "/cursos",
+    router: () => "/programas",
   },
-  fields: [headerField, filtersField, cardField, detailField, ctaField, seoField],
+  fields: [headerField, filtersField, cardField, detailField, finalCtaField("cta", "Banner final (programas y detalle)"), seoField],
 };

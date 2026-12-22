@@ -8,6 +8,7 @@ import CourseTeachers from "./CourseTeachers";
 import CourseCertificate from "./CourseCertificate";
 import CoursePurchase from "./CoursePurchase";
 import { formatCount } from "./courseUtils";
+import { useCountdown, type CountdownState } from "./useCountdown";
 
 interface TinaProps {
   query: string;
@@ -34,6 +35,12 @@ function heroStats(course: any, detail: any, studentsSuffix: string): HeroStat[]
   return derived;
 }
 
+function hasActiveDiscount(course: any, purchase: any, countdown: CountdownState): boolean {
+  const price: number | null = course.price ?? null;
+  const original: number | null = purchase?.originalPrice ?? null;
+  return !countdown.expired && price != null && original != null && original > price;
+}
+
 function resolveTeachers(detail: any): any[] {
   return (detail?.teachers ?? []).map((entry: any) => entry?.teacher).filter((teacher: any) => teacher?.name);
 }
@@ -47,7 +54,7 @@ function Breadcrumb({ header, course }: { header: any; course: any }) {
         </li>
         <li aria-hidden>›</li>
         <li>
-          <a href="/cursos" className="text-content hover:text-accent">{header?.coursesLabel}</a>
+          <a href="/programas" className="text-content hover:text-accent">{header?.coursesLabel}</a>
         </li>
         <li aria-hidden>›</li>
         <li aria-current="page" className="truncate">{course.title}</li>
@@ -61,6 +68,7 @@ export default function CourseDetailReact({ page, course: courseProps, slug }: P
   const { data: courseData } = useTina(courseProps);
   const content = pageData?.cursosPage;
   const course = courseData?.course;
+  const countdown = useCountdown(course?.detail?.purchase?.offerEndsAt);
   if (!content || !course) return <div hidden />;
 
   const labels = content.detail;
@@ -69,6 +77,7 @@ export default function CourseDetailReact({ page, course: courseProps, slug }: P
   const teachers = resolveTeachers(detail);
   const modules: any[] = (detail?.modules ?? []).filter((module: any) => module?.title);
   const hasCertificate = Boolean(detail?.certificate?.title);
+  const discounted = hasActiveDiscount(course, detail?.purchase, countdown);
 
   const tabs: CourseTab[] = [
     { id: SECTION_IDS.info, label: labels?.tabInfo, tinaField: tinaField(labels, "tabInfo") },
@@ -87,7 +96,7 @@ export default function CourseDetailReact({ page, course: courseProps, slug }: P
               course={course}
               detail={detail}
               badge={detail?.badge || typeOption?.cardLabel || ""}
-              bestSellerLabel={content.card?.bestSellerLabel ?? ""}
+              promoLabel={discounted ? labels?.promoLabel ?? "" : ""}
               teachers={teachers}
               teachersCountLabel={labels?.teachersCountLabel ?? ""}
               stats={heroStats(course, detail, content.card?.studentsSuffix ?? "")}
@@ -96,7 +105,7 @@ export default function CourseDetailReact({ page, course: courseProps, slug }: P
           </div>
 
           <aside className="lg:sticky lg:top-[108px] lg:col-start-2 lg:row-span-2 lg:row-start-1">
-            <CoursePurchase course={course} slug={slug} purchase={detail?.purchase} labels={labels} />
+            <CoursePurchase course={course} slug={slug} purchase={detail?.purchase} labels={labels} countdown={countdown} discounted={discounted} />
           </aside>
 
           <div className="min-w-0 lg:col-start-1 lg:row-start-2">
