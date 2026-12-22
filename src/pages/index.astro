@@ -2,16 +2,21 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Hero from "../components/home/Hero.astro";
 import Logos from "../components/home/Logos.astro";
+import VideoIntro from "../components/home/VideoIntro.astro";
+import Pains from "../components/home/Pains.astro";
 import LearningRoute from "../components/home/LearningRoute.astro";
-import OneToOne from "../components/home/OneToOne.astro";
-import Teachers from "../components/home/Teachers.astro";
-import Events from "../components/home/Events.astro";
+import Advisory from "../components/home/Advisory.astro";
+import Formats from "../components/home/Formats.astro";
 import Courses from "../components/home/Courses.astro";
-import Organizations from "../components/home/Organizations.astro";
+import Team from "../components/home/Team.astro";
+import Events from "../components/home/Events.astro";
+import Business from "../components/home/Business.astro";
 import Testimonials from "../components/home/Testimonials.astro";
+import Faq from "../components/home/Faq.astro";
 import FinalCta from "../components/home/FinalCta.astro";
 import client from "../../tina/__generated__/client";
-import type { HomeCourse, HomeEvent, HomeTeacher, HomeTestimonial } from "../components/home/types";
+import { courseCardHref } from "../components/courses/courseUtils";
+import type { HomeCourse, HomeEvent, HomeTestimonial } from "../components/home/types";
 
 const PAST_EVENTS_LIMIT = 6;
 
@@ -23,9 +28,8 @@ function connectionNodes(connection: any): any[] {
   return (connection?.edges || []).map((edge: any) => edge?.node).filter(Boolean);
 }
 
-const [courseResult, teacherResult, eventResult, testimonialResult] = await Promise.all([
+const [courseResult, eventResult, testimonialResult] = await Promise.all([
   client.queries.courseConnection({ first: 100 }),
-  client.queries.teacherConnection({ first: 100 }),
   client.queries.eventConnection({ first: 100 }),
   client.queries.testimonialConnection({ first: 100 }),
 ]);
@@ -35,27 +39,17 @@ const courses: HomeCourse[] = connectionNodes(courseResult.data.courseConnection
   .sort((a, b) => (a.homeOrder ?? 0) - (b.homeOrder ?? 0))
   .map((course) => ({
     slug: course._sys.filename,
+    href: courseCardHref({ ...course, slug: course._sys.filename }),
     title: course.title,
-    tag: course.tag || "",
     excerpt: course.excerpt || "",
     image: course.image || "",
     imageAlt: course.imageAlt || "",
     price: course.price ?? null,
+    originalPrice: course.detail?.purchase?.originalPrice ?? null,
     priceUnit: course.priceUnit || "",
-    levelsLabel: course.levelsLabel || "",
+    requirement: course.levelsLabel || "",
     format: course.format || "",
-    levelFrom: course.levelFrom || "",
     duration: course.duration || "",
-  }));
-
-const teachers: HomeTeacher[] = connectionNodes(teacherResult.data.teacherConnection)
-  .sort((a, b) => (a.order ?? 0) - (b.order ?? 0))
-  .map((teacher) => ({
-    name: teacher.name,
-    tag: teacher.tag || "",
-    bio: teacher.bio || "",
-    skills: (teacher.skills || []).filter(Boolean),
-    image: teacher.image || "",
   }));
 
 function toHomeEvent(event: any): HomeEvent {
@@ -63,6 +57,7 @@ function toHomeEvent(event: any): HomeEvent {
     slug: event._sys.filename,
     title: event.title,
     kicker: event.kicker || "",
+    startDate: event.startDate || "",
     dateLabel: event.dateLabel || "",
     time: event.time || "",
     mode: event.mode || "",
@@ -74,6 +69,28 @@ function toHomeEvent(event: any): HomeEvent {
     excerpt: event.excerpt || "",
     nps: event.nps ?? null,
     attendees: event.attendees ?? null,
+    featuredNote: event.featuredNote || "",
+    coverKicker: event.coverKicker || "",
+    coverTitle: event.coverTitle || "",
+    stats: [],
+  };
+}
+
+function referenceFilename(reference: any): string {
+  if (typeof reference === "string") return reference.split("/").pop()?.replace(/\.json$/, "") || "";
+  return reference?._sys?.filename || "";
+}
+
+function featuredCase(featured: any, eventsByFilename: Map<string, any>): HomeEvent | null {
+  const event = eventsByFilename.get(referenceFilename(featured?.event));
+  if (!event) return null;
+  const base = toHomeEvent(event);
+  return {
+    ...base,
+    kicker: featured.tag || base.kicker,
+    title: featured.title || base.title,
+    excerpt: featured.text || base.excerpt,
+    stats: (featured.stats || []).filter(Boolean),
   };
 }
 
@@ -81,11 +98,17 @@ const byStartDateDesc = (a: any, b: any) => String(b.startDate || "").localeComp
 const events = connectionNodes(eventResult.data.eventConnection);
 const upcoming = events.filter((event) => event.upcoming).sort((a, b) => -byStartDateDesc(a, b));
 const nextEvent = upcoming.length > 0 ? toHomeEvent(upcoming[0]) : null;
-const pastEvents = events
-  .filter((event) => !event.upcoming)
-  .sort(byStartDateDesc)
-  .slice(0, PAST_EVENTS_LIMIT)
-  .map(toHomeEvent);
+const eventsByFilename = new Map(events.map((event) => [event._sys.filename, event]));
+const featuredCases = (home.data?.home?.events?.featured || [])
+  .map((featured: any) => featuredCase(featured, eventsByFilename))
+  .filter((event: HomeEvent | null): event is HomeEvent => Boolean(event));
+const pastEvents = featuredCases.length > 0
+  ? featuredCases.slice(0, PAST_EVENTS_LIMIT)
+  : events
+      .filter((event) => !event.upcoming)
+      .sort(byStartDateDesc)
+      .slice(0, PAST_EVENTS_LIMIT)
+      .map(toHomeEvent);
 
 const testimonials: HomeTestimonial[] = connectionNodes(testimonialResult.data.testimonialConnection)
   .sort((a, b) => (a.order ?? 0) - (b.order ?? 0))
@@ -101,13 +124,17 @@ const testimonials: HomeTestimonial[] = connectionNodes(testimonialResult.data.t
   <div class="overflow-x-clip">
     <Hero {...sectionProps} />
     <Logos {...sectionProps} />
+    <VideoIntro {...sectionProps} />
+    <Pains {...sectionProps} />
     <LearningRoute {...sectionProps} />
-    <OneToOne {...sectionProps} />
-    <Teachers {...sectionProps} teachers={teachers} />
-    <Events {...sectionProps} nextEvent={nextEvent} pastEvents={pastEvents} />
+    <Advisory {...sectionProps} />
+    <Formats {...sectionProps} />
     <Courses {...sectionProps} courses={courses} />
-    <Organizations {...sectionProps} />
+    <Team {...sectionProps} />
+    <Events {...sectionProps} nextEvent={nextEvent} pastEvents={pastEvents} />
+    <Business {...sectionProps} />
     <Testimonials {...sectionProps} testimonials={testimonials} />
+    <Faq {...sectionProps} />
     <FinalCta {...sectionProps} />
   </div>
 </BaseLayout>

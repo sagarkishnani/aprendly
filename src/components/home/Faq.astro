@@ -1,0 +1,8 @@
+---
+import FaqReact from "./FaqReact";
+import type { HomeQueryProps } from "./types";
+
+const { query, variables, data } = Astro.props as HomeQueryProps;
+---
+
+<FaqReact query={query} variables={variables} data={data} client:visible />

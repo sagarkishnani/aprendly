@@ -5,57 +5,311 @@
     "titleLead": "Aprende inglés con una",
     "titleHighlight": "ruta hecha para ti.",
     "subtitle": "Diagnosticamos tu nivel, diseñamos tu camino y te acompañamos con profesores certificados en clases 1 a 1, grupales o para todo tu equipo.",
-    "primaryCta": { "label": "Haz tu diagnóstico gratis", "url": "/ruta-de-aprendizaje" },
-    "secondaryCta": { "label": "Ver cursos", "url": "/cursos" },
+    "primaryCta": {
+      "label": "Haz tu diagnóstico gratis",
+      "url": "/diagnostico-gratis"
+    },
+    "secondaryCta": {
+      "label": "Ver cursos",
+      "url": "#cursos"
+    },
+    "stats": [
+      {
+        "value": "4.9",
+        "label": "satisfacción de nuestros alumnos",
+        "star": true,
+        "highlight": false
+      },
+      {
+        "value": "+640",
+        "label": "participantes en programas y eventos",
+        "star": false,
+        "highlight": false
+      },
+      {
+        "value": "+69",
+        "label": "NPS promedio",
+        "star": false,
+        "highlight": true
+      }
+    ],
     "image": "/images/clase-online.webp",
-    "imageAlt": "Alumna en una clase online en vivo con su profesora",
-    "liveCard": { "title": "Clase en vivo · 18:00", "subtitle": "Business English con Valeria" },
-    "progressCard": { "title": "Tu ruta: B1 → B2", "percent": 72, "caption": "Módulo 4 de 5 · Negociación" }
+    "imageAlt": "Alumna en una clase online en vivo por Google Meet",
+    "screen": {
+      "slide": "/images/home/meet-slide.webp",
+      "presenter": "Prof. Valeria está presentando",
+      "classLabel": "Business English · B1",
+      "participants": [
+        {
+          "name": "Prof. Valeria · Aprendly",
+          "image": "/images/prof-1.webp"
+        },
+        {
+          "name": "Camila Rojas",
+          "image": "/images/home/meet-camila.webp"
+        },
+        {
+          "name": "Diego Paredes",
+          "image": "/images/home/meet-diego.webp"
+        },
+        {
+          "name": "Lucía Mendoza",
+          "image": "/images/home/meet-lucia.webp"
+        },
+        {
+          "name": "Andrés Quispe",
+          "image": "/images/home/meet-andres.webp"
+        },
+        {
+          "name": "Valentina Ríos",
+          "image": "/images/home/meet-valentina.webp"
+        },
+        {
+          "name": "Carlos Huamán",
+          "image": ""
+        },
+        {
+          "name": "Sofía Castillo",
+          "image": ""
+        }
+      ]
+    },
+    "liveCard": {
+      "title": "Clase en vivo · 18:00",
+      "subtitle": "Business English · 1 a 1"
+    },
+    "progressCard": {
+      "title": "Tu ruta: B1 → B2",
+      "percent": 72,
+      "caption": "Módulo 4 de 5 · Negociación"
+    }
   },
   "logos": {
-    "label": "Respaldados por\ninstituciones de prestigio",
+    "label": "Confían\nen nosotros",
     "items": [
-      { "image": "/images/logos/innova-ulima.webp", "alt": "Innova ULima", "height": 40 },
-      { "image": "/images/logos/ucsur.webp", "alt": "Universidad Científica del Sur", "height": 44 },
-      { "image": "/images/logos/afp-integra.webp", "alt": "AFP Integra", "height": 44 },
-      { "image": "/images/logos/cofide.webp", "alt": "COFIDE", "height": 46 },
-      { "image": "/images/logos/hubudep.webp", "alt": "HUB UDEP", "height": 34 },
-      { "image": "/images/logos/ventures-unheval.webp", "alt": "Ventures Unheval", "height": 64 }
+      {
+        "image": "/images/logos/innova-ulima.webp",
+        "alt": "Innova ULima",
+        "height": 40
+      },
+      {
+        "image": "/images/logos/ucsur.webp",
+        "alt": "Universidad Científica del Sur",
+        "height": 44
+      },
+      {
+        "image": "/images/logos/afp-integra.webp",
+        "alt": "AFP Integra",
+        "height": 44
+      },
+      {
+        "image": "/images/logos/cofide.webp",
+        "alt": "COFIDE",
+        "height": 46
+      },
+      {
+        "image": "/images/logos/hubudep.webp",
+        "alt": "HUB UDEP",
+        "height": 34
+      },
+      {
+        "image": "/images/logos/ventures-unheval.webp",
+        "alt": "Ventures Unheval",
+        "height": 64
+      }
+    ]
+  },
+  "video": {
+    "title": "Así empiezas a hablar inglés con Aprendly",
+    "description": "Miura Fernández te cuenta cómo pasas de tu primera conversación con nosotros a tu primera clase en solo una semana.",
+    "image": "/images/clase-1a1.webp",
+    "imageAlt": "Alumna en una clase 1 a 1 online con su profesora",
+    "imageBadge": "Clase 1 a 1 · online en vivo",
+    "video": "",
+    "videoBadge": "2 min · Activa el sonido",
+    "points": [
+      {
+        "title": "Te evaluamos.",
+        "text": "En una asesoría gratuita de 15 minutos medimos tu nivel y conocemos tu meta."
+      },
+      {
+        "title": "Creamos tu ruta personalizada.",
+        "text": "En una semana tienes un plan hecho para ti, con los temas que necesitas y a tu ritmo."
+      },
+      {
+        "title": "Te asignamos a tu docente.",
+        "text": "Elegimos al profesor ideal para tu nivel, tu horario y tu objetivo."
+      },
+      {
+        "title": "Empiezas a aprender.",
+        "text": "Cada clase te da feedback y cada mes rindes un examen con un reporte de tu progreso."
+      }
+    ],
+    "cta": {
+      "label": "Quiero mi diagnóstico gratis",
+      "url": "/diagnostico-gratis"
+    }
+  },
+  "pains": {
+    "titleLead": "Si te pasa alguna de estas cosas,",
+    "titleHighlight": "Aprendly es para ti.",
+    "items": [
+      "Entiendes inglés, pero te bloqueas cuando tienes que hablar.",
+      "Estudiaste años y sientes que no avanzas.",
+      "Necesitas inglés para una entrevista, un ascenso o un viaje.",
+      "Tu horario cambia y no puedes atarte a un curso rígido."
     ]
   },
   "route": {
     "eyebrow": "RUTA DE APRENDIZAJE",
     "title": "Empieza hoy. Tu ruta se adapta al 100% a tus necesidades.",
-    "description": "Todo empieza con un diagnóstico gratuito: evaluamos cómo hablas, escuchas, lees y escribes, y te ubicamos en el Marco Común Europeo (MCER). Con eso trazamos el camino más corto a tu objetivo.",
+    "stepLabel": "PASO",
+    "description": "En cinco pasos pasas de no saber por dónde empezar a tener un plan claro, un profesor para ti y clases que encajan en tu agenda.",
     "steps": [
-      { "title": "Evaluación de 40 minutos", "text": "Test de nivel + conversación con un profesor." },
-      { "title": "Empiezas en 1 semana", "text": "Te asignamos a tu docente y armamos tu ruta según tu meta." },
-      { "title": "Avanzas con seguimiento", "text": "Feedback en cada clase, examen mensual y reporte de progreso por módulo." }
+      {
+        "title": "Te evaluamos y conocemos tu meta",
+        "text": "Medimos tu nivel de inglés y conversamos sobre para qué lo necesitas, ya sea trabajo, viajes, estudios o un examen."
+      },
+      {
+        "title": "Diseñamos tu ruta personalizada",
+        "text": "Creamos un plan a la medida de tu nivel y tu propósito, con metas claras para llegar al nivel que quieres."
+      },
+      {
+        "title": "Eliges tu frecuencia y tu horario",
+        "text": "Armas tu horario cada mes según tu agenda, con hasta 3 reprogramaciones incluidas."
+      },
+      {
+        "title": "Te asignamos a tu profesor ideal",
+        "text": "Elegimos al docente certificado que mejor se adapta a tu horario y objetivo."
+      },
+      {
+        "title": "Empiezas tus clases",
+        "text": "Arrancas en una semana, con feedback en cada clase y un examen al final de cada mes para medir tu avance."
+      }
     ],
     "levels": [
-      { "code": "A1", "name": "Principiante", "description": "Vocabulario básico, frases simples y expresiones del día a día." },
-      { "code": "A2", "name": "Básico", "description": "Preguntas y respuestas comunes, pronunciación y escucha básica." },
-      { "code": "B1", "name": "Intermedio", "description": "Conversaciones más largas, vocabulario práctico y frases naturales." },
-      { "code": "B2", "name": "Intermedio alto", "description": "Trabajo, viajes y debates con expresiones naturales." },
-      { "code": "C1", "name": "Avanzado", "description": "Fluidez, precisión y vocabulario para contextos exigentes." },
-      { "code": "C2", "name": "Maestría", "description": "Dominio casi nativo del idioma en cualquier contexto." }
-    ],
-    "promptTitle": "¿No sabes en qué nivel estás?",
-    "promptSubtitle": "En 40 minutos lo descubres.",
-    "cta": { "label": "Conocer la ruta", "url": "/ruta-de-aprendizaje" }
+      {
+        "code": "A1",
+        "name": "Principiante",
+        "description": "Vocabulario básico, frases simples y expresiones del día a día."
+      },
+      {
+        "code": "A2",
+        "name": "Básico",
+        "description": "Preguntas y respuestas comunes, pronunciación y escucha básica."
+      },
+      {
+        "code": "B1",
+        "name": "Intermedio",
+        "description": "Conversaciones más largas, vocabulario práctico y frases naturales."
+      },
+      {
+        "code": "B2",
+        "name": "Intermedio alto",
+        "description": "Trabajo, viajes y debates con expresiones naturales."
+      },
+      {
+        "code": "C1",
+        "name": "Avanzado",
+        "description": "Fluidez, precisión y vocabulario para contextos exigentes."
+      },
+      {
+        "code": "C2",
+        "name": "Maestría",
+        "description": "Dominio casi nativo del idioma en cualquier contexto."
+      }
+    ]
   },
-  "oneToOne": {
-    "eyebrow": "CLASES 1 A 1",
-    "title": "Tu profesor. Tu ritmo. Tu horario.",
-    "image": "/images/clase-1a1.webp",
-    "imageAlt": "Alumna en clase online 1 a 1",
-    "overlayTitle": "Clases online en vivo que se adaptan a tu día a día.",
-    "cta": { "label": "Conoce a los profesores", "url": "#profesores" }
+  "advisory": {
+    "eyebrow": "ASESORÍA GRATUITA · 15 MINUTOS",
+    "title": "Cuéntanos tu meta y armamos tu plan",
+    "description": "En 15 minutos te asesoramos, vemos tu meta y te decimos el camino más corto para lograrla.",
+    "badgeValue": "15",
+    "badgeUnit": "minutos",
+    "cta": {
+      "label": "Agenda tu asesoría",
+      "url": "/diagnostico-gratis"
+    },
+    "mascot": "/images/astry-mascot.svg",
+    "mascotAlt": "Astry, la mascota de Aprendly"
   },
-  "teachers": {
+  "formats": {
+    "eyebrow": "FORMATOS",
+    "title": "Elige cómo quieres aprender",
+    "items": [
+      {
+        "icon": "teacher",
+        "kicker": "CLASES 1 A 1",
+        "title": "Tu profesor, solo para ti",
+        "description": "Clases online en vivo que se adaptan a tu día a día. Paquetes de 8, 12, 16 o 20 horas al mes, desde S/ 312.",
+        "cta": {
+          "label": "Ver paquetes",
+          "url": "#equipo"
+        }
+      },
+      {
+        "icon": "badge",
+        "kicker": "PROGRAMAS DE INGLÉS ESPECIALIZADO",
+        "title": "Inglés para tu meta",
+        "description": "Negocios, tecnología, viajes, IELTS o Cambridge. Programas personalizados de 4 meses en vivo con certificado Aprendly.",
+        "cta": {
+          "label": "Ver programas",
+          "url": "#cursos"
+        }
+      },
+      {
+        "icon": "building",
+        "kicker": "PARA EMPRESAS",
+        "title": "Inglés para todo tu equipo",
+        "description": "Programas por área, Talento Global, Marca Profesional 360 y experiencias inmersivas en inglés.",
+        "cta": {
+          "label": "Solicitar propuesta",
+          "url": "#empresas"
+        }
+      }
+    ]
+  },
+  "courses": {
+    "eyebrow": "PROGRAMAS DE INGLÉS ESPECIALIZADO",
+    "title": "Elige un programa según tu meta.",
+    "description": "Clases 1 a 1, online en vivo, 3 veces por semana. Programas de 4 meses con certificado Aprendly. Para negocios, tecnología y viajes necesitas una base de inglés (A2). Para la preparación de exámenes, un nivel B2.",
+    "promoLabel": "PROMOCIÓN",
+    "requirementLabel": "Requisito:",
+    "durationLabel": "Duración:",
+    "scheduleLabel": "3 clases por semana · 60 min · Online en vivo",
+    "ctaLabel": "Ver programa",
+    "note": "Incluye ruta personalizada, examen mensual y reporte de progreso.",
+    "previousLabel": "Anterior",
+    "nextLabel": "Siguiente"
+  },
+  "team": {
     "eyebrow": "NUESTRO EQUIPO",
-    "title": "Conoce a nuestros profesores",
-    "description": "Certificados internacionalmente en enseñanza (CELTA, TESOL, Cambridge) y con amplia experiencia. Tras tu evaluación, te asignamos al docente ideal para tu nivel y objetivo."
+    "title": "Tu profesor. Tu ritmo. Tu horario.",
+    "description": "Nuestros profesores están certificados internacionalmente en enseñanza (CELTA, TESOL, Cambridge) y tienen amplia experiencia. Tras tu evaluación, te asignamos al docente ideal para tu nivel y objetivo.",
+    "perks": [
+      {
+        "icon": "video",
+        "title": "Clases en vivo",
+        "text": "Online, con horarios que se adaptan a tu día."
+      },
+      {
+        "icon": "chat",
+        "title": "Feedback en cada clase",
+        "text": "Sabes qué mejorar desde la primera sesión."
+      },
+      {
+        "icon": "exam",
+        "title": "Examen mensual",
+        "text": "Mides tu avance al final de cada mes."
+      },
+      {
+        "icon": "chart",
+        "title": "Reporte de progreso",
+        "text": "Ves tu avance por módulo y por habilidad."
+      }
+    ],
+    "image": "/images/clase-1a1.webp",
+    "imageAlt": "Alumna en una clase 1 a 1 de Aprendly"
   },
   "events": {
     "eyebrow": "EVENTOS Y COMUNIDAD",
@@ -63,42 +317,139 @@
     "description": "Paneles, talleres, clubs y alianzas con universidades donde practicas inglés con otras personas que van por lo mismo.",
     "nextBadge": "PRÓXIMO EVENTO · INSCRIPCIONES ABIERTAS",
     "nextCtaLabel": "Reservar mi cupo",
-    "datesLabel": "Fechas",
-    "timeLabel": "Horario",
+    "datesLabel": "Próximas fechas",
+    "timeLabel": "Horarios",
     "levelsLabel": "Niveles",
     "priceLabel": "Inversión",
-    "npsLabel": "NPS",
-    "attendeesLabel": "Asistentes",
-    "pastLinkLabel": "Ver evento"
-  },
-  "courses": {
-    "eyebrow": "CURSOS",
-    "title": "Elige un curso según tu meta.",
-    "description": "Programas grupales en vivo con niveles claros, o clases 1 a 1 adaptadas a tu ritmo. Siempre con certificado Aprendly.",
-    "allLink": { "label": "Ver todos los cursos", "url": "/cursos" },
-    "infoTitle": "Información del curso",
-    "levelsLabel": "Niveles",
-    "formatLabel": "Formato",
-    "startLevelLabel": "Nivel recomendado",
-    "durationLabel": "Duración",
-    "ctaLabel": "Ver curso"
-  },
-  "b2b": {
-    "eyebrow": "PARA ORGANIZACIONES",
-    "tabs": [
+    "pastTitle": "Conoce algunos de nuestros casos de éxito",
+    "featured": [
       {
-        "label": "Empresas",
-        "title": "Inglés que impulsa a todo tu equipo.",
-        "description": "Programas corporativos con rutas por área y cargo, horarios flexibles y reportes claros para RR. HH.",
-        "points": ["Diagnóstico de nivel para todo el equipo", "Rutas por área, cargo y objetivo", "Reportes de avance mensuales"]
+        "event": "src/content/events/go-global.json",
+        "tag": "Taller inmersivo",
+        "title": "Go Global · Innova ULima",
+        "text": "Estudiantes y profesionales de ingeniería resuelven casos reales en inglés, con invitados de Webflow Perú y Figma Perú.",
+        "stats": [
+          "+60 NPS"
+        ]
       },
       {
-        "label": "Instituciones",
-        "title": "El aliado de inglés de instituciones educativas.",
-        "description": "Co-diseñamos programas con colegios, institutos y universidades, alineados a su malla curricular.",
-        "points": ["Programas alineados a tu malla", "Preparación para certificaciones internacionales", "Seguimiento individual por alumno"]
+        "event": "src/content/events/talento.json",
+        "tag": "Bootcamp",
+        "title": "Talento Imparable · AFP Integra x UPT",
+        "text": "Bootcamp de empleabilidad global con AFP Integra para estudiantes y profesionales de la UPT que quieren postular a empleos nacionales y globales.",
+        "stats": [
+          "30 participantes",
+          "28 certificados"
+        ]
+      },
+      {
+        "event": "src/content/events/pasaporte.json",
+        "tag": "Workshop",
+        "title": "Pasaporte Aprendly · UTP",
+        "text": "Expertos de GiraLab, Emprende Ninja y LEAD muestran a estudiantes de carreras digitales las oportunidades globales a las que pueden acceder.",
+        "stats": [
+          "132 participantes",
+          "+70 NPS"
+        ]
+      },
+      {
+        "event": "src/content/events/oportunidades.json",
+        "tag": "Webinar",
+        "title": "Oportunidades Internacionales",
+        "text": "Miura Fernández comparte cómo preparar tu inglés para becas, intercambios y trabajos en el extranjero.",
+        "stats": [
+          "42 participantes",
+          "+72 NPS"
+        ]
+      },
+      {
+        "event": "src/content/events/english-cafe.json",
+        "tag": "Coffee talk",
+        "title": "Coffee Talk · Don Gutto",
+        "text": "Una tarde de café y conversación 100% en inglés con alumnos de todos los niveles.",
+        "stats": [
+          "32 participantes"
+        ]
+      },
+      {
+        "event": "src/content/events/engineers.json",
+        "tag": "Bootcamp",
+        "title": "English for Engineers · UCSUR",
+        "text": "Estudiantes y profesionales de ingeniería con nivel A2 mínimo resuelven casos reales de ingeniería mientras practican inglés.",
+        "stats": [
+          "35 participantes"
+        ]
       }
-    ]
+    ],
+    "npsLabel": "NPS",
+    "attendeesLabel": "participantes",
+    "pastLinkLabel": "Ver evento"
+  },
+  "business": {
+    "eyebrow": "PARA EMPRESAS E INSTITUCIONES",
+    "title": "Tu equipo usa el inglés con confianza donde más importa.",
+    "description": "Diseñamos programas, talleres y experiencias a medida para que tu equipo se comunique con clientes y socios globales, crezca profesionalmente y se integre mientras aprende.",
+    "benefitLabel": "Para tu empresa:",
+    "items": [
+      {
+        "icon": "building",
+        "kicker": "PROGRAMAS POR OBJETIVOS DEL ÁREA",
+        "title": "Inglés para lo que cada área necesita",
+        "description": "Rutas por área y cargo con reuniones, correos, presentaciones y casos reales de su trabajo.",
+        "benefit": "equipos que atienden clientes y socios globales sin depender de unos pocos.",
+        "cta": {
+          "label": "Ver programa",
+          "url": "/empresas"
+        }
+      },
+      {
+        "icon": "globe",
+        "kicker": "EMPLEABILIDAD Y MARCA PROFESIONAL",
+        "title": "Talento listo para oportunidades globales",
+        "description": "Programa Talento Global, con CV, cover letter, LinkedIn y entrevistas en inglés, y Taller Marca Profesional 360, con Ikigai, LinkedIn y styling.",
+        "benefit": "colaboradores preparados para roles regionales y nuevas oportunidades.",
+        "cta": {
+          "label": "Ver programas",
+          "url": "/empresas"
+        }
+      },
+      {
+        "icon": "star",
+        "kicker": "EXPERIENCIAS INMERSIVAS",
+        "title": "Eventos en inglés a medida para integrar y aprender",
+        "description": "Coffee talks, gymkhanas, escape rooms, pitch battles, karaoke en inglés, hackathones e ideathones.",
+        "benefit": "un teambuilding que integra áreas y además deja aprendizaje.",
+        "cta": {
+          "label": "Ver experiencias",
+          "url": "/empresas"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "value": "28",
+        "label": "certificados en el bootcamp\ncon AFP Integra x UPT",
+        "star": false,
+        "highlight": false
+      },
+      {
+        "value": "4.7/5",
+        "label": "satisfacción en programas\ny eventos",
+        "star": false,
+        "highlight": false
+      },
+      {
+        "value": "+69",
+        "label": "NPS promedio",
+        "star": false,
+        "highlight": true
+      }
+    ],
+    "cta": {
+      "label": "Solicitar propuesta para mi empresa",
+      "url": "/contacto"
+    },
+    "ctaNote": "Te respondemos en menos de 24 horas."
   },
   "testimonials": {
     "eyebrow": "HISTORIAS REALES",
@@ -106,14 +457,54 @@
     "rating": "4.9",
     "ratingLabel": "promedio de satisfacción"
   },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿Cómo es la asesoría gratuita?",
+        "answer": "Es una videollamada de 15 minutos. Te contamos cómo funcionan nuestros programas, los horarios y los precios, y te recomendamos el que va con tu meta."
+      },
+      {
+        "question": "¿Las clases son online?",
+        "answer": "Sí, todas son en vivo por videollamada. Solo necesitas una laptop y un lugar tranquilo, lejos de la bulla."
+      },
+      {
+        "question": "¿Qué pasa si no puedo asistir a una clase?",
+        "answer": "Tienes tres reprogramaciones. Si no avisas, tu profesor te espera 15 minutos y la clase se marca como falta."
+      },
+      {
+        "question": "¿Cómo sé que estoy avanzando?",
+        "answer": "Recibes feedback en cada clase, das un examen al final de cada mes y ves tu reporte de progreso por módulo."
+      },
+      {
+        "question": "¿Qué nivel necesito para un programa especializado?",
+        "answer": "Para negocios, tecnología y viajes necesitas una base de inglés (A2). Para la preparación de IELTS o Cambridge necesitas un nivel B2. Si no sabes tu nivel, lo vemos en la asesoría gratuita."
+      },
+      {
+        "question": "¿Recibo certificado?",
+        "answer": "Sí. Todos nuestros programas incluyen certificado Aprendly."
+      }
+    ]
+  },
   "finalCta": {
-    "eyebrow": "EMPIEZA HOY",
-    "title": "Tu primera clase es gratis. Tu ruta, también.",
-    "description": "Haz tu evaluación, te asignamos a tu docente y empiezas tus clases en una semana.",
-    "primaryCta": { "label": "Solicitar clase gratis", "url": "/ruta-de-aprendizaje" },
-    "secondaryCta": { "label": "Hablar con un asesor", "url": "/contacto" },
+    "title": "Habla inglés con seguridad en tu siguiente",
+    "rotatingWords": [
+      "reunión",
+      "entrevista",
+      "viaje",
+      "examen"
+    ],
+    "text": "En 15 minutos te contamos cómo funciona tu ruta, eliges tu horario y empiezas tus clases en menos de una semana.",
+    "primary": {
+      "label": "Agenda tu asesoría gratis",
+      "url": "/diagnostico-gratis"
+    },
+    "highlights": [
+      "100% online",
+      "Agendarlo toma menos de 1 minuto"
+    ],
     "image": "/images/rocket-3d.webp",
-    "imageAlt": "Cohete 3D de Aprendly"
+    "imageAlt": ""
   },
   "seo": {
     "title": "Aprendly · Aprende inglés con una ruta hecha para ti",

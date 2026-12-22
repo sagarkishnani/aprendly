@@ -8,31 +8,24 @@ export interface HomeQueryProps {
 
 export interface HomeCourse {
   slug: string;
+  href: string;
   title: string;
-  tag: string;
   excerpt: string;
   image: string;
   imageAlt: string;
   price: number | null;
+  originalPrice: number | null;
   priceUnit: string;
-  levelsLabel: string;
+  requirement: string;
   format: string;
-  levelFrom: string;
   duration: string;
-}
-
-export interface HomeTeacher {
-  name: string;
-  tag: string;
-  bio: string;
-  skills: string[];
-  image: string;
 }
 
 export interface HomeEvent {
   slug: string;
   title: string;
   kicker: string;
+  startDate: string;
   dateLabel: string;
   time: string;
   mode: string;
@@ -44,6 +37,10 @@ export interface HomeEvent {
   excerpt: string;
   nps: number | null;
   attendees: number | null;
+  featuredNote: string;
+  coverKicker: string;
+  coverTitle: string;
+  stats: string[];
 }
 
 export interface HomeTestimonial {

@@ -6,7 +6,7 @@ const EDGE_FADE = "linear-gradient(90deg,transparent,#000 6%,#000 94%,transparen
 
 function StarIcon() {
   return (
-    <svg width="26" height="26" viewBox="0 0 24 24" className="fill-semantics-star" aria-hidden>
+    <svg width="26" height="26" viewBox="0 0 24 24" className="fill-brand-yellow" aria-hidden>
       <path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z" />
     </svg>
   );
@@ -40,13 +40,13 @@ export default function TestimonialsReact({ testimonials, ...props }: HomeQueryP
   if (!section || testimonials.length === 0) return <div hidden />;
 
   return (
-    <section className="overflow-hidden rounded-t-[32px] bg-brand-primary py-20 text-white md:rounded-t-[56px] md:py-[120px]">
+    <section className="mb-16 overflow-hidden rounded-[32px] bg-brand-primary py-16 text-white md:mb-[88px] md:rounded-[56px] md:py-[88px]">
       <div className="container-xl mb-14 flex flex-col gap-6 md:flex-row md:items-end md:justify-between md:gap-12">
         <div>
           <p data-reveal="up" suppressHydrationWarning className="mb-4 text-overline uppercase" data-tina-field={tinaField(section, "eyebrow")}>
             {section.eyebrow}
           </p>
-          <h2 data-reveal="up" suppressHydrationWarning data-delay="80" className="text-heading-lg" data-tina-field={tinaField(section, "title")}>
+          <h2 data-reveal="up" suppressHydrationWarning data-delay="80" className="text-[32px] font-bold leading-[1.08] tracking-[-0.036em] md:text-[44px]" data-tina-field={tinaField(section, "title")}>
             {section.title}
           </h2>
         </div>

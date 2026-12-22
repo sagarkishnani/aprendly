@@ -1,0 +1,8 @@
+---
+import FormatsReact from "./FormatsReact";
+import type { HomeQueryProps } from "./types";
+
+const { query, variables, data } = Astro.props as HomeQueryProps;
+---
+
+<FormatsReact query={query} variables={variables} data={data} client:visible />

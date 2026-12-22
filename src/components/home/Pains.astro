@@ -1,0 +1,8 @@
+---
+import PainsReact from "./PainsReact";
+import type { HomeQueryProps } from "./types";
+
+const { query, variables, data } = Astro.props as HomeQueryProps;
+---
+
+<PainsReact query={query} variables={variables} data={data} client:visible />
