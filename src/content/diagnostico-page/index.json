@@ -13,9 +13,11 @@
     "titleHighlight": "más corto",
     "titleAfter": "para hablar inglés con seguridad",
     "text": "Sin costo. En una videollamada de 15 minutos te contamos cómo funcionan nuestros programas y te ayudamos a elegir el que va con tu meta.",
-    "video": "/videos/diagnostico.mp4",
+    "video": "",
     "poster": "/images/diagnostico-poster.webp",
     "videoBadge": "2 min · Activa el sonido",
+    "image": "/images/diagnostico-miura.webp",
+    "imageAlt": "Miura, fundadora de Aprendly",
     "ctaLabel": "¡Quiero agendar mi diagnóstico!"
   },
   "session": {
