@@ -16,20 +16,28 @@
     "title": "Preguntas frecuentes",
     "items": [
       {
-        "question": "¿Cuánto demora la respuesta?",
-        "answer": "Respondemos en menos de 24 horas hábiles. Por WhatsApp, normalmente en minutos."
+        "question": "¿Cómo es la asesoría gratuita?",
+        "answer": "Es una videollamada de 15 minutos. Te contamos cómo funcionan nuestros programas, los horarios y los precios, y te recomendamos el que va con tu meta."
       },
       {
-        "question": "¿La clase de prueba tiene costo?",
-        "answer": "No. Tu diagnóstico y tu primera clase de prueba son gratuitos y sin compromiso."
+        "question": "¿Las clases son online?",
+        "answer": "Sí, todas son en vivo por videollamada. Solo necesitas una laptop y un lugar tranquilo, lejos de la bulla."
       },
       {
-        "question": "¿Trabajan con empresas e instituciones?",
-        "answer": "Sí. Diseñamos programas a medida con diagnóstico de nivel, rutas por área y reportes de avance."
+        "question": "¿Qué pasa si no puedo asistir a una clase?",
+        "answer": "Tienes tres reprogramaciones. Si no avisas, tu profesor te espera 15 minutos y la clase se marca como falta."
       },
       {
-        "question": "¿Qué medios de pago aceptan?",
-        "answer": "Tarjeta de crédito o débito, Yape y transferencia bancaria."
+        "question": "¿Cómo sé que estoy avanzando?",
+        "answer": "Recibes feedback en cada clase, das un examen al final de cada mes y ves tu reporte de progreso por módulo."
+      },
+      {
+        "question": "¿Qué nivel necesito para un programa especializado?",
+        "answer": "Para negocios, tecnología y viajes necesitas una base de inglés (A2). Para la preparación de IELTS o Cambridge necesitas un nivel B2. Si no sabes tu nivel, lo vemos en la asesoría gratuita."
+      },
+      {
+        "question": "¿Recibo certificado?",
+        "answer": "Sí. Todos nuestros programas incluyen certificado Aprendly."
       }
     ]
   }

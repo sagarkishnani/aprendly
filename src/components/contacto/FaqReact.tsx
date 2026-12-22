@@ -29,8 +29,19 @@ function FaqItem({ item, open, onToggle, delay }: { item: any; open: boolean; on
           </span>
         </button>
       </h3>
-      <div id={panelId} hidden={!open} className="px-5 pb-6 text-[15px] leading-[1.7] text-content-muted sm:px-[26px]" data-tina-field={tinaField(item, "answer")}>
-        {item.answer}
+      <div
+        id={panelId}
+        inert={!open}
+        className={`grid transition-[grid-template-rows] duration-700 ease-out-expo ${open ? "grid-rows-[1fr]" : "grid-rows-[0fr]"}`}
+      >
+        <div className="min-h-0 overflow-hidden">
+          <div
+            className={`px-5 pb-6 text-[15px] leading-[1.7] text-content-muted transition-opacity duration-[600ms] sm:px-[26px] ${open ? "opacity-100" : "opacity-0"}`}
+            data-tina-field={tinaField(item, "answer")}
+          >
+            {item.answer}
+          </div>
+        </div>
       </div>
     </div>
   );
@@ -43,7 +54,7 @@ export default function FaqReact(props: PageQueryProps) {
   if (items.length === 0) return <div hidden />;
 
   return (
-    <section className="pb-20 md:pb-[120px]">
+    <section className="pb-20 md:pb-[88px]">
       <div className="mx-auto max-w-[960px] px-4 sm:px-8">
         <h2 suppressHydrationWarning data-reveal="up" className="mb-8 text-center text-heading-md" data-tina-field={tinaField(faq, "title")}>
           {faq.title}
