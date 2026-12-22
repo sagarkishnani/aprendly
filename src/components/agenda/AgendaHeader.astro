@@ -1,0 +1,16 @@
+---
+interface Props {
+  label: string;
+}
+
+const { label } = Astro.props;
+---
+
+<header class="bg-brand-primary text-white">
+  <div class="container-xl flex h-[68px] items-center justify-between gap-4 md:h-[76px]">
+    <a href="/" class="flex shrink-0" aria-label="Aprendly, ir al inicio">
+      <img src="/images/logo-white.svg" alt="Aprendly" width="195" height="38" class="block h-7 w-auto md:h-[34px]" />
+    </a>
+    {label && <span class="text-right text-body-sm font-semibold">{label}</span>}
+  </div>
+</header>

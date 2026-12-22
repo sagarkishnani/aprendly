@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Agenda tu diagnóstico gratis · Aprendly",
+    "description": "Cuéntanos tu meta y tu nivel, y elige el día y la hora de tu videollamada gratuita de 15 minutos."
+  },
+  "headerLabel": "Agenda tu cita",
+  "stepLabel": "Paso {n} de {total}",
+  "footnote": "Cita gratuita de 15 minutos · online",
+  "goal": {
+    "title": "¿Para qué necesitas el inglés?",
+    "options": [
+      "Para mi trabajo",
+      "Para viajar",
+      "Para un examen (IELTS o Cambridge)",
+      "Para conversar con confianza"
+    ]
+  },
+  "level": {
+    "title": "¿Cómo describirías tu inglés hoy?",
+    "text": "No te preocupes si no estás seguro, lo confirmamos en la videollamada.",
+    "options": [
+      { "code": "A1", "label": "Empiezo desde cero", "description": "Conozco muy pocas palabras" },
+      { "code": "A2", "label": "Básico", "description": "Entiendo frases simples" },
+      { "code": "B1", "label": "Intermedio", "description": "Me defiendo, pero me bloqueo al hablar" },
+      { "code": "B2+", "label": "Avanzado", "description": "Hablo con fluidez y quiero perfeccionar" }
+    ]
+  },
+  "contact": {
+    "title": "Déjanos tus datos",
+    "text": "Los usamos para confirmar tu cita y enviarte el enlace de la videollamada.",
+    "namePlaceholder": "Nombre y apellido",
+    "emailPlaceholder": "Correo electrónico",
+    "phonePlaceholder": "WhatsApp (+51)"
+  },
+  "schedule": {
+    "title": "Elige el día y la hora",
+    "text": "Horarios en hora de Lima. Tus datos ya están cargados: solo confirma la cita.",
+    "fallbackLabel": "¿No carga el calendario? Ábrelo aquí"
+  },
+  "done": {
+    "title": "¡Listo, {nombre}! Tu diagnóstico está agendado",
+    "text": "Te enviamos el enlace de la videollamada a tu correo. Si necesitas cambiar la hora, puedes hacerlo desde ese mismo correo.",
+    "primaryLabel": "Volver al inicio",
+    "primaryUrl": "/",
+    "secondaryLabel": "Ver programas",
+    "secondaryUrl": "/programas"
+  },
+  "buttons": {
+    "back": "Atrás",
+    "next": "Continuar"
+  }
+}

@@ -1,0 +1,14 @@
+---
+import AgendaWizardReact from "./AgendaWizardReact";
+
+interface Props {
+  query: string;
+  variables: object;
+  data: any;
+  calLink: string;
+}
+
+const { query, variables, data, calLink } = Astro.props;
+---
+
+<AgendaWizardReact query={query} variables={variables} data={data} calLink={calLink} client:load />
