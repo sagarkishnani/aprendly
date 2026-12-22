@@ -21,7 +21,7 @@ export default function NosotrosRecognitionReact(props: TinaPageProps) {
   if (!recognition) return <div hidden />;
 
   return (
-    <section className="pb-20 md:pb-[120px]">
+    <section className="pb-20 md:pb-[88px]">
       <div className="mx-auto w-full max-w-[1408px] px-4 sm:px-6 lg:px-8">
         <div className="relative grid items-center gap-12 overflow-hidden rounded-[32px] bg-brand-night px-6 py-14 text-white sm:px-10 md:rounded-[56px] md:py-24 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] lg:gap-16 lg:px-16">
           <div>

@@ -12,7 +12,7 @@ export default function NosotrosPartnersReact(props: TinaPageProps) {
   if (!partners?.logos?.length) return <div hidden />;
 
   return (
-    <section className="pb-20 md:pb-[120px]">
+    <section className="pb-20 md:pb-[88px]">
       <div className="container-xl">
         <div className="mb-11 flex flex-col justify-between gap-6 lg:flex-row lg:items-end lg:gap-12">
           <div>

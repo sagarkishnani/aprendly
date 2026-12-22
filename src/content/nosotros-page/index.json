@@ -29,7 +29,7 @@
     "text": "Fuimos seleccionados por el programa del Ministerio de la Producción que impulsa a los emprendimientos innovadores con mayor potencial del país. Un respaldo que confirma nuestra apuesta por un inglés con propósito.",
     "stats": [
       { "value": "7+", "label": "Aliados institucionales" },
-      { "value": "500+", "label": "Asistentes a eventos" },
+      { "value": "+640", "label": "Participantes en programas y eventos" },
       { "value": "4.9", "label": "Satisfacción promedio" }
     ],
     "image": "/images/events/pasaporte-grupo.webp",
@@ -55,16 +55,6 @@
     "title": "Donde estuvimos este año",
     "link": { "label": "Ver todos los eventos", "url": "/eventos" }
   },
-  "team": {
-    "eyebrow": "NUESTRO EQUIPO",
-    "title": "Profesores capacitados",
-    "text": "Nuestros profesores cuentan con certificaciones internacionales y amplia experiencia enseñando a estudiantes y profesionales.",
-    "photos": [
-      { "image": "/images/prof-1.webp", "alt": "Profesora de Aprendly" },
-      { "image": "/images/prof-4.webp", "alt": "Profesora de Aprendly" }
-    ],
-    "certifications": ["FCE", "CAE", "CPE", "TOEFL", "IELTS", "CELTA"]
-  },
   "steps": {
     "eyebrow": "EMPIEZA YA",
     "title": "¿Cómo empezar mis clases?",
@@ -75,11 +65,11 @@
     ]
   },
   "cta": {
-    "eyebrow": "EMPIEZA HOY",
-    "title": "Tu primera clase es gratis. Tu ruta, también.",
-    "text": "Haz tu evaluación, te asignamos a tu docente y empiezas tus clases en una semana.",
-    "primary": { "label": "Solicitar clase gratis", "url": "/ruta-de-aprendizaje" },
-    "secondary": { "label": "Hablar con un asesor", "url": "/contacto?interes=asesoria" },
+    "title": "Habla inglés con seguridad en tu siguiente",
+    "rotatingWords": ["reunión", "entrevista", "viaje", "examen"],
+    "text": "En 15 minutos te contamos cómo funciona tu ruta, eliges tu horario y empiezas tus clases en menos de una semana.",
+    "primary": { "label": "Agenda tu asesoría gratis", "url": "/diagnostico-gratis" },
+    "highlights": ["100% online", "Agendarlo toma menos de 1 minuto"],
     "image": "/images/rocket-3d.webp",
     "imageAlt": ""
   }

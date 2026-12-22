@@ -9,9 +9,9 @@ export default function NosotrosStepsReact(props: TinaPageProps) {
   const lastIndex = steps.items.length - 1;
 
   return (
-    <section className="pb-12 md:pb-20">
+    <section className="py-20 md:py-[120px]">
       <div className="container-xl">
-        <div className="mb-12 text-center">
+        <div className="mb-12 text-center md:mb-14">
           <SectionEyebrow owner={steps} />
           <SectionTitle owner={steps} />
         </div>

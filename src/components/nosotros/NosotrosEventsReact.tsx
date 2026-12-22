@@ -12,14 +12,12 @@ export interface GalleryEvent {
   image: string;
 }
 
-const WIDE_TILES = new Set([0, 5]);
-
 function EventTile({ event, index }: { event: GalleryEvent; index: number }) {
   const meta = [event.dateLabel, event.mode].filter(Boolean).join(" · ");
   return (
     <a
       href={`/eventos/${event.slug}`}
-      className={`group relative block overflow-hidden rounded-2xl text-white ${WIDE_TILES.has(index) ? "col-span-2" : ""}`}
+      className="group relative block aspect-square overflow-hidden rounded-2xl text-white"
       suppressHydrationWarning data-reveal="up"
       data-delay={String((index % 4) * 80)}
     >
@@ -41,7 +39,7 @@ export default function NosotrosEventsReact({ events, ...props }: TinaPageProps 
   if (!section || !events.length) return <div hidden />;
 
   return (
-    <section className="rounded-[32px] bg-brand-primary-lightest py-20 md:rounded-[56px] md:py-[112px]">
+    <section className="rounded-[32px] bg-brand-primary-lightest py-20 md:rounded-[56px] md:py-[88px]">
       <div className="container-xl">
         <div className="mb-11 flex flex-col justify-between gap-6 sm:flex-row sm:items-end sm:gap-12">
           <div>
@@ -60,7 +58,7 @@ export default function NosotrosEventsReact({ events, ...props }: TinaPageProps 
             </a>
           )}
         </div>
-        <div className="grid auto-rows-[170px] grid-cols-2 gap-3 sm:auto-rows-[220px] sm:gap-4 lg:auto-rows-[240px] lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
           {events.map((event, index) => (
             <EventTile key={event.slug} event={event} index={index} />
           ))}

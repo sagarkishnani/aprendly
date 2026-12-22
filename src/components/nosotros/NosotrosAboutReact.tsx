@@ -23,7 +23,7 @@ export default function NosotrosAboutReact(props: TinaPageProps) {
   if (!about) return <div hidden />;
 
   return (
-    <section className="py-20 md:py-[120px]">
+    <section className="py-20 md:py-[88px]">
       <div className="container-xl grid items-start gap-12 lg:grid-cols-2 lg:gap-20">
         <div>
           <SectionEyebrow owner={about} />

@@ -1,6 +1,7 @@
 import type { Collection } from "tinacms";
 import { seoField } from "../fields/seo";
-import { linkField, startTodayBannerField } from "./rutaPage";
+import { linkField } from "./rutaPage";
+import { finalCtaField } from "../fields/finalCta";
 
 const textarea = { component: "textarea" } as const;
 
@@ -115,28 +116,6 @@ export const nosotrosPageCollection: Collection = {
     },
     {
       type: "object",
-      name: "team",
-      label: "Nuestro equipo",
-      fields: [
-        { name: "eyebrow", label: "Etiqueta", type: "string" },
-        { name: "title", label: "Título", type: "string" },
-        { name: "text", label: "Texto", type: "string", ui: textarea },
-        {
-          type: "object",
-          name: "photos",
-          label: "Fotos",
-          list: true,
-          ui: { itemProps: (item) => ({ label: item?.alt || "Foto" }) },
-          fields: [
-            { name: "image", label: "Imagen", type: "image" },
-            { name: "alt", label: "Texto alternativo", type: "string" },
-          ],
-        },
-        { name: "certifications", label: "Certificaciones", type: "string", list: true },
-      ],
-    },
-    {
-      type: "object",
       name: "steps",
       label: "Cómo empezar",
       fields: [
@@ -155,6 +134,6 @@ export const nosotrosPageCollection: Collection = {
         },
       ],
     },
-    startTodayBannerField,
+    finalCtaField(),
   ],
 };
