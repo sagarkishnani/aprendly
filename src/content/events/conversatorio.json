@@ -1,5 +1,5 @@
 {
-  "title": "Talento Digital & Tech · U. Católica",
+  "title": "Talento Digital and Tech · Universidad Católica y Equipu",
   "kicker": "Conversatorio",
   "upcoming": false,
   "startDate": "2026-02-15T05:00:00.000Z",
@@ -9,11 +9,25 @@
   "image": "/images/events/talento-digital.webp",
   "gallery": [
     "/images/events/talento-digital.webp",
-    "/images/events/conversatorio.webp"
+    "/images/events/conversatorio.webp",
+    "/images/events/td-1.webp",
+    "/images/events/td-2.webp",
+    "/images/events/td-3.webp",
+    "/images/events/td-4.webp"
   ],
   "excerpt": "Estudiantes de tecnología conversan con profesionales del sector sobre cómo el inglés impulsa su perfil profesional.",
-  "attendees": 70,
-  "nps": 79,
-  "about": "Estudiantes de tecnología conversan con profesionales del sector sobre cómo el inglés impulsa su perfil profesional. Fue un espacio para practicar inglés en un contexto real, conocer a otros estudiantes y llevarse herramientas concretas para seguir avanzando.",
-  "imageAlt": "Talento Digital & Tech · U. Católica"
+  "attendees": 146,
+  "nps": 72,
+  "about": "Un conversatorio junto a la Universidad Católica y Equipu donde estudiantes de tecnología conversaron con profesionales del sector.\n\nSe compartieron experiencias reales sobre cómo el inglés impulsa la carrera en el mundo digital y tech, desde las primeras prácticas hasta trabajar con equipos internacionales.",
+  "imageAlt": "Talento Digital and Tech · Universidad Católica y Equipu",
+  "category": "Eventos de inglés inmersivo",
+  "highlights": [
+    "Panel con profesionales del sector tecnológico",
+    "Experiencias reales de carrera en equipos globales",
+    "Espacio de preguntas y networking"
+  ],
+  "partners": [
+    "Universidad Católica",
+    "Equipu"
+  ]
 }

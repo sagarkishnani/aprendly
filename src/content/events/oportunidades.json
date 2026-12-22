@@ -8,11 +8,18 @@
   "place": "Google Meet",
   "image": "/images/events/oportunidades.webp",
   "gallery": [
-    "/images/events/oportunidades.webp"
+    "/images/events/oportunidades.webp",
+    "/images/events/oi-meet.webp"
   ],
   "excerpt": "Miura Fernández comparte cómo preparar tu inglés para becas, intercambios y trabajos en el extranjero.",
-  "attendees": 85,
-  "nps": 78,
-  "about": "Miura Fernández comparte cómo preparar tu inglés para becas, intercambios y trabajos en el extranjero. Fue un espacio para practicar inglés en un contexto real, conocer a otros estudiantes y llevarse herramientas concretas para seguir avanzando.",
-  "imageAlt": "Oportunidades Internacionales"
+  "attendees": 42,
+  "nps": 72,
+  "about": "Un webinar online en el que Miura Fernández, fundadora de Aprendly, explicó cómo preparar tu inglés para postular a becas, intercambios y empleos en el extranjero.\n\nLos participantes conocieron qué certificaciones piden las convocatorias, cómo planificar su preparación y resolvieron sus dudas en vivo.",
+  "imageAlt": "Oportunidades Internacionales",
+  "category": "Eventos de inglés inmersivo",
+  "highlights": [
+    "Qué certificaciones de inglés piden becas y empleos",
+    "Cómo armar un plan de preparación realista",
+    "Ronda de preguntas en vivo"
+  ]
 }

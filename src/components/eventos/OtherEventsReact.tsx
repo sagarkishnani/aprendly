@@ -8,7 +8,7 @@ export default function OtherEventsReact({ events, ...queryProps }: Props) {
   if (!detail || events.length === 0) return <div hidden />;
 
   return (
-    <section className="rounded-[32px] bg-brand-primary-lightest py-16 md:rounded-[56px] md:py-24">
+    <section className="mb-16 rounded-[32px] bg-brand-primary-lightest py-16 md:mb-[88px] md:rounded-[56px] md:py-24">
       <div className="container-xl">
         <h2 suppressHydrationWarning data-reveal="up" className="mb-9 text-heading-md" data-tina-field={tinaField(detail, "othersTitle")}>
           {detail.othersTitle}
@@ -23,7 +23,7 @@ export default function OtherEventsReact({ events, ...queryProps }: Props) {
                   )}
                 </div>
               </div>
-              <div className="text-[13px] font-semibold text-accent">{[event.kicker, event.dateLabel].filter(Boolean).join(" · ")}</div>
+              <div className="text-[13px] font-semibold text-accent">{[event.category || event.kicker, event.dateLabel].filter(Boolean).join(" · ")}</div>
               <h3 className="text-[20px] font-semibold leading-[1.3]">{event.title}</h3>
             </a>
           ))}

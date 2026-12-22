@@ -1,5 +1,6 @@
 import type { Collection, TinaField } from "tinacms";
 import { seoField } from "../fields/seo";
+import { finalCtaField } from "../fields/finalCta";
 
 const textarea = { component: "textarea" } as const;
 
@@ -64,9 +65,10 @@ export const eventosPageCollection: Collection = {
         { name: "countSingular", label: "Contador (singular)", type: "string" },
         { name: "countPlural", label: "Contador (plural)", type: "string" },
         { name: "filterAll", label: "Filtro: todos", type: "string" },
-        { name: "filterInPerson", label: "Filtro: presenciales", type: "string" },
-        { name: "filterOnline", label: "Filtro: online", type: "string" },
-        { name: "emptyText", label: "Texto sin resultados", type: "string" },
+        { name: "categories", label: "Categorías (filtros)", type: "string", list: true, description: "Cada evento se filtra por su campo Categoría." },
+        { name: "emptyTitle", label: "Sin resultados: título", type: "string" },
+        { name: "emptyText", label: "Sin resultados: texto", type: "string" },
+        { type: "object", name: "emptyCta", label: "Sin resultados: botón", fields: linkFields },
       ],
     },
     eventLabelsField,
@@ -91,6 +93,9 @@ export const eventosPageCollection: Collection = {
         { name: "aboutTitle", label: "Título: sobre el evento", type: "string" },
         { name: "npsLabel", label: "Cifra: NPS", type: "string" },
         { name: "attendeesLabel", label: "Cifra: asistentes", type: "string" },
+        { name: "participantsLabel", label: "Cifra: participantes (si hubo inscritos)", type: "string" },
+        { name: "highlightsTitle", label: "Título: lo que vivimos", type: "string" },
+        { name: "partnersLabel", label: "Etiqueta: aliados del evento", type: "string" },
         { name: "galleryTitle", label: "Título: galería", type: "string" },
         { name: "nextEventLabel", label: "Tarjeta del próximo evento: etiqueta", type: "string" },
         { name: "nextEventCta", label: "Tarjeta del próximo evento: botón", type: "string" },
@@ -100,19 +105,6 @@ export const eventosPageCollection: Collection = {
         { name: "othersTitle", label: "Título: otros eventos", type: "string" },
       ],
     },
-    {
-      type: "object",
-      name: "finalCta",
-      label: "Llamado final",
-      fields: [
-        { name: "eyebrow", label: "Etiqueta", type: "string" },
-        { name: "title", label: "Título", type: "string" },
-        { name: "text", label: "Texto", type: "string", ui: textarea },
-        { type: "object", name: "primary", label: "Botón principal", fields: linkFields },
-        { type: "object", name: "secondary", label: "Botón secundario", fields: linkFields },
-        { name: "image", label: "Imagen", type: "image" },
-        { name: "imageAlt", label: "Texto alternativo de la imagen", type: "string" },
-      ],
-    },
+    finalCtaField("finalCta", "Llamado final"),
   ],
 };

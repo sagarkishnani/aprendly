@@ -88,6 +88,19 @@ export function eventHref(slug: string): string {
   return `/eventos/${slug}`;
 }
 
+export const CATEGORY_PARAM = "categoria";
+
+export function eventCategoryHref(category: string): string {
+  return `/eventos?${CATEGORY_PARAM}=${encodeURIComponent(category)}`;
+}
+
+export function aboutParagraphs(about: string | null | undefined): string[] {
+  return (about || "")
+    .split(/\n\s*\n/)
+    .map((paragraph) => paragraph.trim())
+    .filter(Boolean);
+}
+
 export function registrationHref(slug: string): string {
   return `/contacto?evento=${encodeURIComponent(slug)}`;
 }

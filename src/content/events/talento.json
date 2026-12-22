@@ -1,5 +1,5 @@
 {
-  "title": "Empleabilidad Global · AFP Integra",
+  "title": "Programa Talento Imparable: Empleabilidad Global · AFP Integra",
   "kicker": "Programa Talento Imparable",
   "upcoming": false,
   "startDate": "2026-01-15T05:00:00.000Z",
@@ -9,11 +9,22 @@
   "image": "/images/events/talento.webp",
   "gallery": [
     "/images/events/talento.webp",
-    "/images/events/masterclass.webp"
+    "/images/events/masterclass.webp",
+    "/images/events/ti-1.webp",
+    "/images/events/ti-2.webp"
   ],
   "excerpt": "Estudiantes y profesionales que quieren postular no solo a empleos nacionales, sino también globales, y volver sus perfiles más internacionales.",
-  "attendees": 110,
+  "attendees": 30,
   "nps": 84,
-  "about": "Estudiantes y profesionales que quieren postular no solo a empleos nacionales, sino también globales, y volver sus perfiles más internacionales. Fue un espacio para practicar inglés en un contexto real, conocer a otros estudiantes y llevarse herramientas concretas para seguir avanzando.",
-  "imageAlt": "Empleabilidad Global · AFP Integra"
+  "about": "Dentro del programa Talento Imparable de AFP Integra, Aprendly dictó la sesión de Empleabilidad Global.\n\nEstudiantes y profesionales aprendieron a postular no solo a empleos nacionales sino también globales, y a volver sus perfiles más internacionales con el inglés como herramienta clave.",
+  "imageAlt": "Programa Talento Imparable: Empleabilidad Global · AFP Integra",
+  "category": "Programas corporativos",
+  "highlights": [
+    "Cómo postular a empleos globales",
+    "Perfil profesional internacional y CV en inglés",
+    "Más de 100 participantes de todo el Perú"
+  ],
+  "partners": [
+    "AFP Integra"
+  ]
 }

@@ -1,25 +1,28 @@
 {
-  "title": "Movie Club: The Substance",
-  "kicker": "Próximo evento",
-  "category": "Conversation club",
+  "title": "Movie Club Aprendly",
+  "kicker": "Conversation club",
+  "category": "Talleres Aprendly",
   "upcoming": true,
-  "startDate": "2026-11-07T05:00:00.000Z",
-  "dateLabel": "Sáb 7 – 28 nov 2026",
+  "startDate": "2027-01-16T05:00:00.000Z",
+  "dateLabel": "Sábado 16 de enero",
   "mode": "Online en vivo",
   "place": "Zoom",
-  "image": "/images/stock/1489599849927-2ee91cede3ba.webp",
-  "imageAlt": "Sala de cine con butacas rojas",
+  "image": "/images/events/movie-night.webp",
+  "imageAlt": "Noche de cine del Movie Club Aprendly",
   "gallery": [],
-  "excerpt": "Una película, cuatro sábados y mucha conversación. Usamos el cine como punto de partida para opinar, debatir y hablar en inglés el 100% del tiempo.",
-  "teaser": "4 sábados de cine y conversación en inglés. Inicia el 7 de noviembre.",
+  "excerpt": "Una película, cuatro sesiones y mucha conversación. Usamos el cine como punto de partida para opinar, debatir y hablar en inglés el 100% del tiempo.",
+  "featuredNote": "Película de este mes: The Pursuit of Happyness",
+  "coverKicker": "Noche de cine en inglés",
+  "coverTitle": "Canchita, peli y conversación.",
+  "teaser": "4 sesiones de cine y conversación en inglés. Inicia el 16 de enero.",
   "introTitle": "¿Qué es el Movie Club?",
-  "time": "10:30 a.m. – 12:00 p.m.",
+  "time": "9:00–10:30 a.m. o 10:30 a.m.–12:00 p.m.",
   "levels": "A2, B1 y B2",
   "price": 95,
   "priceNote": "por 4 sesiones",
   "seats": "Cupos limitados",
   "intro": "Usamos la película como punto de partida para opinar, debatir y hablar en inglés el 100% del tiempo. No necesitas tener vocabulario de cine: solo ganas de hablar.",
-  "note": "Película para público adulto.",
+  "note": "Película del mes: The Pursuit of Happyness.",
   "flow": [
     {
       "title": "Antes de clase",
@@ -36,24 +39,24 @@
   ],
   "sessions": [
     {
-      "date": "Sáb 7 nov",
-      "title": "The Deal",
-      "text": "Fama, edad y el miedo a ser reemplazada."
+      "date": "Sesión 1",
+      "title": "Starting over",
+      "text": "Metas, sueños y empezar de cero."
     },
     {
-      "date": "Sáb 14 nov",
-      "title": "The Better Version",
-      "text": "Espejos, identidad y la versión ideal de uno mismo."
+      "date": "Sesión 2",
+      "title": "Against the odds",
+      "text": "Obstáculos, perseverancia y decisiones difíciles."
     },
     {
-      "date": "Sáb 21 nov",
-      "title": "Breaking the Balance",
-      "text": "Reglas, control, color y sonido."
+      "date": "Sesión 3",
+      "title": "The interview",
+      "text": "Entrevistas, primeras impresiones y cómo presentarte."
     },
     {
-      "date": "Sáb 28 nov",
-      "title": "The Show Must Go On",
-      "text": "El final, la sátira y tu propia respuesta creativa."
+      "date": "Sesión 4",
+      "title": "Happyness",
+      "text": "Qué es el éxito para ti y cuál es tu propia historia."
     }
   ],
   "includes": [
@@ -62,7 +65,7 @@
     "Vocabulario y frases útiles en cada sesión",
     "Preguntas y retos según tu nivel: Starter (A2), Builder (B1) y Challenge (B2)"
   ],
-  "startLabel": "Sábado 7 de noviembre",
+  "startLabel": "Sábado 16 de enero",
   "formatLabel": "4 sesiones de 90 min",
   "sessionsTitle": "Tu ruta por la película"
 }

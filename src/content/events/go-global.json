@@ -1,5 +1,5 @@
 {
-  "title": "Go Global · Innova ULima",
+  "title": "Taller inmersivo Aprendly Go Global · Innova ULima",
   "kicker": "Taller inmersivo",
   "upcoming": false,
   "startDate": "2026-10-15T05:00:00.000Z",
@@ -9,12 +9,26 @@
   "image": "/images/events/go-global.webp",
   "gallery": [
     "/images/events/go-global.webp",
-    "/images/events/go-global-taller.webp"
+    "/images/events/go-global-taller.webp",
+    "/images/events/gg-1.webp",
+    "/images/events/gg-2.webp",
+    "/images/events/gg-3.webp"
   ],
   "excerpt": "Estudiantes y profesionales de ingeniería con nivel A2 resuelven casos reales en inglés, con invitados especiales de Webflow Perú y Figma Perú.",
   "attendees": 28,
   "registered": 75,
-  "nps": 86,
-  "about": "Estudiantes y profesionales de ingeniería con nivel A2 resuelven casos reales en inglés, con invitados especiales de Webflow Perú y Figma Perú. Fue un espacio para practicar inglés en un contexto real, conocer a otros estudiantes y llevarse herramientas concretas para seguir avanzando.",
-  "imageAlt": "Go Global · Innova ULima"
+  "nps": 60,
+  "about": "Un taller inmersivo en el Centro de Emprendimiento de Innova ULima donde el inglés fue la herramienta para resolver casos reales del mundo tech y de producto.\n\nCon 75 inscritos y 28 participantes en sala, los equipos trabajaron en dinámicas en inglés y conversaron con invitados especiales de Webflow Perú y Figma Perú sobre cómo trabajar con equipos globales.",
+  "imageAlt": "Taller inmersivo Aprendly Go Global · Innova ULima",
+  "category": "Talleres Aprendly",
+  "highlights": [
+    "Casos reales resueltos en equipo, 100% en inglés",
+    "Invitados especiales de Webflow Perú y Figma Perú",
+    "Networking con estudiantes y profesionales de ingeniería"
+  ],
+  "partners": [
+    "Innova ULima",
+    "Webflow Perú",
+    "Figma Perú"
+  ]
 }

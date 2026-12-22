@@ -1,0 +1,25 @@
+{
+  "title": "Oportunidades Internacionales para Tech",
+  "kicker": "Webinar",
+  "category": "Eventos de inglés inmersivo",
+  "upcoming": false,
+  "startDate": "2026-04-20T05:00:00.000Z",
+  "dateLabel": "Abr 2026",
+  "mode": "Online",
+  "place": "Google Meet",
+  "image": "/images/events/tech-1.webp",
+  "imageAlt": "Oportunidades Internacionales para Tech",
+  "gallery": [
+    "/images/events/tech-1.webp",
+    "/images/events/tech-2.webp"
+  ],
+  "excerpt": "Una edición especial para perfiles de tecnología: cómo acceder a empleos remotos, programas y comunidades tech internacionales.",
+  "attendees": 60,
+  "nps": 81,
+  "about": "Una edición del programa de oportunidades internacionales pensada para estudiantes y profesionales de tecnología.\n\nRevisamos cómo el inglés abre puertas a empleos remotos, programas internacionales y comunidades tech globales, con consejos prácticos para entrevistas y perfiles profesionales.",
+  "highlights": [
+    "Empleos remotos y programas internacionales para perfiles tech",
+    "Consejos para entrevistas técnicas en inglés",
+    "Cómo internacionalizar tu perfil de LinkedIn"
+  ]
+}

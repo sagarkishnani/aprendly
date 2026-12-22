@@ -1,10 +1,10 @@
 {
   "seo": {
-    "title": "Eventos y comunidad · Aprendly",
+    "title": "Eventos, talleres y más · Aprendly",
     "description": "Workshops, bootcamps, clubs y alianzas con universidades y empresas donde practicas inglés con personas que van por lo mismo."
   },
   "hero": {
-    "eyebrow": "Eventos y comunidad",
+    "eyebrow": "Eventos, talleres y más",
     "title": "Aprender inglés también es vivirlo.",
     "text": "Workshops, bootcamps, clubs y alianzas con universidades y empresas donde practicas inglés con personas que van por lo mismo."
   },
@@ -13,13 +13,24 @@
     "label": "Próximo evento"
   },
   "past": {
-    "title": "Eventos realizados",
-    "countSingular": "evento",
-    "countPlural": "eventos",
+    "title": "Eventos, talleres y más",
+    "countSingular": "resultado",
+    "countPlural": "resultados",
     "filterAll": "Todos",
-    "filterInPerson": "Presenciales",
-    "filterOnline": "Online",
-    "emptyText": "Aún no hay eventos en esta modalidad."
+    "categories": [
+      "Programas corporativos",
+      "Bootcamps",
+      "Eventos de inglés inmersivo",
+      "Ideatones",
+      "Hackatones",
+      "Talleres Aprendly"
+    ],
+    "emptyTitle": "Aún no hay eventos publicados en esta categoría",
+    "emptyText": "¿Quieres organizar uno con tu equipo o institución? Diseñamos la experiencia a tu medida.",
+    "emptyCta": {
+      "label": "Solicitar propuesta",
+      "url": "/contacto"
+    }
   },
   "eventLabels": {
     "dates": "Fechas",
@@ -49,26 +60,34 @@
     "aboutTitle": "Sobre el evento",
     "npsLabel": "NPS del evento",
     "attendeesLabel": "Asistentes",
+    "participantsLabel": "Participantes",
+    "highlightsTitle": "Lo que vivimos",
+    "partnersLabel": "Junto a",
     "galleryTitle": "Galería",
     "nextEventLabel": "Próximo evento",
     "nextEventCta": "Ver evento",
     "helpTitle": "¿Tienes dudas?",
     "helpText": "Escríbele a un asesor",
     "helpCta": "Escribir",
-    "othersTitle": "Otros eventos"
+    "othersTitle": "Más eventos, talleres y más"
   },
   "finalCta": {
-    "eyebrow": "Empieza hoy",
-    "title": "Tu primera clase es gratis. Tu ruta, también.",
-    "text": "Haz tu evaluación, te asignamos a tu docente y empiezas tus clases en una semana.",
+    "title": "Habla inglés con seguridad en tu siguiente",
+    "rotatingWords": [
+      "reunión",
+      "entrevista",
+      "viaje",
+      "examen"
+    ],
+    "text": "En 15 minutos te contamos cómo funciona tu ruta, eliges tu horario y empiezas tus clases en menos de una semana.",
     "primary": {
-      "label": "Solicitar clase gratis",
-      "url": "/ruta-de-aprendizaje"
+      "label": "Agenda tu asesoría gratis",
+      "url": "/diagnostico-gratis"
     },
-    "secondary": {
-      "label": "Hablar con un asesor",
-      "url": "/contacto"
-    },
+    "highlights": [
+      "100% online",
+      "Agendarlo toma menos de 1 minuto"
+    ],
     "image": "/images/rocket-3d.webp",
     "imageAlt": ""
   }

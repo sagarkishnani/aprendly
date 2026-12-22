@@ -1,33 +1,73 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { tinaField } from "tinacms/dist/react";
 import { PastEventCard } from "./EventCards";
-import { isOnlineMode, usePageData, type EventSummary, type PageQueryProps } from "./eventData";
+import { CATEGORY_PARAM, usePageData, type EventSummary, type PageQueryProps } from "./eventData";
 
-type ModeFilter = "all" | "inPerson" | "online";
+const ALL = "all";
 
 type Props = PageQueryProps & { events: EventSummary[] };
 
-function matchesFilter(event: EventSummary, filter: ModeFilter): boolean {
-  if (filter === "all") return true;
-  return filter === "online" ? isOnlineMode(event.mode) : !isOnlineMode(event.mode);
+function categoryFromUrl(): string {
+  return new URLSearchParams(window.location.search).get(CATEGORY_PARAM) || ALL;
+}
+
+function syncCategoryToUrl(category: string) {
+  const url = new URL(window.location.href);
+  if (category === ALL) url.searchParams.delete(CATEGORY_PARAM);
+  else url.searchParams.set(CATEGORY_PARAM, category);
+  window.history.replaceState(null, "", url);
+}
+
+function EmptyState({ past }: { past: any }) {
+  return (
+    <div className="mb-6 rounded-[28px] bg-brand-primary-lightest px-6 py-12 text-center sm:p-14">
+      <p className="mb-2 text-[22px] font-semibold" data-tina-field={tinaField(past, "emptyTitle")}>
+        {past?.emptyTitle}
+      </p>
+      {past?.emptyText && (
+        <p className="mb-5 text-[15px] text-content-muted" data-tina-field={tinaField(past, "emptyText")}>
+          {past.emptyText}
+        </p>
+      )}
+      {past?.emptyCta?.label && (
+        <a
+          href={past.emptyCta.url || "/contacto"}
+          className="inline-flex h-12 items-center rounded-full bg-brand-primary px-[22px] text-[15px] font-semibold text-white transition-colors hover:bg-brand-primary-dark"
+          data-tina-field={tinaField(past, "emptyCta")}
+        >
+          {past.emptyCta.label}
+        </a>
+      )}
+    </div>
+  );
 }
 
 export default function PastEventsReact({ events, ...queryProps }: Props) {
   const page = usePageData(queryProps, "eventosPage");
-  const [filter, setFilter] = useState<ModeFilter>("all");
+  const [category, setCategory] = useState<string>(ALL);
+
+  useEffect(() => {
+    setCategory(categoryFromUrl());
+  }, []);
+
   if (!page) return <div hidden />;
   const { past, eventLabels } = page;
 
-  const visible = events.filter((event) => matchesFilter(event, filter));
+  const categories: string[] = (past?.categories || []).filter(Boolean);
+  const visible = events.filter((event) => category === ALL || event.category === category);
   const countWord = visible.length === 1 ? past?.countSingular : past?.countPlural;
-  const filters: { value: ModeFilter; label?: string | null; field: string }[] = [
-    { value: "all", label: past?.filterAll, field: "filterAll" },
-    { value: "inPerson", label: past?.filterInPerson, field: "filterInPerson" },
-    { value: "online", label: past?.filterOnline, field: "filterOnline" },
+  const filters = [
+    { value: ALL, label: past?.filterAll, field: tinaField(past, "filterAll") },
+    ...categories.map((name, index) => ({ value: name, label: name, field: tinaField(past, `categories.${index}`) })),
   ];
 
+  function pick(value: string) {
+    setCategory(value);
+    syncCategoryToUrl(value);
+  }
+
   return (
-    <section className="pb-20 md:pb-[120px]">
+    <section className="pb-16 md:pb-[88px]">
       <div className="container-xl">
         <div className="mb-7 flex flex-wrap items-center justify-between gap-6">
           <h2 className="text-[clamp(1.5rem,1vw+1rem,1.75rem)] font-semibold tracking-[-0.02em]">
@@ -38,14 +78,14 @@ export default function PastEventsReact({ events, ...queryProps }: Props) {
           </h2>
           <div className="flex flex-wrap gap-2" role="group" aria-label={past?.title || undefined}>
             {filters.map((option) => {
-              const active = option.value === filter;
+              const active = option.value === category;
               return (
                 <button
                   key={option.value}
                   type="button"
                   aria-pressed={active}
-                  onClick={() => setFilter(option.value)}
-                  data-tina-field={tinaField(past, option.field)}
+                  onClick={() => pick(option.value)}
+                  data-tina-field={option.field}
                   className={`h-[42px] rounded-full border-[1.5px] px-[18px] text-body-sm font-semibold transition-colors duration-300 hover:border-brand-primary ${
                     active ? "border-brand-primary bg-brand-primary text-white" : "border-line bg-surface text-content"
                   }`}
@@ -63,9 +103,7 @@ export default function PastEventsReact({ events, ...queryProps }: Props) {
             ))}
           </div>
         ) : (
-          <p className="text-body-md text-content-muted" data-tina-field={tinaField(past, "emptyText")}>
-            {past?.emptyText}
-          </p>
+          <EmptyState past={past} />
         )}
       </div>
     </section>

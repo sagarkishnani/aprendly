@@ -2,6 +2,8 @@ import { tinaField, useTina } from "tinacms/dist/react";
 import ArrowLink from "../ui/ArrowLink";
 import { mediaUrl } from "../../utils/mediaUrl";
 import {
+  aboutParagraphs,
+  eventCategoryHref,
   eventHref,
   formatSoles,
   registrationHref,
@@ -68,6 +70,17 @@ function Header({ event, detail }: { event: any; detail: any }) {
         </p>
       )}
       <ul suppressHydrationWarning data-reveal="up" data-delay="200" className="flex flex-wrap justify-center gap-2.5 text-body-sm">
+        {event.category && (
+          <li>
+            <a
+              href={eventCategoryHref(event.category)}
+              className="block rounded-full bg-brand-primary px-3.5 py-2 font-semibold text-white transition-colors hover:bg-brand-primary-dark"
+              data-tina-field={tinaField(event, "category")}
+            >
+              {event.category}
+            </a>
+          </li>
+        )}
         {chips.map((chip) => (
           <li key={chip} className="rounded-full bg-brand-primary-lightest px-3.5 py-2">{chip}</li>
         ))}
@@ -136,14 +149,7 @@ function UpcomingContent({ event, detail }: { event: any; detail: any }) {
       {includes.length > 0 && (
         <>
           <h2 suppressHydrationWarning data-reveal="up" className={`${sectionTitle} mb-5`}>{detail?.includesTitle}</h2>
-          <ul className="mb-6 flex flex-col gap-3.5">
-            {includes.map((item: string, index: number) => (
-              <li key={index} suppressHydrationWarning data-reveal="up" className="flex items-start gap-3.5 text-body-md" data-tina-field={tinaField(event, `includes.${index}`)}>
-                <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand-primary text-white"><CheckIcon /></span>
-                {item}
-              </li>
-            ))}
-          </ul>
+          <CheckList items={includes} event={event} field="includes" className="mb-6" />
         </>
       )}
 
@@ -152,17 +158,50 @@ function UpcomingContent({ event, detail }: { event: any; detail: any }) {
   );
 }
 
+function CheckList({ items, event, field, className = "mb-12" }: { items: string[]; event: any; field: string; className?: string }) {
+  return (
+    <ul className={`flex flex-col gap-3.5 ${className}`}>
+      {items.map((item, index) => (
+        <li key={index} suppressHydrationWarning data-reveal="up" className="flex items-start gap-3.5 text-body-md" data-tina-field={tinaField(event, `${field}.${index}`)}>
+          <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand-primary text-white"><CheckIcon /></span>
+          {item}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function Partners({ partners, event, label }: { partners: string[]; event: any; label?: string | null }) {
+  return (
+    <div suppressHydrationWarning data-reveal="up" className="mb-12 flex flex-wrap items-center gap-2.5">
+      {label && <span className="mr-1.5 text-body-sm font-semibold">{label}</span>}
+      {partners.map((partner, index) => (
+        <span key={index} className="rounded-full border-[1.5px] border-line px-3.5 py-2 text-body-sm font-medium" data-tina-field={tinaField(event, `partners.${index}`)}>
+          {partner}
+        </span>
+      ))}
+    </div>
+  );
+}
+
 function PastContent({ event, detail }: { event: any; detail: any }) {
   const gallery: string[] = (event.gallery || []).filter(Boolean);
-  const about = event.about || event.excerpt;
+  const highlights: string[] = (event.highlights || []).filter(Boolean);
+  const partners: string[] = (event.partners || []).filter(Boolean);
+  const paragraphs = aboutParagraphs(event.about || event.excerpt);
   const hasStats = typeof event.nps === "number" || typeof event.attendees === "number" || event.mode;
+  const attendeesLabel = event.registered ? detail?.participantsLabel || detail?.attendeesLabel : detail?.attendeesLabel;
 
   return (
     <>
-      {about && (
+      {paragraphs.length > 0 && (
         <>
           <h2 suppressHydrationWarning data-reveal="up" className={`${sectionTitle} mb-[18px]`}>{detail?.aboutTitle}</h2>
-          <p suppressHydrationWarning data-reveal="up" className="mb-10 text-body-lg leading-[1.75] text-content-muted" data-tina-field={tinaField(event, event.about ? "about" : "excerpt")}>{about}</p>
+          <div className="mb-10 flex flex-col gap-[18px]" data-tina-field={tinaField(event, event.about ? "about" : "excerpt")}>
+            {paragraphs.map((paragraph, index) => (
+              <p key={index} suppressHydrationWarning data-reveal="up" className="text-body-lg leading-[1.75] text-content-muted">{paragraph}</p>
+            ))}
+          </div>
         </>
       )}
       {hasStats && (
@@ -176,7 +215,7 @@ function PastContent({ event, detail }: { event: any; detail: any }) {
           {typeof event.attendees === "number" && (
             <div className="rounded-xl bg-brand-primary-lightest p-6" data-tina-field={tinaField(event, "attendees")}>
               <div className="text-[40px] font-bold tracking-[-1px]">{event.attendees}</div>
-              <div className="text-body-sm text-content-muted">{detail?.attendeesLabel}</div>
+              <div className="text-body-sm text-content-muted">{attendeesLabel}</div>
             </div>
           )}
           {event.mode && (
@@ -187,12 +226,19 @@ function PastContent({ event, detail }: { event: any; detail: any }) {
           )}
         </div>
       )}
+      {highlights.length > 0 && (
+        <>
+          <h2 suppressHydrationWarning data-reveal="up" className={`${sectionTitle} mb-5`} data-tina-field={tinaField(detail, "highlightsTitle")}>{detail?.highlightsTitle}</h2>
+          <CheckList items={highlights} event={event} field="highlights" />
+        </>
+      )}
+      {partners.length > 0 && <Partners partners={partners} event={event} label={detail?.partnersLabel} />}
       {gallery.length > 0 && (
         <>
           <h2 suppressHydrationWarning data-reveal="up" className={`${sectionTitle} mb-6`}>{detail?.galleryTitle}</h2>
           <div className="grid gap-3.5 sm:grid-cols-2">
             {gallery.map((photo, index) => (
-              <div key={index} suppressHydrationWarning data-reveal="up" className="h-[240px] overflow-hidden rounded-xl bg-brand-primary-lightest sm:h-[280px]" data-tina-field={tinaField(event, `gallery.${index}`)}>
+              <div key={index} suppressHydrationWarning data-reveal="up" className="h-[240px] overflow-hidden rounded-2xl bg-brand-primary-lightest sm:h-[320px]" data-tina-field={tinaField(event, `gallery.${index}`)}>
                 <div suppressHydrationWarning data-zoomin="" className="h-full w-full">
                   <img src={mediaUrl(photo)} alt={`${event.title} · foto ${index + 1}`} loading="lazy" className="block h-full w-full object-cover" />
                 </div>
@@ -295,7 +341,7 @@ export default function EventDetailReact({ eventQuery, pageQuery, nextEvent, wha
 
       {event.image && (
         <div className="mx-auto max-w-[1408px] px-4 sm:px-6 lg:px-8">
-          <div suppressHydrationWarning data-grow="" className="h-[280px] origin-top overflow-hidden rounded-[28px] bg-brand-night sm:h-[420px] md:rounded-[48px] lg:h-[620px]">
+          <div suppressHydrationWarning data-grow="" className="h-[280px] origin-top overflow-hidden rounded-[28px] bg-brand-night sm:h-[420px] md:rounded-4xl lg:h-[560px]">
             <img src={mediaUrl(event.image)} alt={event.imageAlt || event.title} className="block h-full w-full object-cover" data-tina-field={tinaField(event, "image")} />
           </div>
         </div>

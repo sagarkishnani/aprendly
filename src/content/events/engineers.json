@@ -1,0 +1,28 @@
+{
+  "title": "English for Engineers",
+  "kicker": "Bootcamp",
+  "category": "Bootcamps",
+  "upcoming": false,
+  "startDate": "2026-03-15T05:00:00.000Z",
+  "dateLabel": "Mar 2026",
+  "mode": "Presencial",
+  "place": "Lima",
+  "image": "/images/events/efe-1.webp",
+  "imageAlt": "English for Engineers",
+  "gallery": [
+    "/images/events/efe-1.webp",
+    "/images/events/efe-2.webp",
+    "/images/events/efe-3.webp",
+    "/images/events/efe-4.webp",
+    "/images/events/efe-5.webp"
+  ],
+  "excerpt": "Estudiantes y profesionales de ingeniería con nivel A2 mínimo resuelven casos reales de ingeniería mientras practican inglés.",
+  "attendees": 35,
+  "nps": 83,
+  "about": "Un bootcamp intensivo para estudiantes y profesionales de ingeniería con nivel A2 como mínimo.\n\nEn equipos, los participantes resolvieron casos reales de ingeniería comunicándose en inglés, presentaron sus soluciones y reforzaron el vocabulario técnico de su carrera.",
+  "highlights": [
+    "Casos reales de ingeniería resueltos en inglés",
+    "Trabajo en equipo y presentación de soluciones",
+    "Vocabulario técnico aplicado"
+  ]
+}

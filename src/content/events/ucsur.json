@@ -1,18 +1,29 @@
 {
-  "title": "English for Engineers · UCSUR",
-  "kicker": "Bootcamp",
+  "title": "Taller Pitching in English · Universidad Científica del Sur",
+  "kicker": "Taller",
+  "category": "Talleres Aprendly",
   "upcoming": false,
-  "startDate": "2026-03-15T05:00:00.000Z",
+  "startDate": "2026-03-20T05:00:00.000Z",
   "dateLabel": "Mar 2026",
   "mode": "Presencial",
   "place": "Universidad Científica del Sur",
   "image": "/images/events/ucsur.webp",
+  "imageAlt": "Taller Pitching in English · Universidad Científica del Sur",
   "gallery": [
-    "/images/events/ucsur.webp"
+    "/images/events/ucsur.webp",
+    "/images/events/pitch-poster.webp",
+    "/images/events/pitch-teams.webp"
   ],
-  "excerpt": "Estudiantes y profesionales de ingeniería con nivel A2 mínimo resuelven casos reales de ingeniería mientras practican inglés.",
+  "excerpt": "Estudiantes de la Universidad Científica del Sur aprenden a presentar sus ideas y proyectos en un pitch en inglés.",
   "attendees": 60,
   "nps": 80,
-  "about": "Estudiantes y profesionales de ingeniería con nivel A2 mínimo resuelven casos reales de ingeniería mientras practican inglés. Fue un espacio para practicar inglés en un contexto real, conocer a otros estudiantes y llevarse herramientas concretas para seguir avanzando.",
-  "imageAlt": "English for Engineers · UCSUR"
+  "about": "Un taller práctico en la Universidad Científica del Sur para aprender a presentar ideas y proyectos en inglés con claridad y seguridad.\n\nLos equipos estructuraron su pitch, practicaron frente al grupo y recibieron feedback de los profesores de Aprendly.",
+  "highlights": [
+    "Estructura de un pitch efectivo en inglés",
+    "Práctica en equipos con feedback en vivo",
+    "Vocabulario clave para presentar proyectos"
+  ],
+  "partners": [
+    "Universidad Científica del Sur"
+  ]
 }
