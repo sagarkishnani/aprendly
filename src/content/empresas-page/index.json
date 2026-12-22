@@ -12,14 +12,14 @@
       "url": "#propuesta"
     },
     "secondary": {
-      "label": "Ver formatos",
+      "label": "Ver servicios",
       "url": "#formatos"
     },
     "image": "/images/empresas-hero.webp",
     "imageAlt": "Asistentes a un taller de Aprendly",
     "stats": [
       {
-        "value": "500+",
+        "value": "+640",
         "label": "Participantes en eventos"
       },
       {
@@ -64,9 +64,11 @@
     ]
   },
   "formats": {
-    "eyebrow": "Formatos",
+    "eyebrow": "Servicios",
     "title": "Contrátanos en el formato que necesitas.",
     "text": "Diseñamos cada experiencia según tus objetivos, el nivel de tu equipo y el tiempo disponible.",
+    "ctaLabel": "Solicitar servicio",
+    "whatsappMessage": "Hola Aprendly, me interesa la solución \"{servicio}\" para mi organización. ¿Me pueden dar más información?",
     "items": [
       {
         "title": "Programas corporativos",
@@ -75,8 +77,7 @@
         "tags": [
           "In-company",
           "Online o presencial"
-        ],
-        "featured": true
+        ]
       },
       {
         "title": "Bootcamps",
@@ -85,18 +86,16 @@
         "tags": [
           "Intensivo",
           "Casos reales"
-        ],
-        "featured": false
+        ]
       },
       {
-        "title": "Eventos",
+        "title": "Eventos de inglés inmersivo",
         "text": "Paneles, workshops y conversatorios sobre inglés, empleabilidad y oportunidades globales.",
         "icon": "screen",
         "tags": [
           "Paneles",
           "Workshops"
-        ],
-        "featured": false
+        ]
       },
       {
         "title": "Ideatones",
@@ -105,8 +104,16 @@
         "tags": [
           "Innovación",
           "Trabajo en equipo"
-        ],
-        "featured": false
+        ]
+      },
+      {
+        "title": "Hackatones",
+        "text": "Maratones de programación y tecnología donde los equipos construyen soluciones reales comunicándose en inglés.",
+        "icon": "code",
+        "tags": [
+          "Tecnología",
+          "Competencia"
+        ]
       },
       {
         "title": "Talleres Aprendly",
@@ -115,16 +122,14 @@
         "tags": [
           "Inmersivo",
           "A medida"
-        ],
-        "featured": false
+        ]
       }
     ]
   },
   "events": {
-    "eyebrow": "Eventos y comunidad",
-    "title": "Aprender inglés también es vivirlo.",
-    "text": "Paneles, talleres, clubs y alianzas con universidades donde practicas inglés con otras personas que van por lo mismo.",
-    "upcomingBadge": "Próximo evento · Inscripciones abiertas",
+    "eyebrow": "Casos de éxito",
+    "title": "Resultados reales con empresas e instituciones.",
+    "text": "Programas, bootcamps y experiencias que diseñamos con universidades, empresas e instituciones. Pasa el cursor para ver sus resultados.",
     "pastLimit": 6
   },
   "eventLabels": {

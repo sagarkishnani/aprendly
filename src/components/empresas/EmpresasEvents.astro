@@ -2,9 +2,9 @@
 import EmpresasEventsReact from "./EmpresasEventsReact";
 import type { EventSummary, PageQueryProps } from "../eventos/eventData";
 
-type Props = PageQueryProps & { nextEvent: EventSummary | null; pastEvents: EventSummary[] };
+type Props = PageQueryProps & { pastEvents: EventSummary[] };
 
-const { query, variables, data, nextEvent, pastEvents } = Astro.props as Props;
+const { query, variables, data, pastEvents } = Astro.props as Props;
 ---
 
-<EmpresasEventsReact query={query} variables={variables} data={data} nextEvent={nextEvent} pastEvents={pastEvents} client:visible />
+<EmpresasEventsReact query={query} variables={variables} data={data} pastEvents={pastEvents} client:visible />

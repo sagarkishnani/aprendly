@@ -2,7 +2,9 @@
 import FormatsReact from "./FormatsReact";
 import type { PageQueryProps } from "../eventos/eventData";
 
-const { query, variables, data } = Astro.props as PageQueryProps;
+type Props = PageQueryProps & { whatsappHref: string };
+
+const { query, variables, data, whatsappHref } = Astro.props as Props;
 ---
 
-<FormatsReact query={query} variables={variables} data={data} client:visible />
+<FormatsReact query={query} variables={variables} data={data} whatsappHref={whatsappHref} client:visible />
