@@ -8,10 +8,8 @@ import Stats from "../components/diagnostico/Stats.astro";
 import Testimonials from "../components/diagnostico/Testimonials.astro";
 import Logos from "../components/diagnostico/Logos.astro";
 import FinalCta from "../components/diagnostico/FinalCta.astro";
-import CalEmbed from "../components/diagnostico/CalEmbed.astro";
-import { DEFAULT_CAL_LINK, buildCalTrigger } from "../components/diagnostico/cal";
 import client from "../../tina/__generated__/client";
-import type { DiagnosticoTestimonial } from "../components/diagnostico/types";
+import type { CalTrigger, DiagnosticoTestimonial } from "../components/diagnostico/types";
 
 const page = await client.queries.diagnosticoPage({ relativePath: "index.json" });
 const sectionProps = { query: page.query, variables: page.variables, data: page.data };
@@ -29,7 +27,7 @@ const testimonials: DiagnosticoTestimonial[] = (testimonialResult.data.testimoni
     image: testimonial.image || "",
   }));
 
-const cal = buildCalTrigger(content.calLink || DEFAULT_CAL_LINK);
+const cal: CalTrigger = { href: "/agenda", attributes: {} };
 ---
 
 <BaseLayout
@@ -48,5 +46,4 @@ const cal = buildCalTrigger(content.calLink || DEFAULT_CAL_LINK);
     <Logos {...sectionProps} />
     <FinalCta {...sectionProps} cal={cal} />
   </div>
-  <CalEmbed />
 </BaseLayout>
