@@ -7,7 +7,7 @@ export default function SessionReact(props: DiagnosticoQueryProps) {
   if (!session) return <div hidden />;
 
   return (
-    <section className="pb-16 pt-4 md:pb-20">
+    <section className="pb-16 pt-12 md:pb-20 md:pt-16">
       <div className="container-xl max-w-[1200px]">
         <div className="mb-10 text-center">
           <h2 data-reveal="up" suppressHydrationWarning className="mb-3 text-heading-md [text-wrap:balance]" data-tina-field={tinaField(session, "title")}>

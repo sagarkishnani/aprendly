@@ -116,7 +116,7 @@ function HeroVideoLayout({ hero, cal }: { hero: Hero; cal: CalTrigger }) {
         </div>
       </section>
 
-      <section className="relative pb-8">
+      <section className="relative">
         <div className="absolute inset-x-0 top-0 h-1/2 bg-brand-primary" aria-hidden />
         <div className="container-lg relative flex max-w-[1000px] flex-col items-center gap-7">
           <button
