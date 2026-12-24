@@ -3,13 +3,13 @@
     "logo": "/images/logo.svg",
     "logoAlt": "Aprendly",
     "links": [
-      { "label": "Programas", "url": "/programas" },
       { "label": "Ruta de aprendizaje", "url": "/ruta-de-aprendizaje" },
       { "label": "Para empresas", "url": "/empresas" },
       { "label": "Eventos", "url": "/eventos" },
       { "label": "Nosotros", "url": "/nosotros" }
     ],
-    "cta": { "label": "Diagnóstico gratis", "url": "/diagnostico-gratis" }
+    "cta": { "label": "Diagnóstico gratis", "url": "/diagnostico-gratis" },
+    "showSearch": false
   },
   "footer": {
     "tagline": "Rutas de aprendizaje, clases personalizadas y programas para organizaciones. Aprende inglés con propósito.",

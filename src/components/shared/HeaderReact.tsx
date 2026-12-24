@@ -178,7 +178,7 @@ export default function HeaderReact({ query, variables, data: initialData, local
           </nav>
 
           <div className="ml-auto flex items-center gap-2.5 lg:ml-0">
-            <SearchOverlay locale={locale} />
+            {nav?.showSearch && <SearchOverlay locale={locale} />}
             {shopEnabled && <CartReact />}
             {nav?.cta?.label && (
               <ArrowLink href={localizeHref(nav.cta.url || "/contacto", locale)} className="hidden lg:inline-flex" data-tina-field={tinaField(nav.cta, "label")}>

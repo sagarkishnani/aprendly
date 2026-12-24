@@ -47,6 +47,7 @@ export const globalCollection: Collection = {
             { name: "url", label: "URL", type: "string" },
           ],
         },
+        { name: "showSearch", label: "Mostrar buscador", type: "boolean" },
       ],
     },
     {
