@@ -24,6 +24,17 @@ function StepText({ section }: { section: any }) {
   );
 }
 
+function RadioDot({ selected }: { selected: boolean }) {
+  return (
+    <span
+      className={`flex h-[22px] w-[22px] shrink-0 items-center justify-center rounded-full border-2 bg-surface transition-colors duration-500 ${selected ? "border-accent" : "border-line-strong"}`}
+      aria-hidden
+    >
+      <span className={`h-2.5 w-2.5 rounded-full bg-accent transition-transform duration-500 ease-out-expo ${selected ? "scale-100" : "scale-0"}`} />
+    </span>
+  );
+}
+
 export function GoalStep({ section, selected, onSelect }: { section: any; selected: number | null; onSelect: (index: number) => void }) {
   const options: string[] = (section?.options || []).filter(Boolean);
   return (
@@ -39,10 +50,10 @@ export function GoalStep({ section, selected, onSelect }: { section: any; select
               role="radio"
               aria-checked={isSelected}
               onClick={() => onSelect(index)}
-              className={`${optionBase} ${optionState(isSelected)} flex items-center justify-between gap-3 px-[22px] py-5 text-body-md font-medium text-content`}
+              className={`${optionBase} ${optionState(isSelected)} flex items-center gap-3.5 px-[22px] py-5 text-body-md font-medium text-content`}
             >
+              <RadioDot selected={isSelected} />
               {option}
-              <span className={`h-[22px] w-[22px] shrink-0 rounded-full border-2 transition-all duration-500 ${isSelected ? "border-accent bg-accent" : "border-line-strong bg-surface"}`} aria-hidden />
             </button>
           );
         })}

@@ -3,7 +3,7 @@
     "title": "Agenda tu diagnóstico gratis · Aprendly",
     "description": "Cuéntanos tu meta y tu nivel, y elige el día y la hora de tu videollamada gratuita de 15 minutos."
   },
-  "headerLabel": "Agenda tu cita",
+  "headerLabel": "",
   "stepLabel": "Paso {n} de {total}",
   "footnote": "Cita gratuita de 15 minutos · online",
   "goal": {
