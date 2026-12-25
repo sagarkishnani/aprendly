@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { tinaField } from "tinacms/dist/react";
+import { whatsappWithText } from "../../utils/whatsappText";
 import { ArrowIcon } from "../ui/ArrowLink";
 import Eyebrow from "../ui/Eyebrow";
 import { mediaUrl } from "../../utils/mediaUrl";
@@ -70,7 +71,17 @@ function PriceBlock({ course }: { course: HomeCourse }) {
   );
 }
 
-function CourseCard({ course, index, section }: { course: HomeCourse; index: number; section: any }) {
+function cardLink(course: HomeCourse, section: any, whatsappHref: string) {
+  const template: string = section.whatsappMessage || "";
+  if (!template || !whatsappHref) return { href: course.href };
+  return {
+    href: whatsappWithText(whatsappHref, template.replaceAll("{programa}", course.title)),
+    target: "_blank",
+    rel: "noopener noreferrer",
+  };
+}
+
+function CourseCard({ course, index, section, whatsappHref }: { course: HomeCourse; index: number; section: any; whatsappHref: string }) {
   const onPromotion = course.price !== null && course.originalPrice !== null && course.originalPrice > course.price;
   return (
     <li
@@ -94,7 +105,7 @@ function CourseCard({ course, index, section }: { course: HomeCourse; index: num
       </div>
       <div className="flex flex-1 flex-col gap-3 px-[22px] pb-6 pt-[22px]">
         <h3 className="text-[20px] font-bold leading-[1.2] tracking-[-0.4px]">
-          <a href={course.href} className="after:absolute after:inset-0 after:content-['']">
+          <a {...cardLink(course, section, whatsappHref)} className="after:absolute after:inset-0 after:content-['']">
             {course.title}
           </a>
         </h3>
@@ -131,7 +142,7 @@ function CourseCard({ course, index, section }: { course: HomeCourse; index: num
   );
 }
 
-export default function CoursesReact({ courses, ...props }: HomeQueryProps & { courses: HomeCourse[] }) {
+export default function CoursesReact({ courses, whatsappHref, ...props }: HomeQueryProps & { courses: HomeCourse[]; whatsappHref: string }) {
   const section = useHomeSection(props, "courses");
   const { trackRef, edges, updateEdges, step } = useCarousel();
   if (!section || courses.length === 0) return <div hidden />;
@@ -162,7 +173,7 @@ export default function CoursesReact({ courses, ...props }: HomeQueryProps & { c
           className="-m-4 flex snap-x snap-mandatory scroll-px-4 gap-5 overflow-x-auto scroll-smooth p-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
         >
           {courses.map((course, index) => (
-            <CourseCard key={course.slug} course={course} index={index} section={section} />
+            <CourseCard key={course.slug} course={course} index={index} section={section} whatsappHref={whatsappHref} />
           ))}
         </ul>
       </div>

@@ -265,6 +265,7 @@ const coursesField: TinaField = {
     { name: "durationLabel", label: "Rótulo: duración", type: "string" },
     { name: "scheduleLabel", label: "Frecuencia de clases", type: "string", description: "Se muestra en todas las tarjetas. Si está vacío, se usa el formato de cada programa." },
     { name: "ctaLabel", label: "Texto accesible del botón", type: "string", description: "Ej.: Ver programa" },
+    { name: "whatsappMessage", label: "Mensaje de WhatsApp", type: "string", description: "Si está lleno, las tarjetas abren WhatsApp con este mensaje en vez de la página del programa. {programa} se reemplaza por el nombre." },
     { name: "note", label: "Nota al pie de cada tarjeta", type: "string" },
     { name: "previousLabel", label: "Botón anterior (accesible)", type: "string" },
     { name: "nextLabel", label: "Botón siguiente (accesible)", type: "string" },

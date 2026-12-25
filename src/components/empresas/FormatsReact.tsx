@@ -1,4 +1,5 @@
 import { tinaField } from "tinacms/dist/react";
+import { whatsappWithText } from "../../utils/whatsappText";
 import { ArrowIcon } from "../ui/ArrowLink";
 import { usePageData, type PageQueryProps } from "../eventos/eventData";
 
@@ -25,9 +26,7 @@ const hoverOnly = "[@media(hover:hover)]";
 
 function serviceHref(whatsappHref: string, template: string | null | undefined, service: string) {
   if (!template) return whatsappHref;
-  const url = new URL(whatsappHref);
-  url.searchParams.set("text", template.replaceAll("{servicio}", service));
-  return url.toString();
+  return whatsappWithText(whatsappHref, template.replaceAll("{servicio}", service));
 }
 
 function ServiceCard({ item, href, ctaLabel, delay }: { item: any; href: string; ctaLabel?: string | null; delay: number }) {
