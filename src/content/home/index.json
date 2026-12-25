@@ -33,10 +33,10 @@
         "highlight": true
       }
     ],
-    "image": "/images/clase-online.webp",
-    "imageAlt": "Alumna en una clase online en vivo por Google Meet",
+    "image": "/images/home/hero-clase-en-vivo.webp",
+    "imageAlt": "Alumna en una clase online en vivo con su profesora de Aprendly",
     "screen": {
-      "slide": "/images/home/meet-slide.webp",
+      "slide": "",
       "presenter": "Prof. Valeria está presentando",
       "classLabel": "Business English · B1",
       "participants": [
@@ -278,6 +278,7 @@
     "durationLabel": "Duración:",
     "scheduleLabel": "3 clases por semana · 60 min · Online en vivo",
     "ctaLabel": "Ver programa",
+    "whatsappMessage": "Hola Aprendly, me interesa el programa {programa}. ¿Me pueden dar más información?",
     "note": "Incluye ruta personalizada, examen mensual y reporte de progreso.",
     "previousLabel": "Anterior",
     "nextLabel": "Siguiente"
@@ -308,8 +309,8 @@
         "text": "Ves tu avance por módulo y por habilidad."
       }
     ],
-    "image": "/images/clase-1a1.webp",
-    "imageAlt": "Alumna en una clase 1 a 1 de Aprendly"
+    "image": "/images/home/girl-studying.webp",
+    "imageAlt": "Alumna estudiando inglés con audífonos frente a su laptop"
   },
   "events": {
     "eyebrow": "EVENTOS Y COMUNIDAD",
