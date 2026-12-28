@@ -156,8 +156,8 @@
     "items": [
       "Entiendes inglés, pero te bloqueas cuando tienes que hablar.",
       "Estudiaste años y sientes que no avanzas.",
-      "Necesitas inglés para una entrevista, un ascenso o un viaje.",
-      "Tu horario cambia y no puedes atarte a un curso rígido."
+      "Tienes una meta y el inglés es la llave. Entrevistas, viajes, graduación o un ascenso. Diseñamos tu ruta para que llegues a tiempo.",
+      "Tu horario y tu poca disponibilidad difícilmente se adecuan a los horarios de las academias convencionales."
     ]
   },
   "route": {
@@ -168,7 +168,7 @@
     "steps": [
       {
         "title": "Te evaluamos y conocemos tu meta",
-        "text": "Medimos tu nivel de inglés y conversamos sobre para qué lo necesitas, ya sea trabajo, viajes, estudios o un examen."
+        "text": "Medimos tu nivel de inglés y nos indicas tus necesidades ya sea trabajo, viajes, estudios, un examen o simplemente aprender a tu ritmo desde cero."
       },
       {
         "title": "Diseñamos tu ruta personalizada",
@@ -272,7 +272,7 @@
   "courses": {
     "eyebrow": "PROGRAMAS DE INGLÉS ESPECIALIZADO",
     "title": "Elige un programa según tu meta.",
-    "description": "Clases 1 a 1, online en vivo, 3 veces por semana. Programas de 4 meses con certificado Aprendly. Para negocios, tecnología y viajes necesitas una base de inglés (A2). Para la preparación de exámenes, un nivel B2.",
+    "description": "Clases 1 a 1, online en vivo, 3 veces por semana. Programas de 3 a 5 meses con certificado Aprendly. Para negocios, tecnología y viajes necesitas una base de inglés (A2). Para la preparación de exámenes, un nivel B2.",
     "promoLabel": "PROMOCIÓN",
     "requirementLabel": "Requisito:",
     "durationLabel": "Duración:",
