@@ -3,8 +3,8 @@
   "kicker": "Conversation club",
   "category": "Talleres Aprendly",
   "upcoming": true,
-  "startDate": "2027-01-16T05:00:00.000Z",
-  "dateLabel": "Sábado 16 de enero",
+  "startDate": "2027-01-23T05:00:00.000Z",
+  "dateLabel": "Sábado 23 de enero",
   "mode": "Online en vivo",
   "place": "Zoom",
   "image": "/images/events/movie-night.webp",
@@ -14,7 +14,7 @@
   "featuredNote": "Película de este mes: The Pursuit of Happyness",
   "coverKicker": "Noche de cine en inglés",
   "coverTitle": "Canchita, peli y conversación.",
-  "teaser": "4 sesiones de cine y conversación en inglés. Inicia el 16 de enero.",
+  "teaser": "4 sesiones de cine y conversación en inglés. Inicia el 23 de enero.",
   "introTitle": "¿Qué es el Movie Club?",
   "time": "9:00–10:30 a.m. o 10:30 a.m.–12:00 p.m.",
   "levels": "A2, B1 y B2",
@@ -65,7 +65,7 @@
     "Vocabulario y frases útiles en cada sesión",
     "Preguntas y retos según tu nivel: Starter (A2), Builder (B1) y Challenge (B2)"
   ],
-  "startLabel": "Sábado 16 de enero",
+  "startLabel": "Sábado 23 de enero",
   "formatLabel": "4 sesiones de 90 min",
   "sessionsTitle": "Tu ruta por la película"
 }
