@@ -1,32 +1,32 @@
 {
   "seo": {
     "title": "Nosotros — Aprendly",
-    "description": "Somos una academia de inglés peruana que combina clases en vivo, tecnología e inteligencia artificial para que cada alumno avance con un plan claro."
+    "description": "Somos un hub de aprendizaje de inglés que combina clases en vivo, tecnología e inteligencia artificial para que cada persona avance con un plan claro."
   },
   "hero": {
     "eyebrow": "SOBRE NOSOTROS",
-    "title": "Conectamos a cada estudiante a un mundo de aprendizaje.",
-    "text": "Enseñanza de calidad centrada en tus objetivos: rutas personalizadas, profesores certificados y una comunidad que aprende contigo.",
+    "title": "Inglés real para metas reales.",
+    "text": "Diseñamos soluciones de inglés para profesionales que buscan crecer y para empresas que quieren potenciar el talento de sus equipos, a través de rutas personalizadas, programas a la medida y experiencias inmersivas que generan resultados reales.",
     "image": "/images/nosotros-hero.webp",
     "imageAlt": "Estudiante de Aprendly"
   },
   "about": {
     "eyebrow": "QUIÉNES SOMOS",
-    "title": "Enseñanza de calidad centrada en tus objetivos.",
-    "text": "Somos una academia de inglés peruana que combina clases en vivo, tecnología e inteligencia artificial para que cada alumno avance con un plan claro, ya sea por su cuenta, con su equipo de trabajo o desde su institución.",
+    "title": "Inglés con propósito, resultados con dirección.",
+    "text": "Somos un hub de aprendizaje de inglés que combina clases en vivo, tecnología e inteligencia artificial para que cada persona avance con un plan claro. Acompañamos a profesionales que quieren crecer, a empresas que buscan potenciar a sus equipos y a instituciones que preparan a sus estudiantes para un mundo global.",
     "mission": {
       "title": "Misión",
-      "text": "Que el inglés sea una herramienta para escalar y ampliar tus oportunidades a nivel personal y profesional."
+      "text": "Impulsar el crecimiento de profesionales y empresas a través del inglés, con aprendizaje personalizado, práctica real y experiencias que abren nuevas oportunidades."
     },
     "vision": {
       "title": "Visión",
-      "text": "Convertirnos en una academia de inglés reconocida internacionalmente, que brinde a estudiantes y profesionales la oportunidad de desarrollar competencias globales y acceder a más oportunidades."
+      "text": "Ser el hub de aprendizaje de inglés referente en Latinoamérica, reconocido por formar profesionales y equipos capaces de competir y destacar en un mundo global."
     }
   },
   "recognition": {
     "eyebrow": "RECONOCIMIENTOS",
-    "title": "Ganadores de Startup Perú 2026.",
-    "text": "Fuimos seleccionados por el programa del Ministerio de la Producción que impulsa a los emprendimientos innovadores con mayor potencial del país. Un respaldo que confirma nuestra apuesta por un inglés con propósito.",
+    "title": "Finalistas de StartUp Perú 13G.",
+    "text": "Con el acompañamiento de Hub UDEP, la incubadora de la Universidad de Piura, fuimos seleccionados como finalistas de StartUp Perú 2025, el programa del Ministerio de la Producción que impulsa a los emprendimientos innovadores con mayor potencial del país. Un respaldo que confirma nuestra apuesta por un inglés con propósito.",
     "stats": [
       { "value": "7+", "label": "Aliados institucionales" },
       { "value": "+640", "label": "Participantes en programas y eventos" },
@@ -34,8 +34,8 @@
     ],
     "image": "/images/events/pasaporte-grupo.webp",
     "imageAlt": "Comunidad Aprendly",
-    "badgeTitle": "Startup Perú 2026",
-    "badgeText": "Ganadores · PRODUCE"
+    "badgeTitle": "StartUp Perú 13G",
+    "badgeText": "Finalistas · PRODUCE"
   },
   "partners": {
     "eyebrow": "ALIADOS",
