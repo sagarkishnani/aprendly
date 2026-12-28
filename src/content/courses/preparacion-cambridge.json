@@ -11,7 +11,7 @@
   "price": 620,
   "priceUnit": "/ mes",
   "lessons": "Requisito: B2",
-  "duration": "4 meses",
+  "duration": "3 meses",
   "levelsLabel": "Nivel B2",
   "format": "Programa personalizado · online en vivo",
   "rating": 4.9,
@@ -60,7 +60,7 @@
     "facts": [
       {
         "icon": "modules",
-        "text": "Programa de 4 meses"
+        "text": "Programa de 3 meses"
       },
       {
         "icon": "clock",
@@ -183,7 +183,7 @@
       "level": "C1"
     },
     "purchase": {
-      "heading": "Programa personalizado · 4 meses",
+      "heading": "Programa personalizado · 3 meses",
       "originalPrice": 790,
       "note": "al mes · + asesoría gratuita de 15 min",
       "levels": [
@@ -203,7 +203,7 @@
         "Grabaciones y material descargable",
         "Examen mensual y reporte de progreso por módulo"
       ],
-      "routeLabel": "Programa completo · 4 meses",
+      "routeLabel": "Programa completo · 3 meses",
       "routePrice": 2480
     }
   }

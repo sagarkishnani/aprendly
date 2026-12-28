@@ -11,7 +11,7 @@
   "price": 540,
   "priceUnit": "/ mes",
   "lessons": "Requisito: A2",
-  "duration": "4 meses",
+  "duration": "5 meses",
   "levelsLabel": "Base de inglés (A2)",
   "format": "Programa personalizado · online en vivo",
   "students": 980,
@@ -69,7 +69,7 @@
     "facts": [
       {
         "icon": "modules",
-        "text": "Programa de 4 meses"
+        "text": "Programa de 5 meses"
       },
       {
         "icon": "clock",
@@ -192,7 +192,7 @@
       "level": "B2"
     },
     "purchase": {
-      "heading": "Programa personalizado · 4 meses",
+      "heading": "Programa personalizado · 5 meses",
       "originalPrice": 690,
       "note": "al mes · + asesoría gratuita de 15 min",
       "levels": [
@@ -213,7 +213,7 @@
         "Grabaciones y material descargable",
         "Examen mensual y reporte de progreso por módulo"
       ],
-      "routeLabel": "Programa completo · 4 meses",
+      "routeLabel": "Programa completo · 5 meses",
       "routePrice": 2160,
       "routeSavings": 690
     }
