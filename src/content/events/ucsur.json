@@ -1,27 +1,27 @@
 {
-  "title": "Taller Pitching in English · Universidad Científica del Sur",
+  "title": "Taller de pitch en inglés rumbo al Hult Prize · Universidad Científica del Sur",
   "kicker": "Taller",
   "category": "Talleres Aprendly",
   "upcoming": false,
   "startDate": "2026-03-20T05:00:00.000Z",
   "dateLabel": "Mar 2026",
-  "mode": "Presencial",
+  "mode": "Online",
   "place": "Universidad Científica del Sur",
-  "image": "/images/events/ucsur.webp",
-  "imageAlt": "Taller Pitching in English · Universidad Científica del Sur",
+  "image": "/images/events/pitch-poster.webp",
+  "imageAlt": "Taller de pitch en inglés rumbo al Hult Prize",
   "gallery": [
-    "/images/events/ucsur.webp",
     "/images/events/pitch-poster.webp",
     "/images/events/pitch-teams.webp"
   ],
-  "excerpt": "Estudiantes de la Universidad Científica del Sur aprenden a presentar sus ideas y proyectos en un pitch en inglés.",
+  "excerpt": "Un taller online para que los equipos de la Científica del Sur lleguen al Hult Prize con un pitch claro, seguro y en inglés.",
   "attendees": 60,
   "nps": 80,
-  "about": "Un taller práctico en la Universidad Científica del Sur para aprender a presentar ideas y proyectos en inglés con claridad y seguridad.\n\nLos equipos estructuraron su pitch, practicaron frente al grupo y recibieron feedback de los profesores de Aprendly.",
+  "about": "El Hult Prize es una de las competencias de emprendimiento social universitario más importantes del mundo, y se presenta en inglés.\n\nPara que los estudiantes de la Universidad Científica del Sur llegaran listos, diseñamos un taller práctico online enfocado en lo que más pesa frente al jurado: comunicar una idea con claridad, seguridad y en inglés.\n\nLos equipos estructuraron su pitch, lo presentaron frente al grupo y recibieron feedback en vivo de los profesores de Aprendly para pulir su mensaje antes de la competencia.",
   "highlights": [
-    "Estructura de un pitch efectivo en inglés",
+    "Estructura de un pitch ganador en inglés",
     "Práctica en equipos con feedback en vivo",
-    "Vocabulario clave para presentar proyectos"
+    "Vocabulario clave para presentar proyectos e impacto social",
+    "Técnicas para responder preguntas del jurado con seguridad"
   ],
   "partners": [
     "Universidad Científica del Sur"
