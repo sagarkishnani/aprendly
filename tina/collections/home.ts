@@ -247,6 +247,7 @@ const formatsField: TinaField = {
         { name: "kicker", label: "Etiqueta", type: "string" },
         { name: "title", label: "Título", type: "string" },
         { name: "description", label: "Descripción", type: "string", ui: textarea },
+        { name: "idealFor", label: "Ideal si…", type: "string", ui: textarea, description: "Opcional. Se muestra en cursiva al final de la tarjeta." },
         linkField("cta", "Enlace"),
       ],
     },

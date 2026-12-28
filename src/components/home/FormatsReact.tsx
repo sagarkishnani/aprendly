@@ -23,7 +23,13 @@ export default function FormatsReact(props: HomeQueryProps) {
         </div>
         <div className="grid gap-5 md:grid-cols-3">
           {items.map((item: any, index: number) => (
-            <FeatureCard key={index} item={item} index={index} className="md:min-h-[340px]" />
+            <FeatureCard key={index} item={item} index={index} className="md:min-h-[340px]">
+              {item.idealFor && (
+                <span className="text-[15px] italic leading-[1.6] text-content-muted transition-colors duration-700 group-hover:text-white group-focus-visible:text-white" data-tina-field={tinaField(item, "idealFor")}>
+                  {item.idealFor}
+                </span>
+              )}
+            </FeatureCard>
           ))}
         </div>
       </div>

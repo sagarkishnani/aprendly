@@ -240,8 +240,9 @@
       {
         "icon": "teacher",
         "kicker": "CLASES 1 A 1",
-        "title": "Tu profesor, solo para ti",
-        "description": "Clases online en vivo que se adaptan a tu día a día. Paquetes de 8, 12, 16 o 20 horas al mes, desde S/ 312.",
+        "title": "Avanza a tu ritmo",
+        "description": "Mejora tu inglés nivel por nivel con una ruta hecha para ti y horarios que se adaptan a tu semana. Paquetes de 8, 12, 16 o 20 horas al mes, desde S/ 312.",
+        "idealFor": "Ideal si quieres subir de nivel a tu ritmo, según tu nivel y tu meta específica.",
         "cta": {
           "label": "Ver paquetes",
           "url": "#equipo"
@@ -249,9 +250,10 @@
       },
       {
         "icon": "badge",
-        "kicker": "PROGRAMAS DE INGLÉS ESPECIALIZADO",
-        "title": "Inglés para tu meta",
-        "description": "Negocios, tecnología, viajes, IELTS o Cambridge. Programas personalizados de 4 meses en vivo con certificado Aprendly.",
+        "kicker": "PROGRAMAS ESPECIALIZADOS",
+        "title": "Un objetivo, de 3 a 5 meses",
+        "description": "Negocios, tecnología, viajes, IELTS o Cambridge. Un programa intensivo con temario enfocado, 3 clases por semana y certificado.",
+        "idealFor": "Ideal si tienes una meta concreta y una fecha en mente.",
         "cta": {
           "label": "Ver programas",
           "url": "#cursos"
