@@ -77,7 +77,7 @@ export default function FooterReact({ query, variables, data: initialData, local
       <div className="container-xl">
         <div className="grid gap-12 border-b border-white/10 pb-14 sm:grid-cols-2 lg:grid-cols-[minmax(0,1.5fr)_repeat(3,minmax(0,1fr))]">
           <div className="flex flex-col items-start gap-5 sm:col-span-2 lg:col-span-1">
-            <img src="/images/logo-white.svg" alt="Aprendly" className="h-[38px] w-auto" width={156} height={38} loading="lazy" />
+            <img src="/images/logo-all-white.svg" alt="Aprendly" className="h-[38px] w-auto" width={156} height={38} loading="lazy" />
             {footer?.tagline && (
               <p className="max-w-[340px] text-body-sm leading-[1.7] text-brand-lilac" data-tina-field={tinaField(footer, "tagline")}>
                 {tField(footer, "tagline", locale)}
