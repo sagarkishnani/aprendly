@@ -1,7 +1,7 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import AgendaHeader from "../components/agenda/AgendaHeader.astro";
-import AgendaWizard from "../components/agenda/AgendaWizard.astro";
+import AgendaBooking from "../components/agenda/AgendaBooking.astro";
 import CalEmbed from "../components/diagnostico/CalEmbed.astro";
 import { DEFAULT_CAL_LINK } from "../components/diagnostico/cal";
 import client from "../../tina/__generated__/client";
@@ -22,7 +22,7 @@ const calLink = diagnostico.data.diagnosticoPage.calLink || DEFAULT_CAL_LINK;
 >
   <AgendaHeader slot="header" label={content.headerLabel ?? ""} />
   <div class="flex min-h-[calc(100vh-76px)] flex-col bg-brand-primary-lightest text-content">
-    <AgendaWizard query={page.query} variables={page.variables} data={page.data} calLink={calLink} />
+    <AgendaBooking query={page.query} variables={page.variables} data={page.data} calLink={calLink} />
   </div>
   <CalEmbed />
 </BaseLayout>

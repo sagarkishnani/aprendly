@@ -106,10 +106,6 @@ export default {
           '0%':   { opacity: '0', transform: 'translateX(32px)' },
           '100%': { opacity: '1', transform: 'none' },
         },
-        'step-back': {
-          '0%':   { opacity: '0', transform: 'translateX(-32px)' },
-          '100%': { opacity: '1', transform: 'none' },
-        },
         pop: {
           '0%':   { opacity: '0', transform: 'scale(.6)' },
           '60%':  { transform: 'scale(1.08)' },
@@ -127,7 +123,6 @@ export default {
         'zoom-in': 'zoom-in 700ms cubic-bezier(0.22, 1, 0.36, 1) both',
         'fade-in': 'fade-in 500ms ease both',
         'step-in': 'step-in 700ms cubic-bezier(0.22, 1, 0.36, 1) both',
-        'step-back': 'step-back 700ms cubic-bezier(0.22, 1, 0.36, 1) both',
         pop: 'pop 800ms cubic-bezier(0.22, 1, 0.36, 1) both',
       },
     },

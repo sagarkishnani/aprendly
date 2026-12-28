@@ -1,5 +1,5 @@
 ---
-import AgendaWizardReact from "./AgendaWizardReact";
+import AgendaBookingReact from "./AgendaBookingReact";
 
 interface Props {
   query: string;
@@ -11,4 +11,4 @@ interface Props {
 const { query, variables, data, calLink } = Astro.props;
 ---
 
-<AgendaWizardReact query={query} variables={variables} data={data} calLink={calLink} client:load />
+<AgendaBookingReact query={query} variables={variables} data={data} calLink={calLink} client:load />
