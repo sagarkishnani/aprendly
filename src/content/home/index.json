@@ -327,6 +327,13 @@
     "pastTitle": "Conoce algunos de nuestros casos de éxito",
     "featured": [
       {
+        "event": "src/content/events/ideathon-ucsur.json",
+        "tag": "Ideathon",
+        "title": "Ideathon en inglés · UCSUR",
+        "text": "5 horas, 3 retos reales y cero español: equipos de la Científica del Sur resolvieron desafíos de una startup, el sector público y una gran empresa.",
+        "stats": []
+      },
+      {
         "event": "src/content/events/go-global.json",
         "tag": "Taller inmersivo",
         "title": "Go Global · Innova ULima",

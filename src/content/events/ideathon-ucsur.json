@@ -1,0 +1,26 @@
+{
+  "title": "Ideathon en inglés · Universidad Científica del Sur",
+  "kicker": "Ideathon",
+  "category": "Talleres Aprendly",
+  "upcoming": false,
+  "startDate": "2026-03-25T05:00:00.000Z",
+  "dateLabel": "",
+  "mode": "Presencial",
+  "place": "Universidad Científica del Sur",
+  "image": "/images/events/ucsur.webp",
+  "imageAlt": "Ideathon en inglés · Universidad Científica del Sur",
+  "gallery": [
+    "/images/events/ucsur.webp"
+  ],
+  "excerpt": "5 horas. 3 retos reales. Cero español.",
+  "about": "¿Qué pasa cuando tus alumnos tienen que resolver problemas reales frente a una startup estadounidense, el Ministerio de Educación y una gran empresa, todo en inglés? Pasa esto.\n\nCon el Club de Tecnología de la Universidad Científica del Sur convertimos un aula en un laboratorio de innovación. Cada invitado presentó en inglés un desafío real de su organización. Los equipos tuvieron que entenderlo, idear una solución tecnológica y defenderla ante un jurado, sumando puntos en cada reto.\n\nEl resultado fue una jornada intensa donde los alumnos usaron el inglés para pensar, crear y convencer, como lo harán en su vida profesional. El equipo ganador fue premiado y destacado en las redes oficiales de la universidad.",
+  "highlights": [
+    "Inglés real bajo presión, no de libro",
+    "Experiencia resolviendo problemas de verdad",
+    "Contacto directo con una startup, el sector público y el mundo corporativo",
+    "Práctica para presentar y defender ideas ante un jurado"
+  ],
+  "partners": [
+    "Universidad Científica del Sur"
+  ]
+}
