@@ -111,6 +111,20 @@ Para cambiar el video preliminar, sube el nuevo `.mp4` a `public/videos/` y
 actualiza la ruta desde el panel; luego repite los pasos 1 y 2 (basta con
 `diagnostico-gratis/` y `videos/`).
 
+## Preguntas del formulario de reserva en Cal.com
+
+`/agenda` muestra directamente el calendario de Cal (`miura-aprendly-5mr7wg/15min`).
+Los datos de la persona se piden en el formulario de reserva de Cal, no en el sitio.
+Cal ya pide nombre y correo. Estas preguntas se crean a mano en el panel de Cal.com, en el evento de 15 minutos, dentro de **Avanzado → Preguntas de reserva**:
+
+| Pregunta | Tipo | Obligatoria | Opciones |
+| --- | --- | --- | --- |
+| Celular / WhatsApp | Teléfono | Sí | — |
+| ¿Para qué necesitas el inglés? | Selección única | Sí | Para mi trabajo · Para viajar · Para un examen (IELTS o Cambridge) · Para conversar con confianza |
+| ¿Cómo describirías tu inglés hoy? | Selección única | Sí | A1 (Empiezo desde cero) · A2 (Básico) · B1 (Intermedio) · B2+ (Avanzado) |
+
+Si estas preguntas no existen, la reserva funciona igual, pero sin celular, meta ni nivel.
+
 ## Flujo de trabajo
 
 Ramas desde `staging`: `feat/`, `fix/`, `chore/` + descripción corta en
