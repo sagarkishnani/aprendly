@@ -228,7 +228,7 @@
     "badgeUnit": "minutos",
     "cta": {
       "label": "Agenda tu asesoría",
-      "url": "/diagnostico-gratis"
+      "url": "/agenda"
     },
     "mascot": "/images/astry-mascot.svg",
     "mascotAlt": "Astry, la mascota de Aprendly"
@@ -507,7 +507,7 @@
     "text": "En 15 minutos te contamos cómo funciona tu ruta, eliges tu horario y empiezas tus clases en menos de una semana.",
     "primary": {
       "label": "Agenda tu asesoría gratis",
-      "url": "/diagnostico-gratis"
+      "url": "/agenda"
     },
     "highlights": [
       "100% online",

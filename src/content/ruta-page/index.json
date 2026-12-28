@@ -69,7 +69,7 @@
     "title": "Habla inglés con seguridad en tu siguiente",
     "rotatingWords": ["reunión", "entrevista", "viaje", "examen"],
     "text": "En 15 minutos te contamos cómo funciona tu ruta, eliges tu horario y empiezas tus clases en menos de una semana.",
-    "primary": { "label": "Agenda tu asesoría gratis", "url": "/diagnostico-gratis" },
+    "primary": { "label": "Agenda tu asesoría gratis", "url": "/agenda" },
     "highlights": ["100% online", "Agendarlo toma menos de 1 minuto"],
     "image": "/images/rocket-3d.webp",
     "imageAlt": ""
