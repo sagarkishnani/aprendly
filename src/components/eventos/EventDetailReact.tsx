@@ -342,7 +342,7 @@ export default function EventDetailReact({ eventQuery, pageQuery, nextEvent, wha
       {event.image && (
         <div className="mx-auto max-w-[1408px] px-4 sm:px-6 lg:px-8">
           <div suppressHydrationWarning data-grow="" className="h-[280px] origin-top overflow-hidden rounded-[28px] bg-brand-night sm:h-[420px] md:rounded-4xl lg:h-[560px]">
-            <img src={mediaUrl(event.image)} alt={event.imageAlt || event.title} className="block h-full w-full object-cover" data-tina-field={tinaField(event, "image")} />
+            <img src={mediaUrl(event.image)} alt={event.imageAlt || event.title} className="block h-full w-full object-cover object-[center_30%]" data-tina-field={tinaField(event, "image")} />
           </div>
         </div>
       )}

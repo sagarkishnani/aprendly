@@ -35,9 +35,9 @@ Al compararlos con el sitio aparecieron tres problemas:
 **Fuera de alcance:**
 
 - Fotos nuevas. Solo se usan las que ya están en `public/images/events/`. La foto de la chica con el banner de Don Guto no está en el repo y se agrega desde el panel si llega.
-- Borrar los archivos de imagen que quedan sin uso (`masterclass.webp`, `td-2.webp`, `efe-3.webp`, `coffee-1.webp`).
+- Borrar los archivos de imagen que quedan sin uso (`masterclass.webp`, `td-2.webp`, `ucsur.webp`, `coffee-1.webp`).
 - Los eventos que el cliente no mencionó: `oportunidades`, `tech` y `movie-club`.
-- Cambios en el schema de `event` o en los componentes: solo cambia el contenido.
+- Cambios en el schema de `event` o en los componentes, salvo el encuadre de la foto principal del detalle (ver Decisiones).
 - El merge a `main` y el despliegue.
 
 ## Modelo de datos
@@ -104,8 +104,8 @@ Los campos que no se mencionan quedan igual.
 - `category`: "Bootcamps"
 - `place`: "Universidad Científica del Sur · Facultad de Ingeniería"
 - `dateLabel`: "Mar 2026" (`startDate` no cambia)
-- `image`: `/images/events/ucsur.webp`
-- `gallery`: `ucsur`, `efe-4`, `efe-1`, `efe-5`, `efe-2` (se omite `efe-3`, que repite `ucsur`)
+- `image`: `/images/events/efe-3.webp`
+- `gallery`: `efe-3`, `efe-4`, `efe-1`, `efe-5`, `efe-2` (`efe-3` es la misma foto que `ucsur.webp`, a 1600 px en lugar de 626 px)
 - `excerpt`: "Estudiantes de ingeniería resuelven en inglés retos reales de innovación tecnológica planteados por el sector público, una startup y el mundo corporativo."
 - `about` (3 párrafos):
   1. "Junto con la Universidad Científica del Sur, en Aprendly desarrollamos un bootcamp presencial para estudiantes de ingeniería. Durante la jornada resolvieron retos reales de innovación tecnológica usando el inglés como herramienta principal."
@@ -212,6 +212,7 @@ Rama: `feat/casos-de-exito-cliente`, desde `staging` actualizado.
 | `attendees` 150 en la PUCP | Mantener 146 | El cliente dice "más de 150". |
 | Reordenar las galerías solo con las fotos del repo | Esperar los originales | Ya están casi todas; la que falta se agrega desde el panel. |
 | Mantener "English for Engineers" y "Coffee Talks" en `empresas-page` | Renombrarlos como los eventos nuevos | En Empresas son nombres de formatos que se ofrecen, no de eventos realizados. |
+| La foto principal del detalle de evento se recorta desde el 30% superior (`object-[center_30%]` en `EventDetailReact.tsx`) | Recorte centrado o un campo de punto focal por evento | La franja es de unos 2,4:1 y con el recorte centrado se cortaban las cabezas en las fotos casi cuadradas. Un punto focal por evento cambia el schema y queda para otro spec. |
 | No borrar las imágenes que quedan sin uso | Borrarlas en este spec | No afectan el build y pueden servir más adelante. |
 | Definición rápida | Revisar las secciones una por una | A pedido del usuario, las secciones posteriores al encabezado se escribieron sin revisión intermedia. Se revisan sobre este borrador. |
 
