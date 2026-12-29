@@ -328,10 +328,13 @@
     "featured": [
       {
         "event": "src/content/events/ideathon-ucsur.json",
-        "tag": "Ideathon",
-        "title": "Ideathon en inglés · UCSUR",
-        "text": "5 horas, 3 retos reales y cero español: equipos de la Científica del Sur resolvieron desafíos de una startup, el sector público y una gran empresa.",
-        "stats": []
+        "tag": "Bootcamp",
+        "title": "Tech Solutions in English · UCSUR",
+        "text": "Estudiantes de ingeniería resolvieron en inglés retos reales del Minedu, Valere y una startup, y los presentaron ante un jurado.",
+        "stats": [
+          "35 participantes",
+          "+83 NPS"
+        ]
       },
       {
         "event": "src/content/events/go-global.json",
@@ -379,15 +382,6 @@
         "text": "Una tarde de café y conversación 100% en inglés con alumnos de todos los niveles.",
         "stats": [
           "32 participantes"
-        ]
-      },
-      {
-        "event": "src/content/events/engineers.json",
-        "tag": "Bootcamp",
-        "title": "English for Engineers · UCSUR",
-        "text": "Estudiantes y profesionales de ingeniería con nivel A2 mínimo resuelven casos reales de ingeniería mientras practican inglés.",
-        "stats": [
-          "35 participantes"
         ]
       }
     ],

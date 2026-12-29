@@ -1,26 +1,32 @@
 {
-  "title": "Ideathon en inglés · Universidad Científica del Sur",
-  "kicker": "Ideathon",
-  "category": "Talleres Aprendly",
+  "title": "Bootcamp Tech Solutions in English · Universidad Científica del Sur",
+  "kicker": "Bootcamp",
+  "category": "Bootcamps",
   "upcoming": false,
   "startDate": "2026-03-25T05:00:00.000Z",
-  "dateLabel": "",
+  "dateLabel": "Mar 2026",
   "mode": "Presencial",
-  "place": "Universidad Científica del Sur",
+  "place": "Universidad Científica del Sur · Facultad de Ingeniería",
   "image": "/images/events/ucsur.webp",
-  "imageAlt": "Ideathon en inglés · Universidad Científica del Sur",
+  "imageAlt": "Bootcamp Tech Solutions in English · Universidad Científica del Sur",
   "gallery": [
-    "/images/events/ucsur.webp"
+    "/images/events/ucsur.webp",
+    "/images/events/efe-4.webp",
+    "/images/events/efe-1.webp",
+    "/images/events/efe-5.webp",
+    "/images/events/efe-2.webp"
   ],
-  "excerpt": "5 horas. 3 retos reales. Cero español.",
-  "about": "¿Qué pasa cuando tus alumnos tienen que resolver problemas reales frente a una startup estadounidense, el Ministerio de Educación y una gran empresa, todo en inglés? Pasa esto.\n\nCon el Club de Tecnología de la Universidad Científica del Sur convertimos un aula en un laboratorio de innovación. Cada invitado presentó en inglés un desafío real de su organización. Los equipos tuvieron que entenderlo, idear una solución tecnológica y defenderla ante un jurado, sumando puntos en cada reto.\n\nEl resultado fue una jornada intensa donde los alumnos usaron el inglés para pensar, crear y convencer, como lo harán en su vida profesional. El equipo ganador fue premiado y destacado en las redes oficiales de la universidad.",
+  "excerpt": "Estudiantes de ingeniería resuelven en inglés retos reales de innovación tecnológica planteados por el sector público, una startup y el mundo corporativo.",
+  "about": "Junto con la Universidad Científica del Sur, en Aprendly desarrollamos un bootcamp presencial para estudiantes de ingeniería. Durante la jornada resolvieron retos reales de innovación tecnológica usando el inglés como herramienta principal.\n\nRepresentantes del sector público, de una startup y del mundo corporativo, entre ellos César Valencia del Minedu y Luis Vera de Valere, plantearon problemáticas reales de sus organizaciones. A partir de ellas, los estudiantes trabajaron en equipo, diseñaron soluciones tecnológicas y las presentaron en inglés ante un jurado experto. Al cierre de la jornada se premió a los equipos con las propuestas más creativas y la mejor comunicación de sus ideas en inglés.\n\nDiseñamos experiencias que fortalecen el trabajo en equipo, la resolución de problemas, la innovación y el uso del inglés en contextos reales, tal como lo exige el mundo profesional.",
   "highlights": [
-    "Inglés real bajo presión, no de libro",
-    "Experiencia resolviendo problemas de verdad",
-    "Contacto directo con una startup, el sector público y el mundo corporativo",
-    "Práctica para presentar y defender ideas ante un jurado"
+    "Retos reales del Minedu, Valere y una startup",
+    "Soluciones tecnológicas diseñadas en equipo",
+    "Presentación en inglés ante un jurado experto",
+    "Premio a las propuestas más creativas y mejor comunicadas"
   ],
   "partners": [
     "Universidad Científica del Sur"
-  ]
+  ],
+  "attendees": 35,
+  "nps": 83
 }
