@@ -192,7 +192,7 @@ Rama: `feat/casos-de-exito-cliente`, desde `staging` actualizado.
 
 - [ ] `src/content/events/engineers.json` no existe y `npm run build:local` termina sin errores.
 - [ ] `/eventos/engineers` no se genera en `dist/`.
-- [ ] `grep -rn "Don Gutto\|Coffee Talk\|English for Engineers\|Emprende Ninja\|Equipu\|events/engineers" src/` no devuelve resultados.
+- [ ] `grep -rn "Don Gutto\|Coffee Talk\|English for Engineers\|Emprende Ninja\|Equipu\|events/engineers" src/ --exclude-dir=empresas-page` no devuelve resultados.
 - [ ] `grep -rn "masterclass.webp" src/content/events/talento.json` no devuelve resultados.
 - [ ] Los siete eventos tienen `about` con el texto del cliente y el número de párrafos indicado en el Modelo de datos.
 - [ ] La portada y la primera foto de la galería de cada evento coinciden con las del Modelo de datos.
@@ -211,6 +211,7 @@ Rama: `feat/casos-de-exito-cliente`, desde `staging` actualizado.
 | Reescribir `excerpt` y `highlights` a partir del texto nuevo | Dejarlos como están | Los actuales contradicen el texto nuevo (por ejemplo, "Más de 100 participantes de todo el Perú" en Talento). |
 | `attendees` 150 en la PUCP | Mantener 146 | El cliente dice "más de 150". |
 | Reordenar las galerías solo con las fotos del repo | Esperar los originales | Ya están casi todas; la que falta se agrega desde el panel. |
+| Mantener "English for Engineers" y "Coffee Talks" en `empresas-page` | Renombrarlos como los eventos nuevos | En Empresas son nombres de formatos que se ofrecen, no de eventos realizados. |
 | No borrar las imágenes que quedan sin uso | Borrarlas en este spec | No afectan el build y pueden servir más adelante. |
 | Definición rápida | Revisar las secciones una por una | A pedido del usuario, las secciones posteriores al encabezado se escribieron sin revisión intermedia. Se revisan sobre este borrador. |
 
