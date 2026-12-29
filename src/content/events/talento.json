@@ -5,24 +5,24 @@
   "startDate": "2026-01-15T05:00:00.000Z",
   "dateLabel": "Ene 2026",
   "mode": "Online",
-  "place": "AFP Integra · Zoom",
-  "image": "/images/events/talento.webp",
+  "place": "Universidad Privada de Tacna · Zoom",
+  "image": "/images/events/ti-1.webp",
   "gallery": [
-    "/images/events/talento.webp",
-    "/images/events/masterclass.webp",
     "/images/events/ti-1.webp",
-    "/images/events/ti-2.webp"
+    "/images/events/ti-2.webp",
+    "/images/events/talento.webp"
   ],
-  "excerpt": "Estudiantes y profesionales que quieren postular no solo a empleos nacionales, sino también globales, y volver sus perfiles más internacionales.",
+  "excerpt": "Siete sesiones con estudiantes de últimos ciclos de la Universidad Privada de Tacna para construir un perfil global y competir a nivel internacional.",
   "attendees": 30,
   "nps": 84,
-  "about": "Dentro del programa Talento Imparable de AFP Integra, Aprendly dictó la sesión de Empleabilidad Global.\n\nEstudiantes y profesionales aprendieron a postular no solo a empleos nacionales sino también globales, y a volver sus perfiles más internacionales con el inglés como herramienta clave.",
+  "about": "Junto con AFP Integra, como parte de su Programa Talento Imparable, en Aprendly desarrollamos un taller para preparar a universitarios de últimos ciclos a identificar y aprovechar oportunidades profesionales en el Perú y en otros mercados.\n\nDurante siete sesiones con estudiantes de la Universidad Privada de Tacna, los ayudamos a construir un perfil global que les permita competir a nivel internacional. Trabajamos cómo encontrar oportunidades en el extranjero, cómo armar un CV y un perfil de LinkedIn profesional en inglés y español, y cómo enfrentar entrevistas en ambos idiomas, con un simulacro guiado por un reclutador senior. También tuvimos una sesión de finanzas personales para manejar bien los primeros ingresos.\n\nMás que enseñar herramientas, buscamos que los jóvenes descubran todas las posibilidades que tienen y la confianza para ir por ellas.",
   "imageAlt": "Programa Talento Imparable: Empleabilidad Global · AFP Integra",
   "category": "Programas corporativos",
   "highlights": [
-    "Cómo postular a empleos globales",
-    "Perfil profesional internacional y CV en inglés",
-    "Más de 100 participantes de todo el Perú"
+    "7 sesiones 100% prácticas dirigidas por expertos",
+    "CV y perfil de LinkedIn en inglés y español",
+    "Simulacro de entrevista guiado por un reclutador senior",
+    "Sesión de finanzas personales para los primeros ingresos"
   ],
   "partners": [
     "AFP Integra"

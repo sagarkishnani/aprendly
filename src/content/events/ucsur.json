@@ -1,27 +1,26 @@
 {
-  "title": "Taller de pitch en inglés rumbo al Hult Prize · Universidad Científica del Sur",
+  "title": "From Idea to Investment: Pitching in English · Hult Prize Científica del Sur",
   "kicker": "Taller",
   "category": "Talleres Aprendly",
   "upcoming": false,
-  "startDate": "2026-03-20T05:00:00.000Z",
-  "dateLabel": "Mar 2026",
+  "startDate": "2026-02-13T05:00:00.000Z",
+  "dateLabel": "Feb 2026",
   "mode": "Online",
   "place": "Universidad Científica del Sur",
   "image": "/images/events/pitch-poster.webp",
-  "imageAlt": "Taller de pitch en inglés rumbo al Hult Prize",
+  "imageAlt": "From Idea to Investment: Pitching in English · Hult Prize Científica del Sur",
   "gallery": [
     "/images/events/pitch-poster.webp",
     "/images/events/pitch-teams.webp"
   ],
-  "excerpt": "Un taller online para que los equipos de la Científica del Sur lleguen al Hult Prize con un pitch claro, seguro y en inglés.",
+  "excerpt": "Un taller para que los equipos emprendedores aprendan a estructurar un pitch en inglés que conecte con inversores.",
   "attendees": 60,
   "nps": 80,
-  "about": "El Hult Prize es una de las competencias de emprendimiento social universitario más importantes del mundo, y se presenta en inglés.\n\nPara que los estudiantes de la Universidad Científica del Sur llegaran listos, diseñamos un taller práctico online enfocado en lo que más pesa frente al jurado: comunicar una idea con claridad, seguridad y en inglés.\n\nLos equipos estructuraron su pitch, lo presentaron frente al grupo y recibieron feedback en vivo de los profesores de Aprendly para pulir su mensaje antes de la competencia.",
+  "about": "Brindamos un taller para que los equipos emprendedores aprendieran a estructurar un pitch en inglés que conecte con inversores. Compartimos tips clave, los errores más comunes y estrategias concretas para presentar una idea con claridad y seguridad frente a un jurado internacional.\n\nCreemos que el idioma no debe ser una barrera para llevar una gran idea al siguiente nivel. Por eso nos enorgullece acompañar a emprendedores y estudiantes a alcanzar sus objetivos con el inglés.",
   "highlights": [
-    "Estructura de un pitch ganador en inglés",
-    "Práctica en equipos con feedback en vivo",
-    "Vocabulario clave para presentar proyectos e impacto social",
-    "Técnicas para responder preguntas del jurado con seguridad"
+    "Cómo estructurar un pitch en inglés que conecte con inversores",
+    "Tips clave y los errores más comunes",
+    "Estrategias para presentar con claridad ante un jurado internacional"
   ],
   "partners": [
     "Universidad Científica del Sur"

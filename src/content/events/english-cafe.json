@@ -1,30 +1,29 @@
 {
-  "title": "Coffee Talk",
-  "kicker": "Coffee talk",
+  "title": "English Networking Night · Don Guto Coffee",
+  "kicker": "Networking",
   "upcoming": false,
   "startDate": "2026-04-15T05:00:00.000Z",
   "dateLabel": "Abr 2026",
   "mode": "Presencial",
-  "place": "Don Gutto · Work Café, Lima",
+  "place": "Don Guto Coffee, Lima",
   "image": "/images/events/english-cafe.webp",
   "gallery": [
     "/images/events/english-cafe.webp",
-    "/images/events/coffee-1.webp",
     "/images/events/coffee-2.webp",
     "/images/events/coffee-3.webp"
   ],
-  "excerpt": "Una tarde de café y conversación 100% en inglés con alumnos de todos los niveles.",
+  "excerpt": "Una noche para conectar y practicar inglés sin presión, cada quien desde su nivel, con un panel sobre oportunidades internacionales.",
   "attendees": 32,
   "nps": 91,
-  "about": "Aprendly Coffee Talk junto a Don Gutto: una tarde de café y conversación 100% en inglés para practicar en un ambiente relajado.\n\nAlumnos de distintos niveles se conocieron, conversaron sobre temas cotidianos y perdieron el miedo a hablar.",
-  "imageAlt": "Coffee Talk",
+  "about": "En el English Networking Night reunimos en Don Guto Coffee a personas con ganas de conectar y practicar inglés en un ambiente relajado, sin presión y sin buscar la perfección. Fue una noche de conversaciones sinceras, networking y aprendizaje real, con cada persona hablando inglés desde su nivel.\n\nLa noche incluyó un panel sobre oportunidades internacionales a cargo de Genesis Hernandez, que dejó a todos inspirados.\n\nEn Aprendly creemos que la innovación también está en las experiencias que diseñamos. Por eso creamos espacios donde las personas practican, se equivocan, lo vuelven a intentar y crecen sin miedo.",
+  "imageAlt": "English Networking Night · Don Guto Coffee",
   "category": "Eventos de inglés inmersivo",
   "highlights": [
-    "Conversación guiada por profesores de Aprendly",
-    "Dinámicas para todos los niveles",
-    "Café y networking en un ambiente relajado"
+    "Conversación en inglés sin presión, desde tu nivel",
+    "Panel sobre oportunidades internacionales con Genesis Hernandez",
+    "Networking en un ambiente relajado"
   ],
   "partners": [
-    "Don Gutto"
+    "Don Guto Coffee"
   ]
 }

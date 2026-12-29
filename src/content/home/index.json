@@ -347,9 +347,9 @@
       },
       {
         "event": "src/content/events/talento.json",
-        "tag": "Bootcamp",
+        "tag": "Programa",
         "title": "Talento Imparable · AFP Integra x UPT",
-        "text": "Bootcamp de empleabilidad global con AFP Integra para estudiantes y profesionales de la UPT que quieren postular a empleos nacionales y globales.",
+        "text": "Siete sesiones con AFP Integra para que estudiantes de la UPT construyan un perfil global: CV, LinkedIn y entrevistas en inglés y español.",
         "stats": [
           "30 participantes",
           "28 certificados"
@@ -377,9 +377,9 @@
       },
       {
         "event": "src/content/events/english-cafe.json",
-        "tag": "Coffee talk",
-        "title": "Coffee Talk · Don Gutto",
-        "text": "Una tarde de café y conversación 100% en inglés con alumnos de todos los niveles.",
+        "tag": "Networking",
+        "title": "English Networking Night · Don Guto",
+        "text": "Una noche para conectar y practicar inglés sin presión, con un panel sobre oportunidades internacionales.",
         "stats": [
           "32 participantes"
         ]
