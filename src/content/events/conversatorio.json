@@ -1,33 +1,37 @@
 {
-  "title": "Talento Digital and Tech · Universidad Católica y Equipu",
+  "title": "Talento Digital & Tech Sin Fronteras · PUCP",
   "kicker": "Conversatorio",
   "upcoming": false,
   "startDate": "2026-02-15T05:00:00.000Z",
   "dateLabel": "Feb 2026",
   "mode": "Presencial",
-  "place": "Universidad Católica",
-  "image": "/images/events/talento-digital.webp",
+  "place": "Pontificia Universidad Católica del Perú",
+  "image": "/images/events/td-3.webp",
   "gallery": [
-    "/images/events/talento-digital.webp",
-    "/images/events/conversatorio.webp",
-    "/images/events/td-1.webp",
-    "/images/events/td-2.webp",
     "/images/events/td-3.webp",
-    "/images/events/td-4.webp"
+    "/images/events/td-4.webp",
+    "/images/events/conversatorio.webp",
+    "/images/events/talento-digital.webp",
+    "/images/events/td-1.webp"
   ],
-  "excerpt": "Estudiantes de tecnología conversan con profesionales del sector sobre cómo el inglés impulsa su perfil profesional.",
-  "attendees": 146,
+  "excerpt": "Más de 150 personas en la PUCP aprenden a llevar su perfil de LinkedIn, sus entrevistas técnicas y sus postulaciones a becas a un nivel global.",
+  "attendees": 150,
   "nps": 72,
-  "about": "Un conversatorio junto a la Universidad Católica y Equipu donde estudiantes de tecnología conversaron con profesionales del sector.\n\nSe compartieron experiencias reales sobre cómo el inglés impulsa la carrera en el mundo digital y tech, desde las primeras prácticas hasta trabajar con equipos internacionales.",
-  "imageAlt": "Talento Digital and Tech · Universidad Católica y Equipu",
+  "about": "Talento Digital & Tech Sin Fronteras reunió en la PUCP a más de 150 personas interesadas en oportunidades laborales y educativas globales. A lo largo de la jornada, especialistas en tecnología, reclutamiento, becas y emprendimiento compartieron claves para tener un perfil de LinkedIn con alcance global, preparar entrevistas técnicas y postular a becas internacionales.\n\nEl evento contó con panelistas y talleristas de Pronabec, Webflow, Warmi Ventures, Laboral.AI, GiraLab y Lead UPN, además de especialistas con experiencia internacional en desarrollo y reclutamiento bilingüe.",
+  "imageAlt": "Talento Digital & Tech Sin Fronteras · PUCP",
   "category": "Eventos de inglés inmersivo",
   "highlights": [
-    "Panel con profesionales del sector tecnológico",
-    "Experiencias reales de carrera en equipos globales",
-    "Espacio de preguntas y networking"
+    "Perfil de LinkedIn con alcance global",
+    "Preparación para entrevistas técnicas",
+    "Cómo postular a becas internacionales",
+    "Panelistas de Pronabec, Webflow, Warmi Ventures y más"
   ],
   "partners": [
-    "Universidad Católica",
-    "Equipu"
+    "Pronabec",
+    "Webflow",
+    "Warmi Ventures",
+    "Laboral.AI",
+    "GiraLab",
+    "Lead UPN"
   ]
 }

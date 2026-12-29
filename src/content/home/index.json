@@ -339,8 +339,8 @@
       {
         "event": "src/content/events/go-global.json",
         "tag": "Taller inmersivo",
-        "title": "Go Global · Innova ULima",
-        "text": "Estudiantes y profesionales de ingeniería resuelven casos reales en inglés, con invitados de Webflow Perú y Figma Perú.",
+        "title": "Aprendly Go Global · Innova ULima",
+        "text": "Equipos resuelven en inglés casos de innovación, marketing, producto y tecnología, con retos de Webflow Perú y Friends of Figma Perú.",
         "stats": [
           "+60 NPS"
         ]
@@ -359,7 +359,7 @@
         "event": "src/content/events/pasaporte.json",
         "tag": "Workshop",
         "title": "Pasaporte Aprendly · UTP",
-        "text": "Expertos de GiraLab, Emprende Ninja y LEAD muestran a estudiantes de carreras digitales las oportunidades globales a las que pueden acceder.",
+        "text": "Jóvenes profesionales conocieron rutas concretas hacia becas internacionales, empleos remotos y una marca personal global.",
         "stats": [
           "132 participantes",
           "+70 NPS"

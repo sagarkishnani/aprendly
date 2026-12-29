@@ -1,34 +1,34 @@
 {
-  "title": "Taller inmersivo Aprendly Go Global · Innova ULima",
+  "title": "Aprendly Go Global · Innova ULima",
   "kicker": "Taller inmersivo",
   "upcoming": false,
   "startDate": "2026-10-15T05:00:00.000Z",
   "dateLabel": "Oct 2026",
   "mode": "Presencial",
-  "place": "Innova ULima · Centro de Emprendimiento",
+  "place": "Universidad de Lima · Innova ULima",
   "image": "/images/events/go-global.webp",
   "gallery": [
     "/images/events/go-global.webp",
-    "/images/events/go-global-taller.webp",
     "/images/events/gg-1.webp",
-    "/images/events/gg-2.webp",
-    "/images/events/gg-3.webp"
+    "/images/events/go-global-taller.webp",
+    "/images/events/gg-3.webp",
+    "/images/events/gg-2.webp"
   ],
-  "excerpt": "Estudiantes y profesionales de ingeniería con nivel A2 resuelven casos reales en inglés, con invitados especiales de Webflow Perú y Figma Perú.",
+  "excerpt": "Un día entero en inglés resolviendo casos empresariales de innovación, marketing, producto y tecnología, con retos de Webflow Perú y Friends of Figma Perú.",
   "attendees": 28,
   "registered": 75,
   "nps": 60,
-  "about": "Un taller inmersivo en el Centro de Emprendimiento de Innova ULima donde el inglés fue la herramienta para resolver casos reales del mundo tech y de producto.\n\nCon 75 inscritos y 28 participantes en sala, los equipos trabajaron en dinámicas en inglés y conversaron con invitados especiales de Webflow Perú y Figma Perú sobre cómo trabajar con equipos globales.",
-  "imageAlt": "Taller inmersivo Aprendly Go Global · Innova ULima",
+  "about": "En Aprendly Go Global, realizado en la Universidad de Lima, los participantes practicaron inglés durante toda la jornada mientras trabajaban en equipo para resolver casos empresariales y simulaciones laborales de innovación, marketing, producto y tecnología.\n\nWebflow Perú y Friends of Figma Perú presentaron sus herramientas y plantearon problemáticas reales en inglés. Con ese material, los asistentes crearon soluciones innovadoras y usaron el idioma en un contexto profesional auténtico.\n\nLos participantes se sumergieron en cada reto, se animaron a equivocarse, corregir y volver a intentarlo. La experiencia confirmó que los profesionales buscan aprender inglés con experiencias reales, aplicadas a su día a día.",
+  "imageAlt": "Aprendly Go Global · Innova ULima",
   "category": "Talleres Aprendly",
   "highlights": [
-    "Casos reales resueltos en equipo, 100% en inglés",
-    "Invitados especiales de Webflow Perú y Figma Perú",
-    "Networking con estudiantes y profesionales de ingeniería"
+    "Casos empresariales y simulaciones laborales en inglés",
+    "Retos reales de Webflow Perú y Friends of Figma Perú",
+    "Espacio para equivocarse, corregir y volver a intentarlo"
   ],
   "partners": [
     "Innova ULima",
     "Webflow Perú",
-    "Figma Perú"
+    "Friends of Figma Perú"
   ]
 }

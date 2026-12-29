@@ -1,34 +1,33 @@
 {
-  "title": "Oportunidades Globales · UTP",
+  "title": "Pasaporte Aprendly · UTP",
   "kicker": "Workshop",
   "upcoming": false,
   "startDate": "2026-06-15T05:00:00.000Z",
   "dateLabel": "Jun 2026",
   "mode": "Presencial",
   "place": "UTP Centro de Lima",
-  "image": "/images/events/pasaporte-grupo.webp",
+  "image": "/images/events/pasaporte-panel.webp",
   "gallery": [
     "/images/events/pasaporte-panel.webp",
-    "/images/events/pasaporte-grupo.webp",
+    "/images/events/utp-audiencia.webp",
     "/images/events/utp-escenario.webp",
-    "/images/events/utp-audiencia.webp"
+    "/images/events/pasaporte-grupo.webp"
   ],
-  "excerpt": "Pasaporte Aprendly: expertos de GiraLab, Emprende Ninja y LEAD muestran a estudiantes de carreras digitales las oportunidades globales a las que pueden acceder y cómo llegar a ellas.",
+  "excerpt": "Jóvenes profesionales descubren rutas concretas hacia becas internacionales, empleos remotos y una marca personal con proyección global.",
   "attendees": 132,
   "nps": 70,
-  "about": "El workshop Pasaporte Aprendly reunió a más de 200 estudiantes de carreras digitales en la UTP Centro de Lima para descubrir las oportunidades globales a las que pueden acceder.\n\nUn panel con expertos de GiraLab, Emprende Ninja y LEAD compartió rutas concretas para estudiar, trabajar y emprender fuera del país, y el rol que juega el inglés en cada una.",
-  "imageAlt": "Oportunidades Globales · UTP",
+  "about": "Pasaporte Aprendly reunió a jóvenes profesionales que quieren llevar sus carreras más allá del Perú.\n\nEn el panel \"Oportunidades sin Fronteras\", especialistas del sector tech en Estados Unidos y del equipo Aprendly compartieron rutas concretas para acceder a becas internacionales y empleos remotos, y para construir una marca personal con proyección global.\n\nEn el conversatorio \"Talento que Recluta Talento\" se habló de cómo prepararse para entrevistas internacionales, de los mitos sobre salarios y de cómo destacar las habilidades en perfiles tech. Los asistentes se llevaron consejos prácticos para mejorar su CV y su pitch personal, y metas claras para dar el primer paso.\n\nEl evento contó con el apoyo de LEAD UTP y GiraLab.",
+  "imageAlt": "Pasaporte Aprendly · UTP",
   "category": "Eventos de inglés inmersivo",
   "registered": 205,
   "highlights": [
-    "Panel con expertos en empleabilidad y emprendimiento",
-    "Rutas concretas hacia becas, intercambios y trabajo remoto",
-    "Más de 200 asistentes en un auditorio lleno"
+    "Panel \"Oportunidades sin Fronteras\" con especialistas tech de Estados Unidos",
+    "Conversatorio \"Talento que Recluta Talento\"",
+    "Consejos prácticos para mejorar el CV y el pitch personal"
   ],
   "partners": [
     "UTP",
-    "GiraLab",
-    "Emprende Ninja",
-    "LEAD"
+    "LEAD UTP",
+    "GiraLab"
   ]
 }
